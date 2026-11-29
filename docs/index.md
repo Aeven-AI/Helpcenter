@@ -30,6 +30,6 @@ These pages are written for using Æven, not for building with it. Every page st
 | Tips and tricks | Everything Æven can do, features combined, bots worth setting up, and the skill catalog |
 | Bots | Work that repeats without you starting it |
 | Connections | Connectors: Google, Microsoft, GitHub, Slack, Discord, Telegram, WhatsApp, email, MCP |
-| Account and app | Plans, credits, how Æven talks, and your data |
+| Account and app | Plans, credits, end-to-end encryption, how Æven talks, and your data |
 | Help | What to try when something goes wrong |
 | Legal | [Privacy Policy](/docs/privacy) and [Terms of Service](/docs/terms) |

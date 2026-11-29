@@ -32,9 +32,13 @@ const sidebars: SidebarsConfig = {
         'using/skills',
         'using/models',
         'using/images-and-video',
+        'using/motion-films',
         'using/slides',
         'using/background-jobs',
         'using/browser',
+        'using/computer-use',
+        'using/dictation',
+        'using/devices-together',
         'using/desktop-from-web',
         'using/recorder',
         'using/devices',
@@ -57,6 +61,7 @@ const sidebars: SidebarsConfig = {
       collapsible: false,
       items: [
         'automation/automations',
+        'automation/bot-board',
       ],
     },
     {
