@@ -9,7 +9,7 @@ description: 获取 Æven 桌面应用，用已有账号登录，并弄清楚第
 
 ## 安装应用
 
-1. 从 [aeven.io](https://aeven.io) 下载适合你电脑的安装包。
+1. 从 [aeven.io](https://aeven.io) 下载适合你电脑的安装包。在 Windows 上，你也可以[从 Microsoft Store 获取 Æven](https://apps.microsoft.com/detail/9p7q0bfg2z9b)，由商店为你安装。
 2. 打开安装包，像在你系统上装任何应用那样把它装完。
 3. 启动 **Æven**。一个窗口打开在对话界面上。
 

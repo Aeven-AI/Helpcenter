@@ -7,6 +7,8 @@ description: A task that runs itself — on a schedule, when mail or a meeting c
 
 A bot is a task that runs again on its own: a morning brief, an inbox triage, a meeting prep, a weekly wrap-up, a check on a page you care about. You describe it once, in words; it wakes on a schedule or on something that happens, leaves a conversation with the result, and tells you when it last ran and when it runs next.
 
+Bots belong to your account: one you create on one device appears on your others, and a scheduled time runs it once, not once per device.
+
 ## Creating one
 
 Open **Bots** in the sidebar. The page lists your bots, your boards, and **Ideas**; the composer at the bottom reads **Describe a new bot**. Pick an idea — it fills the composer so you can change it before sending — or describe the routine yourself: *"every weekday morning, brief me on today's calendar and the mail that needs me"*.
@@ -24,8 +26,8 @@ A bot can have more than one way to wake up — a weekly schedule and a webhook,
 | Wakes | How it works |
 | --- | --- |
 | A schedule | At the times you chose; see the table below |
-| New email | When mail arrives in an email account you added, optionally only from a sender or about a subject. The first check only notes what is already there |
-| A calendar event | A set time before or after each event starts, or at its start. It can be limited to events whose title contains a word, with a given person, with or without an outside guest, or that you accepted. Works with Google Calendar, Outlook Calendar and Microsoft 365 |
+| New email | When mail arrives in an email account you added, optionally only from a sender or about a subject. Æven looks every two minutes. The first check only notes what is already there |
+| A calendar event | A set time before or after each event starts, or at its start. It can be limited to events whose title contains a word, with a given person, with or without an outside guest, or that you accepted. Works with Google Calendar, Outlook Calendar and Microsoft 365. All-day and cancelled events do not wake it |
 | GitHub activity | When a repository sends an event — a new issue, a pull request, a published release. It can be narrowed to some events, some actions and one repository |
 | An inbound trigger | When another service posts to the bot's private address with its key |
 | Another bot | When a bot you connected it to hands it a task |
@@ -47,11 +49,11 @@ A meeting that moves wakes its bot at the new time, and never twice for the same
 | Every year on a date | Once a year |
 | A custom schedule | A cron expression you write |
 
-Any of them can carry an end date, after which the bot stops by itself. A schedule can also start each run up to 30 minutes late — the card then says *starting up to … later* — so several bots due at the same minute do not all start at once.
+Intervals cannot be shorter than five minutes, and a month without the chosen date is skipped. Any of them can carry an end date, after which the bot stops by itself. A schedule can also start each run up to 30 minutes late — the card then says *starting up to … later* — so several bots due at the same minute do not all start at once.
 
 ### While it is running
 
-If a bot is woken while a run is still going, it does one of three things, shown under **While it is running** on its page: the new wake-up is **skipped** (the default), **waits its turn**, or **runs alongside it**. Ask for a different one in the bot's conversation.
+If a bot is woken while a run is still going, it does one of three things, shown under **While it is running** on its page: the new wake-up is **skipped** (the default), **waits its turn**, or **runs alongside it**. Ask for a different one in the bot's conversation. Up to five wake-ups can wait their turn; more than that are skipped.
 
 ## What a run looks like
 
@@ -69,6 +71,8 @@ Files the bot produced stay in the folder it was given. The bot's card shows **N
 | Skipped | It did not run — the computer was off, or the schedule no longer applied |
 | Stopped | You stopped it |
 
+A run can take up to 60 minutes. One that is cut off because Æven quit or restarted is marked **Didn't finish** and is not repeated by itself. The list keeps the last 200 finished runs; **Remove this run** takes one out sooner. A run that leaves the list keeps its conversation, archived.
+
 Runs with nothing new stay out of your way: **Last result** shows the last run that did something, and several in a row fold into one row such as *5 runs with nothing new*. A run that changed a file, or met an action it was not allowed to take, is never filed as nothing new.
 
 A bot can also stop itself when its task says to — *"check the parcel tracking every morning and stop once it is delivered"*. Its card then reads, for example, **Paused by its 08:00 run**, and **Resume** starts it again.
@@ -78,7 +82,7 @@ A bot can also stop itself when its task says to — *"check the parcel tracking
 Exactly what you confirmed when you created it: which folder it works in, which connectors it may use, and what kind of action it may take.
 
 - **Its connectors.** A bot uses only the accounts it was given. Inside those it acts without asking — confirming the bot approved them — so a bot that posts to Slack posts. Any other account is refused, and the run says so.
-- **Everything else.** Work outside those permissions is not done, and the run says what it left out rather than asking you at three in the morning.
+- **Everything else.** If Æven is open, you are asked. If it is not, and no saved approval covers the action, it is not done and the run says what it left out.
 - **Saved approvals.** When you allow something for a bot, it is saved on the bot's page under **Saved approvals**, with the date it runs out — 30 days later. After that the bot asks again. **Revoke** takes one back at once.
 
 That is why the confirmation step matters more here than anywhere else — read the connectors and permissions, not only the task.
@@ -106,6 +110,8 @@ Both live in the bot's **Advanced** card.
 
 **GitHub.** A bot that wakes on GitHub activity shows a **Payload URL** and a **Secret**. In the repository's settings, add a webhook with that payload URL, content type `application/json`, and that secret. Say which events and actions matter when you create the bot — *"when a release is published"* wakes it once per release, not for every draft edit before it.
 
+**Which address works from outside.** The address belongs to where you are looking at it. Addresses shown on [chat.aeven.io](https://chat.aeven.io) can be reached by outside services such as GitHub. The address shown in the desktop app points at your own computer, so only programs on that computer can post to it. A repeated GitHub delivery starts one run only, and a paused bot refuses requests.
+
 ## Boards: bots that work together {#boards}
 
 A board groups bots that hand each other work and share one budget — a researcher that hands findings to a writer, a writer that hands a draft to a reviewer.
@@ -126,7 +132,7 @@ To change it, open the bot and choose **Choose where it runs** in **Advanced**. 
 
 ## While Æven is closed {#while-aeven-is-closed}
 
-A bot that runs on your computer needs Æven running there. With **Settings → General → Run in the background** on — the default — closing the window does not stop it; quitting does. A computer that is asleep at the scheduled time runs the bot when it wakes, and a schedule that came due while Æven was closed is picked up then rather than lost. If you are signed out, the schedules stay but nothing runs, and the Bots page says so until you sign back in.
+A bot that runs on your computer needs Æven running there. With **Settings → General → Run in the background** on — the default — closing the window does not stop it; quitting does. If the computer was asleep or Æven was closed at the scheduled time, the bot catches up only when it is back **within 15 minutes**. Later than that, the run is marked **Skipped** and the bot waits for its next time; several missed times never pile up into several runs. A bot that must not miss its time should run in Æven Cloud. If you are signed out, the schedules stay but nothing runs, and the Bots page says so until you sign back in.
 
 ## Related
 
