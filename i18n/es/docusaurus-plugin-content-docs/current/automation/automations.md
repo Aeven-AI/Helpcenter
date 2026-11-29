@@ -7,6 +7,8 @@ description: Una tarea que se ejecuta sola — según un horario, cuando llega u
 
 Un bot es una tarea que se repite por su cuenta: un resumen matinal, un repaso de la bandeja de entrada, la preparación de una reunión, un cierre semanal, una comprobación de una página que te importa. Lo describes una vez, con palabras; se activa según un horario o cuando pasa algo, deja una conversación con el resultado y te dice cuándo se ejecutó por última vez y cuándo lo hará la próxima.
 
+Los bots pertenecen a tu cuenta: uno que creas en un dispositivo aparece en los demás, y a la hora programada se ejecuta una sola vez, no una por dispositivo.
+
 ## Crear uno
 
 Abre **Bots** en la barra lateral. La página muestra tus bots, tus tableros y las **Ideas**; el compositor de abajo dice **Describe un bot nuevo**. Escoge una idea — rellena el compositor para que la cambies antes de enviarla — o describe tú la rutina: *«cada mañana de lunes a viernes, resúmeme el calendario de hoy y el correo que necesita mi atención»*.
@@ -24,8 +26,8 @@ Un bot puede tener más de una forma de activarse — por ejemplo, un horario se
 | Se activa | Cómo funciona |
 | --- | --- |
 | Un horario | A las horas que elegiste; mira la tabla de abajo |
-| Correo nuevo | Cuando llega correo a una cuenta de correo que añadiste, si quieres solo de un remitente o sobre un asunto. La primera comprobación solo anota lo que ya hay |
-| Un evento del calendario | Un tiempo fijo antes o después de que empiece cada evento, o justo al empezar. Puede limitarse a eventos cuyo título contiene una palabra, con una persona concreta, con o sin invitados externos, o que aceptaste. Funciona con Google Calendar, Outlook Calendar y Microsoft 365 |
+| Correo nuevo | Cuando llega correo a una cuenta de correo que añadiste, si quieres solo de un remitente o sobre un asunto. Æven mira cada dos minutos. La primera comprobación solo anota lo que ya hay |
+| Un evento del calendario | Un tiempo fijo antes o después de que empiece cada evento, o justo al empezar. Puede limitarse a eventos cuyo título contiene una palabra, con una persona concreta, con o sin invitados externos, o que aceptaste. Funciona con Google Calendar, Outlook Calendar y Microsoft 365. Los eventos de todo el día y los cancelados no lo activan |
 | Actividad en GitHub | Cuando un repositorio envía un evento — un issue nuevo, un pull request, una release publicada. Se puede limitar a algunos eventos, algunas acciones y un repositorio |
 | Un disparador externo | Cuando otro servicio envía una petición a la dirección privada del bot con su clave |
 | Otro bot | Cuando un bot con el que lo conectaste le pasa una tarea |
@@ -47,11 +49,11 @@ Si una reunión cambia de hora, el bot se activa a la nueva hora, y nunca dos ve
 | Cada año en una fecha | Una vez al año |
 | Un horario personalizado | Una expresión cron que escribes tú |
 
-Cualquiera de ellos puede llevar una fecha de fin, tras la cual el bot se detiene solo. Un horario también puede empezar cada ejecución hasta 30 minutos más tarde — la tarjeta dice entonces *con hasta … de retraso* — para que varios bots previstos para el mismo minuto no empiecen todos a la vez.
+Los intervalos no pueden ser de menos de cinco minutos, y un mes que no tiene la fecha elegida se salta. Cualquiera de ellos puede llevar una fecha de fin, tras la cual el bot se detiene solo. Un horario también puede empezar cada ejecución hasta 30 minutos más tarde — la tarjeta dice entonces *con hasta … de retraso* — para que varios bots previstos para el mismo minuto no empiecen todos a la vez.
 
 ### Mientras se ejecuta
 
-Si un bot se activa mientras una ejecución sigue en marcha, hace una de tres cosas, que se muestra en **Mientras se ejecuta** en su página: la nueva activación **se omite** (lo predeterminado), **espera su turno** o **se ejecuta a la vez**. Pide otra en la conversación del bot.
+Si un bot se activa mientras una ejecución sigue en marcha, hace una de tres cosas, que se muestra en **Mientras se ejecuta** en su página: la nueva activación **se omite** (lo predeterminado), **espera su turno** o **se ejecuta a la vez**. Pide otra en la conversación del bot. Hasta cinco activaciones pueden esperar su turno; las que pasen de ahí se omiten.
 
 ## Cómo es una ejecución
 
@@ -69,6 +71,8 @@ Los archivos que produjo el bot se quedan en la carpeta que se le asignó. La ta
 | Omitida | No se ejecutó — la computadora estaba apagada o el horario ya no aplicaba |
 | Detenida | La detuviste tú |
 
+Una ejecución puede durar hasta 60 minutos. La que se corta porque Æven se cerró o se reinició queda como **No terminó** y no se repite sola. La lista guarda las últimas 200 ejecuciones terminadas; **Quitar esta ejecución** quita una antes. La conversación de una ejecución que sale de la lista se conserva, archivada.
+
 Las ejecuciones sin novedades no estorban: **Último resultado** muestra la última ejecución que hizo algo, y varias seguidas se agrupan en una fila como *5 ejecuciones sin novedades*. Una ejecución que cambió un archivo, o que se topó con una acción que no tenía permitida, nunca se archiva como nada nuevo.
 
 Un bot también puede detenerse solo cuando su tarea lo dice — *«revisa el seguimiento del paquete cada mañana y para cuando se haya entregado»*. Su tarjeta dice entonces, por ejemplo, **Pausada por su ejecución de 08:00**, y **Reanudar** lo pone en marcha otra vez.
@@ -78,7 +82,7 @@ Un bot también puede detenerse solo cuando su tarea lo dice — *«revisa el se
 Exactamente lo que confirmaste al crearlo: en qué carpeta trabaja, qué conectores puede usar y qué tipo de acción puede realizar.
 
 - **Sus conectores.** Un bot usa solo las cuentas que se le dieron. Dentro de ellas actúa sin preguntar — al confirmar el bot las aprobaste — así que un bot que publica en Slack publica. Cualquier otra cuenta se rechaza, y la ejecución lo dice.
-- **Todo lo demás.** El trabajo fuera de esos permisos no se hace, y la ejecución dice lo que dejó fuera en lugar de preguntarte a las tres de la mañana.
+- **Todo lo demás.** Si Æven está abierto, te pregunta. Si no lo está y ninguna aprobación guardada cubre la acción, no se hace, y la ejecución dice lo que dejó fuera.
 - **Aprobaciones guardadas.** Cuando permites algo a un bot, queda guardado en su página en **Aprobaciones guardadas**, con la fecha en que caduca — 30 días después. Pasado ese plazo, el bot vuelve a preguntar. **Revocar** retira una al instante.
 
 Por eso el paso de confirmación importa aquí más que en ningún otro sitio — lee los conectores y los permisos, no solo la tarea.
@@ -106,6 +110,8 @@ Los dos están en la tarjeta **Avanzado** del bot.
 
 **GitHub.** Un bot que se activa con actividad en GitHub muestra una **Payload URL** y un **Secreto**. En la configuración del repositorio, añade un webhook con esa payload URL, el tipo de contenido `application/json` y ese secreto. Di qué eventos y acciones importan al crear el bot — *«cuando se publique una release»* lo activa una vez por release, no con cada edición del borrador previa.
 
+**Qué dirección funciona desde fuera.** La dirección pertenece al sitio donde la estás viendo. Las que muestra [chat.aeven.io](https://chat.aeven.io) son accesibles para servicios externos como GitHub. La que muestra la aplicación de escritorio apunta a tu propio equipo, así que solo los programas de ese equipo pueden enviarle peticiones. Una entrega repetida de GitHub inicia una sola ejecución, y un bot en pausa rechaza las peticiones.
+
 ## Tableros: bots que trabajan juntos {#boards}
 
 Un tablero agrupa bots que se pasan trabajo y comparten un presupuesto — un investigador que pasa sus hallazgos a un redactor, un redactor que pasa un borrador a un revisor.
@@ -126,7 +132,7 @@ Para cambiarlo, abre el bot y elige **Elegir dónde se ejecuta** en **Avanzado**
 
 ## Mientras Æven está cerrado {#mientras-aeven-está-cerrado}
 
-Un bot que se ejecuta en tu computadora necesita Æven abierto allí. Con **Settings → General → Run in the background** activado —lo predeterminado—, cerrar la ventana no lo detiene; salir de la app sí. Una computadora que está en reposo a la hora programada ejecuta el bot al despertar, y un horario que venció mientras Æven estaba cerrado se recupera entonces en lugar de perderse. Si cerraste sesión, los horarios se mantienen pero no se ejecuta nada, y la página de Bots lo indica hasta que vuelvas a iniciar sesión.
+Un bot que se ejecuta en tu computadora necesita Æven abierto allí. Con **Settings → General → Run in the background** activado —lo predeterminado—, cerrar la ventana no lo detiene; salir de la app sí. Si a la hora programada la computadora estaba en reposo o Æven cerrado, el bot solo se recupera si vuelve **en los 15 minutos siguientes**. Pasado ese plazo, la ejecución queda como **Omitida** y el bot espera a su próxima hora; varias horas perdidas nunca se acumulan en varias ejecuciones. Un bot que no deba perder su hora debe ejecutarse en Æven Cloud. Si cerraste sesión, los horarios se mantienen pero no se ejecuta nada, y la página de Bots lo indica hasta que vuelvas a iniciar sesión.
 
 ## Relacionado
 

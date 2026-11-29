@@ -9,7 +9,7 @@ description: Get the Æven desktop app, sign in with an existing account, and kn
 
 ## Install the app
 
-1. Download the installer for your computer from [aeven.io](https://aeven.io).
+1. Download the installer for your computer from [aeven.io](https://aeven.io). On Windows you can also [get Æven from the Microsoft Store](https://apps.microsoft.com/detail/9p7q0bfg2z9b), which installs it for you.
 2. Open the installer and finish it the way you finish any application on your system.
 3. Start **Æven**. A window opens on the conversation screen.
 

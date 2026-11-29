@@ -9,7 +9,7 @@ description: Consigue la aplicación de escritorio de Æven, inicia sesión con 
 
 ## Instalar la aplicación
 
-1. Descarga el instalador para tu computadora desde [aeven.io](https://aeven.io).
+1. Descarga el instalador para tu computadora desde [aeven.io](https://aeven.io). En Windows también puedes [obtener Æven en Microsoft Store](https://apps.microsoft.com/detail/9p7q0bfg2z9b), que lo instala por ti.
 2. Abre el instalador y termínalo como terminas cualquier aplicación en tu sistema.
 3. Inicia **Æven**. Se abre una ventana en la pantalla de conversación.
 
