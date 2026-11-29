@@ -21,7 +21,7 @@ A conversation keeps running on the device where Æven last answered it, because
 
 **Settings → Sync** lists the devices on your account, shows whether this one is up to date, and has **Sync this device**, which stops one computer from syncing without deleting what it already holds. **Remove** clears a device from that list; a computer that is still signed in and syncing adds itself again the next time it syncs.
 
-The synced copy is stored encrypted on Æven's servers, and Æven holds the key that opens it. Æven does not read your memory: access is limited to the people who run the service, and is logged. End-to-end protection, where the key stays on your own devices and only you can open what is synced, is being rolled out.
+The synced copy is stored encrypted on Æven's servers. To begin with, Æven holds the key that opens it; Æven does not read your memory, and access is limited to the people who run the service and is logged. You can turn on [end-to-end encryption](/docs/account/encryption), where the key stays on your own devices and Æven cannot open what is synced.
 
 ## On Æven's servers {#on-aevens-servers}
 

@@ -21,7 +21,7 @@ A conversation does not automatically become memory. What you tell Æven about y
 
 Memory belongs to your account, so it is there on each device you sign in on. Æven does not read it: no one at Æven opens your memory, and access to the systems that hold the synced copy is limited to the people who run the service and is logged.
 
-The copy that keeps your devices in step is encrypted, and end-to-end protection — where the key stays on your own devices — is being rolled out. [Your data](/docs/account/your-data) says where each copy lives; the [Privacy Policy](/docs/privacy) says what leaves your computer.
+The copy that keeps your devices in step is encrypted, and you can turn on [end-to-end encryption](/docs/account/encryption) so that the key stays on your own devices. [Your data](/docs/account/your-data) says where each copy lives; the [Privacy Policy](/docs/privacy) says what leaves your computer.
 
 ## Changing it
 

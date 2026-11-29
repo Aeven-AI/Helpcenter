@@ -6,7 +6,7 @@ slug: /privacy
 
 # Privacy Policy
 
-**Last updated: 26 November 2026**
+**Last updated: 29 November 2026**
 
 Æven is a desktop application, and it is built so that much of what you do with it stays on your computer. This page says what leaves it, why, and what you can do about that. Æven Web, at [chat.aeven.io](https://chat.aeven.io), runs the same assistant on our servers instead of your computer; [On Æven Web](#on-aeven-web) says what that changes.
 
@@ -135,7 +135,7 @@ If you are not satisfied with our answer, you can complain to the Dutch Data Pro
 
 Traffic between the app and our services is encrypted in transit. Account data at rest is encrypted by our hosting providers. Access to production data is limited to the people who need it to run the service, and is logged.
 
-The copy of your memory, conversations, settings and personalisation that syncs between your devices is encrypted before it leaves the app, and the relay that stores it keeps it encrypted. Æven holds the key that opens that copy; we do not use it to read your memory. No one at Æven reads or inspects your memory, and access to the systems that hold it is limited to the people who need them to run the service and is logged. Protection where the key stays on your own devices, so the copy cannot be opened by us at all, is being rolled out.
+The copy of your memory, conversations, settings and personalisation that syncs between your devices is encrypted before it leaves the app, and the relay that stores it keeps it encrypted. Æven holds the key that opens that copy; we do not use it to read your memory. No one at Æven reads or inspects your memory, and access to the systems that hold it is limited to the people who need them to run the service and is logged. You can turn on [end-to-end encryption](/docs/account/encryption) with a passkey: the key then stays on your own devices, and we cannot open the copy at all.
 
 On Æven Web, your content is stored on encrypted disks and protected by your account's sign-in, but it is not end-to-end encrypted, for the reason [On Æven Web](#on-aeven-web) gives. The sandbox that runs commands is isolated per account and runs as a separate system user that cannot read the rest of our servers.
 

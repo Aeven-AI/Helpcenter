@@ -21,7 +21,7 @@ Una conversación no se convierte automáticamente en memoria. Lo que le cuentas
 
 La memoria pertenece a tu cuenta, así que está en cada dispositivo en el que inicies sesión. Æven no la lee: nadie en Æven abre tu memoria, y el acceso a los sistemas que guardan la copia sincronizada está limitado a las personas que gestionan el servicio y queda registrado.
 
-La copia que mantiene tus dispositivos sincronizados está cifrada, y la protección de extremo a extremo — en la que la clave se queda en tus propios dispositivos — está en despliegue. [Tus datos](../account/your-data.md) explica dónde vive cada copia; la [Política de privacidad](../legal/privacy.md) explica qué sale de tu equipo.
+La copia que mantiene tus dispositivos sincronizados está cifrada, y puedes activar el [cifrado de extremo a extremo](../account/encryption.md) para que la clave se quede en tus propios dispositivos. [Tus datos](../account/your-data.md) explica dónde vive cada copia; la [Política de privacidad](../legal/privacy.md) explica qué sale de tu equipo.
 
 ## Cambiarla
 
