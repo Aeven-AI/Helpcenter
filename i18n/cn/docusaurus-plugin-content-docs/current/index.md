@@ -30,6 +30,6 @@ slug: /
 | 技巧与窍门 | Æven 能做的一切、功能组合、值得设置的机器人，以及技能目录 |
 | 机器人 | 不用你启动也会重复发生的工作 |
 | 连接 | 连接器：Google、Microsoft、GitHub、Slack、Discord、Telegram、WhatsApp、邮件、MCP |
-| 账号与应用 | 套餐、积分、Æven 怎么说话，以及你的数据 |
+| 账号与应用 | 套餐、积分、Æven 怎么说话，以及你的数据、端到端加密 |
 | 帮助 | 出了问题可以试什么 |
 | 法律 | [隐私政策](./legal/privacy.md) 和 [服务条款](./legal/terms.md) |

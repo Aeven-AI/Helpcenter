@@ -30,6 +30,6 @@ Estas páginas están escritas para usar Æven, no para construir con él. Cada 
 | Trucos y consejos | Todo lo que Æven puede hacer, funciones combinadas, bots que vale la pena configurar y el catálogo de skills |
 | Bots | Trabajo que se repite sin que lo inicies tú |
 | Conexiones | Conectores: Google, Microsoft, GitHub, Slack, Discord, Telegram, WhatsApp, correo, MCP |
-| Cuenta y aplicación | Planes, créditos, cómo habla Æven y tus datos |
+| Cuenta y aplicación | Planes, créditos, cómo habla Æven y tus datos, y el cifrado de extremo a extremo |
 | Ayuda | Qué probar cuando algo va mal |
 | Legal | [Política de privacidad](./legal/privacy.md) y [Términos del servicio](./legal/terms.md) |
