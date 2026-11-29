@@ -6,7 +6,7 @@ slug: /privacy
 
 # Política de privacidad
 
-**Última actualización: 26 de noviembre de 2026**
+**Última actualización: 29 de noviembre de 2026**
 
 Æven es una aplicación de escritorio y está construida para que buena parte de lo que haces con ella se quede en tu computadora. Esta página dice qué sale de él, por qué y qué puedes hacer al respecto. Æven Web, en [chat.aeven.io](https://chat.aeven.io), ejecuta el mismo asistente en nuestros servidores en lugar de en tu computadora; [En Æven Web](#en-aeven-web) explica qué cambia con ello.
 
@@ -135,7 +135,7 @@ Si no estás satisfecho con nuestra respuesta, puedes reclamar ante la autoridad
 
 El tráfico entre la aplicación y nuestros servicios va cifrado en tránsito. Los proveedores de alojamiento cifran los datos de cuenta en reposo. El acceso a los datos de producción está limitado a las personas que lo necesitan para operar el servicio y queda registrado.
 
-La copia de tu memoria, tus conversaciones, tus ajustes y tu personalización que se sincroniza entre tus dispositivos se cifra antes de salir de la aplicación, y el relé que la guarda la mantiene cifrada. Æven tiene la clave que abre esa copia; no la usamos para leer tu memoria. Nadie en Æven lee ni inspecciona tu memoria, y el acceso a los sistemas que la contienen está limitado a las personas que los necesitan para operar el servicio y queda registrado. La protección en la que la clave se queda en tus propios dispositivos, de modo que nosotros no podamos abrir la copia en absoluto, está en despliegue.
+La copia de tu memoria, tus conversaciones, tus ajustes y tu personalización que se sincroniza entre tus dispositivos se cifra antes de salir de la aplicación, y el relé que la guarda la mantiene cifrada. Æven tiene la clave que abre esa copia; no la usamos para leer tu memoria. Nadie en Æven lee ni inspecciona tu memoria, y el acceso a los sistemas que la contienen está limitado a las personas que los necesitan para operar el servicio y queda registrado. Puedes activar el [cifrado de extremo a extremo](../account/encryption.md) con una llave de acceso: la clave se queda entonces en tus propios dispositivos y no podemos abrir la copia de ninguna manera.
 
 En Æven Web, tu contenido se guarda en discos cifrados y lo protege el inicio de sesión de tu cuenta, pero no está cifrado de extremo a extremo, por la razón que da [En Æven Web](#en-aeven-web). El entorno aislado que ejecuta los comandos está separado por cuenta y se ejecuta como un usuario del sistema distinto que no puede leer el resto de nuestros servidores.
 

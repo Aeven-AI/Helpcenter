@@ -21,7 +21,7 @@ Una conversación sigue en el dispositivo donde Æven la respondió por última 
 
 **Settings → Sync** enumera los dispositivos de tu cuenta, muestra si este está al día y tiene **Sync this device**, que impide que una computadora se sincronice sin borrar lo que ya contiene. **Remove** quita un dispositivo de esa lista; una computadora que sigue con la sesión iniciada y sincronizando se vuelve a añadir la próxima vez que sincronice.
 
-La copia sincronizada se guarda cifrada en los servidores de Æven, y Æven tiene la clave que la abre. Æven no lee tu memoria: el acceso está limitado a las personas que operan el servicio y queda registrado. La protección de extremo a extremo, en la que la clave se queda en tus propios dispositivos y solo tú puedes abrir lo sincronizado, está en despliegue.
+La copia sincronizada se guarda cifrada en los servidores de Æven. Al principio Æven tiene la clave que la abre; Æven no lee tu memoria, y el acceso está limitado a las personas que operan el servicio y queda registrado. Puedes activar el [cifrado de extremo a extremo](./encryption.md), en el que la clave se queda en tus propios dispositivos y Æven no puede abrir lo sincronizado.
 
 ## En los servidores de Æven {#en-los-servidores-de-aeven}
 

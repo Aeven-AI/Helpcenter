@@ -73,6 +73,7 @@ const sidebars: SidebarsConfig = {
       collapsible: false,
       items: [
         'account/plans-and-credits',
+        'account/encryption',
         'account/personalisation',
         'account/your-data',
       ],
