@@ -9,11 +9,17 @@ description: Get the Æven desktop app, sign in with an existing account, and kn
 
 ## Install the app
 
-1. Download the installer for your computer from [aeven.io](https://aeven.io). On Windows you can also [get Æven from the Microsoft Store](https://apps.microsoft.com/detail/9p7q0bfg2z9b), which installs it for you.
+1. Download the installer for your computer from [aeven.io](https://aeven.io).
 2. Open the installer and finish it the way you finish any application on your system.
 3. Start **Æven**. A window opens on the conversation screen.
 
 The first launch takes a few seconds while Æven starts its local service. If the window seems empty at first, it is still starting.
+
+### On Windows: from the Microsoft Store {#microsoft-store}
+
+Æven is in the [Microsoft Store](https://apps.microsoft.com/detail/9p7q0bfg2z9b). Choose **Get**, and Windows installs it for you.
+
+[![Get it from Microsoft](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9p7q0bfg2z9b)
 
 ## Or use Æven Web {#or-use-aeven-web}
 
@@ -25,11 +31,15 @@ On Æven Web the assistant works on our servers instead of your computer: it kee
 | --- | --- | --- |
 | Your folders and files | Yes | Files in your account folder only |
 | Commands and the terminal | On your computer | In a sandbox on our servers |
-| Your own browser tabs | Yes, through the extension | Yes, through the extension |
+| Your own browser | Yes, through the extension | Yes, through the extension |
 | Browser beside the conversation | Yes | No |
 | Apps on your computer, phones and simulators | Yes | No |
 | Connectors, memory, skills, images, video and Motion films | Yes | Yes |
 | Bots | All of them | Those that need nothing from your computer |
+
+## Add the browser extension {#add-the-browser-extension}
+
+So that Æven can work in your own browser, with the sites you are already signed in to, add [Æven from the Chrome Web Store](https://chromewebstore.google.com/detail/cpgmlafibkmklfnpjpjbdgoegpljfofa) in Chrome, Brave or Edge. It opens its own tabs and leaves yours alone. [The browser](/docs/using/browser#in-your-own-browser)
 
 ## Sign in
 

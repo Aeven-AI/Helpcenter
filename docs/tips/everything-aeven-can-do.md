@@ -16,7 +16,7 @@ The last column says where each one works. **Desktop** is the app on your comput
 | Files in a folder | "Rename these scans by the date on each page" | Desktop. On Web, files live in your account folder |
 | Commands | "Convert every video in this folder to MP4" | Desktop, and in a sandbox on Web |
 | The browser beside the conversation | "Open the supplier's site and find the delivery terms" | Desktop |
-| Your own browser | "In my Chrome, download last month's invoices from the portal" | Desktop and Web, through the [Æven extension](/docs/using/browser#in-your-own-browser) — it works in your other tabs, signed in as you |
+| Your own browser | "In my Chrome, download last month's invoices from the portal" | Desktop and Web, through the [Æven extension](/docs/using/browser#in-your-own-browser) — it works in tabs of its own in your browser, signed in as you; your other tabs are left alone |
 | Apps on your computer | "Export the quarter's report from my accounting app as PDF" | Desktop |
 | Phones and simulators | "Open the app in the iPhone simulator and screenshot the sign-up screen" | Desktop |
 
@@ -76,7 +76,7 @@ Sign in on another computer or at [chat.aeven.io](https://chat.aeven.io) and the
 
 ## Desktop or Web? {#desktop-or-web}
 
-Æven Web is the quick way in: nothing to install, and your conversations and memory are already there. It works on our servers, in a sandbox with its own files, and reaches your browser tabs through the extension. On its own it cannot touch your computer: no folders of yours, no terminal, no apps, no phones or simulators, no browser beside the conversation. Keep the desktop app open, though, and a conversation on the web runs on your computer with all of that. [Your desktop from Æven Web](/docs/using/desktop-from-web)
+Æven Web is the quick way in: nothing to install, and your conversations and memory are already there. It works on our servers, in a sandbox with its own files, and works in your own browser through the extension. On its own it cannot touch your computer: no folders of yours, no terminal, no apps, no phones or simulators, no browser beside the conversation. Keep the desktop app open, though, and a conversation on the web runs on your computer with all of that. [Your desktop from Æven Web](/docs/using/desktop-from-web)
 
 For serious work, use the desktop app. [Install Æven](/docs/getting-started/install-and-sign-in)
 
