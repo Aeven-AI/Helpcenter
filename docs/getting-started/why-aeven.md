@@ -58,7 +58,7 @@ Because your context lives above the model, changing it costs you nothing: the c
 
 Being clear about the other side is part of the same honesty:
 
-- **It is not at its best in a browser tab.** [chat.aeven.io](https://chat.aeven.io) gets you started anywhere and reaches your browser tabs through the extension, but on its own it works in a sandbox on our servers: no folders of yours, no terminal, no apps or phones on your computer, unless the desktop app is open, when a web conversation [runs on your computer](/docs/using/desktop-from-web). For serious work, install the desktop app, with the access to your computer that implies. [Everything Æven can do](/docs/tips/everything-aeven-can-do#desktop-or-web)
+- **It is not at its best in a browser tab.** [chat.aeven.io](https://chat.aeven.io) gets you started anywhere and works in your own browser through the extension, but on its own it works in a sandbox on our servers: no folders of yours, no terminal, no apps or phones on your computer, unless the desktop app is open, when a web conversation [runs on your computer](/docs/using/desktop-from-web). For serious work, install the desktop app, with the access to your computer that implies. [Everything Æven can do](/docs/tips/everything-aeven-can-do#desktop-or-web)
 - **It is not a promise that nothing is shared.** A task goes to the model that answers it, and your account, plan and billing live with us. [Privacy Policy](/docs/privacy) says exactly what leaves your machine.
 - **It is not finished.** Æven is in developer preview: features and data formats can still change.
 - **It is not an authority.** Models are sometimes wrong, so check what matters before you rely on it.

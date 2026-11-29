@@ -9,11 +9,17 @@ description: 获取 Æven 桌面应用，用已有账号登录，并弄清楚第
 
 ## 安装应用
 
-1. 从 [aeven.io](https://aeven.io) 下载适合你电脑的安装包。在 Windows 上，你也可以[从 Microsoft Store 获取 Æven](https://apps.microsoft.com/detail/9p7q0bfg2z9b)，由商店为你安装。
+1. 从 [aeven.io](https://aeven.io) 下载适合你电脑的安装包。
 2. 打开安装包，像在你系统上装任何应用那样把它装完。
 3. 启动 **Æven**。一个窗口打开在对话界面上。
 
 第一次启动要花几秒钟，因为 Æven 正在启动它的本地服务。如果窗口一开始看起来是空的，那是它还在启动。
+
+### 在 Windows 上：从 Microsoft Store 安装 {#microsoft-store}
+
+Æven 已上架 [Microsoft Store](https://apps.microsoft.com/detail/9p7q0bfg2z9b)。选择**获取**，Windows 就会为你安装。
+
+[![从 Microsoft 获取](https://get.microsoft.com/images/zh-cn%20dark.svg)](https://apps.microsoft.com/detail/9p7q0bfg2z9b)
 
 ## 或者使用 Æven Web {#或者使用-aeven-web}
 
@@ -25,11 +31,15 @@ description: 获取 Æven 桌面应用，用已有账号登录，并弄清楚第
 | --- | --- | --- |
 | 你的文件夹和文件 | 可以 | 只有你账号文件夹里的文件 |
 | 命令和终端 | 在你的电脑上 | 在我们服务器上的沙箱里 |
-| 你自己浏览器的标签页 | 可以，通过扩展 | 可以，通过扩展 |
+| 你自己的浏览器 | 可以，通过扩展 | 可以，通过扩展 |
 | 对话旁边的浏览器 | 可以 | 不可以 |
 | 你电脑上的应用、手机与模拟器 | 可以 | 不可以 |
 | 连接器、记忆、技能、图片、视频和 Motion 影片 | 可以 | 可以 |
 | 机器人 | 全部 | 不需要你电脑上任何东西的那些 |
+
+## 添加浏览器扩展 {#添加浏览器扩展}
+
+要让 Æven 在你自己的浏览器里、用你已经登录的网站工作，请在 Chrome、Brave 或 Edge 中从 [Chrome 应用商店添加 Æven](https://chromewebstore.google.com/detail/cpgmlafibkmklfnpjpjbdgoegpljfofa)。它只打开自己的标签页，不动你的。[浏览器](../using/browser.md#在你自己的浏览器里)
 
 ## 登录
 
