@@ -22,7 +22,7 @@ Una conversación se queda en el dispositivo que la trabajó por última vez, po
 
 ## Dos dispositivos a la vez
 
-Nada se bloquea. Un mensaje enviado mientras se escribe una respuesta espera su turno y aparece como en cola en tus dispositivos.
+Nada se bloquea. Un mensaje enviado mientras se escribe una respuesta sigue **Ajustes → General → Enter mientras trabaja**, igual que en el dispositivo que ejecuta la conversación: **Enviar ahora** lo incorpora a la respuesta en curso y **Encolar** lo deja esperando su turno, mostrado como en cola en tus dispositivos. Un mensaje enviado ahora que llega cuando esa respuesta ya terminó recibe una respuesta propia.
 
 ## Con el equipo apagado
 
