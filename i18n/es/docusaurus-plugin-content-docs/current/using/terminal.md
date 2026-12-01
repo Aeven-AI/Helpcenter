@@ -1,0 +1,52 @@
+---
+title: La terminal
+description: Abre una línea de comandos en la carpeta de la conversación junto al chat, ten varias en marcha y deja que Æven escriba en una mientras miras.
+---
+
+# La terminal
+
+El panel **Terminal** es una línea de comandos en tu computadora, abierta en la carpeta de la conversación. Úsala para ejecutar algo tú mientras Æven trabaja, o para ver cómo Æven ejecuta comandos en ella.
+
+La terminal forma parte de la app de escritorio. Æven Web no la ofrece.
+
+## Abrir una
+
+1. Abre la [barra lateral derecha](./right-sidebar.md) y elige **Terminal**, o elige **+** y luego **Terminal** cuando ya hay otras pestañas abiertas.
+2. Elige un shell de la lista de los que hay en tu computadora, como zsh, bash o PowerShell.
+
+El shell empieza en la carpeta de la conversación. Su pestaña toma el nombre del shell.
+
+Cada pestaña **Terminal** es un shell propio, así que abre tantas como necesites: una para un servidor, otra para comandos.
+
+## Cuánto dura
+
+- Cambiar a otra conversación deja el shell en marcha; al volver, está donde lo dejaste.
+- Cerrar la pestaña termina el shell y todo lo que se ejecuta en él.
+- Cuando el programa que contiene termina, el panel dice **El proceso terminó** con su código de salida, y **Nueva terminal** inicia un shell nuevo en la misma pestaña.
+- Salir de Æven termina todas las terminales, y su historial no se conserva.
+
+## Æven en la terminal
+
+Æven puede abrir una terminal, escribir en ella, leer lo que hay en su pantalla y cerrarla. Lo ves pasar: su puntero pulsa la pestaña y señala la línea en la que escribe. Un comando largo, como un servidor de desarrollo, puede seguir en marcha en una pestaña mientras la conversación continúa.
+
+Salvo que la conversación tenga **Acceso completo**, Æven pregunta antes de usar una terminal. [Lo que Æven pregunta antes de actuar](./approvals.md)
+
+## Una terminal, dos ventanas
+
+Cuando la misma conversación está abierta en dos ventanas, ambas muestran la terminal, pero solo una puede escribir en ella. La otra dice **Esta vista es de solo lectura.**; elige **Tomar control** para escribir ahí.
+
+## Cuando algo falla
+
+| Mensaje | Qué hacer |
+| --- | --- |
+| **Conexión cerrada.** | Elige **Reconectar**. El shell siguió en marcha. |
+| **Esta terminal ya no existe. Abre una nueva terminal.** | El shell terminó, por ejemplo porque Æven se reinició. Elige **Nueva terminal**. |
+| **Se alcanzó el límite de terminales.** | Una conversación solo puede mantener cierto número de terminales, incluidas las ya terminadas. Cierra las pestañas que ya no uses. |
+| **El espacio de trabajo de esta conversación aún no tiene carpeta en este equipo.** | El espacio de trabajo vino de otra computadora. Elige su carpeta con **Vincular espacio de trabajo** en la [barra lateral](./sidebar.md), o espera a que lleguen sus archivos. [Los archivos del espacio de trabajo en todas tus computadoras](./workspace-sync.md) |
+| **Esta conversación se ejecuta en otro dispositivo.** | Abre la terminal en la computadora donde se ejecuta la conversación, o trae la conversación aquí con **Opciones → Elegir escritorio**. [Tu escritorio desde Æven Web](./desktop-from-web.md) |
+
+## Relacionado
+
+- [La barra lateral derecha](./right-sidebar.md)
+- [El panel Archivos](./files-panel.md)
+- [Trabajo que sigue en marcha](./background-jobs.md)

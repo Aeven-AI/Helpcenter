@@ -5,7 +5,7 @@ description: Keep the desktop app open and a conversation on chat.aeven.io runs 
 
 # Your desktop from Æven Web
 
-[chat.aeven.io](https://chat.aeven.io) works on our servers, in a sandbox. Keep the Æven desktop app open and signed in, and a conversation you type on the web runs on your computer instead: Æven can use your folders, your apps, computer use and the browser beside the conversation, from any browser, a phone included. There is nothing to set up. It is what the Æ in Æven also stands for: **Almost Everywhere**.
+[chat.aeven.io](https://chat.aeven.io) works on our servers, in a sandbox. Keep the Æven desktop app open and signed in, and a conversation you type on the web runs on your computer instead: Æven can use your folders, your apps and computer use, from any browser, a phone included. There is nothing to set up. It is what the Æ in Æven also stands for: **Almost Everywhere**.
 
 ## What runs where
 
@@ -26,11 +26,20 @@ Choose **Options** at the top of the conversation, then **Choose desktop**. The 
 - **Press the marked desktop again** to deselect it: on the web the conversation runs in Æven Cloud again.
 - **An offline desktop** cannot be chosen. Pressing it explains that you can choose it once it is on, and that until then the conversation continues in Æven Cloud.
 
+With no desktop on your account yet, the list says so: install Æven on your computer and sign in with the same account.
+
 None of this is available while Æven is answering; choose once the answer is done.
 
 ## From the desktop app
 
 With more than one desktop on your account, the desktop app's **Options** has **Choose desktop** too. **This computer** is first in the list; the other desktops follow. Choose another desktop and the conversation runs there from every device — this computer, the web and your other desktops — while that desktop is on. Choose **This computer** to bring it back.
+
+## When something needs the desktop app {#when-something-needs-the-desktop-app}
+
+Some things happen only on your own computer. On Æven Web, choosing **Recorder** or **Device Emulator** in the right sidebar opens a window titled **Available in Aeven Desktop**, which says why. The same window opens when a conversation works in a folder on your computer and no desktop is running it, and when Æven offers it because what you asked needs your computer, such as working in its apps or a local model.
+
+- **Open in Aeven Desktop** opens the same conversation in the desktop app on this computer.
+- **Download Aeven** opens the download page. If you pressed **Open in Aeven Desktop** and nothing happened, the window says **Nothing opened? Install Aeven Desktop first.**
 
 ## Turning a desktop off
 

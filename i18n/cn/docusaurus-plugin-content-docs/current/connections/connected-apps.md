@@ -12,53 +12,69 @@ description: 让 Æven 访问你的邮件、日历、文件、代码仓库、聊
 ## 连接一个账户
 
 1. 打开 **设置 → 连接器**。
-2. 选择服务，然后按 **登录**。
-3. 在打开的窗口里批准它请求的访问权限。
-4. 回到 Æven，那一行会显示它关联的账户，并且是 **开**。
+2. 打开服务旁边的开关。
+3. 它的登录页会在你的浏览器里打开。批准它请求的访问权限。
+4. 回到 Æven，开关保持 **开**，这个连接器就可以在你的对话里用了。
 
-以下服务支持一键登录：
+如果浏览器没有打开，在 Æven 显示的页面上选 **继续到提供方登录**，登录完再回来。
 
-- **Google** —— Gmail、Google Drive、Google Calendar、Google 任务、Google 通讯录、Google Meet、BigQuery、Compute Engine
+一键登录适用于：
+
+- **Google** —— Gmail、Google Drive、Google Calendar、Google Tasks、Google Contacts、Google Meet、BigQuery
 - **Microsoft** —— Microsoft 365、Outlook、Outlook Calendar、OneDrive、SharePoint、Teams
-- **工作工具** —— Slack、Notion、Calendly、Jira 与 Confluence（Atlassian）、Monday、Stripe
+- **办公工具** —— Slack、Notion、Calendly、Jira 与 Confluence（Atlassian）、Monday、Stripe
 - **开发者工具** —— GitHub、Vercel、Cloudflare、AWS、Supabase
 
-**Microsoft 365** 一次登录即可同时连接邮件、日历、OneDrive、SharePoint 和 Teams。它、SharePoint 和 Teams 都需要工作或学校账户：个人的 Microsoft 账户关联不了它们。如果你的组织需要先批准 Æven，那一行会说明，并附上给管理员的批准页面链接。
+**Microsoft 365** 一次登录就同时连上邮件、日历、OneDrive、SharePoint 和 Teams。它和 SharePoint、Teams、Azure DevOps 都需要工作或学校账户：个人 Microsoft 账户连不上它们。如果你的组织需要先批准 Æven，连接器会说明，并提供 **管理员批准**，一个可以发给管理员的链接。
+
+**GitHub** 也可以不登录就连接：打开它，选 **改用访问令牌**，然后给连接起个名字，粘贴一个个人访问令牌。
+
+## 连接器自己的页面
+
+点一个连接器的名字会打开它的页面：它让 Æven 能做什么、它的开关，以及它关联的账户。自带技能的连接器会在 **技能** 下面列出来——*这些技能随连接器一起启用。*——点其中一个就能看到它做什么。[技能](../using/skills.md)
+
+**所有连接器** 带你回到列表。
 
 ## 用其他方式连接的账户
 
-| 服务 | 如何关联 |
-| --- | --- |
-| 邮箱账户 | 你的地址，以及接收（IMAP 或 POP3）和可选发送（SMTP）的服务器信息——适用于任何邮箱，也是让 Æven 读取 Gmail 的方式 |
-| Salesforce | 先由你的 Salesforce 管理员为 Æven 设置一个应用，并打开 Salesforce 的 MCP 服务器；那一行列出了他们具体需要做什么。然后填入你组织的 **我的域** 和应用的 **使用者密钥**，再选择 **连接组织** |
-| Shopify | 输入店铺的 myshopify.com 地址，选择 **连接店铺**；随后 Shopify 会请你把 Æven 应用安装到该店铺。**连接其他店铺** 可以添加下一家 |
-| Azure DevOps | 在 **组织** 里输入组织名称或它的 dev.azure.com 地址，选择 **连接组织**；随后 Microsoft 会请你用工作或学校账户登录 |
-| Oracle Cloud | 先由你的 OCI 管理员在身份域里为 Æven 设置一个应用；那一行列出了他们具体需要做什么。然后填入 **MCP 服务器 URL**、**身份域 URL**，以及应用的 **客户端 ID** 和 **客户端密钥**，再选择 **连接租户** |
-| WhatsApp | 关联一个手机号；关联之后那一行会显示这个号码 |
-| Telegram | 你的手机号、Telegram 发给你的验证码，以及你设置过的两步验证密码 |
-| Discord | 添加一个服务器；Æven 的机器人会加入你选择的服务器，并在那里回答 |
-| Slack | 登录并选择工作区 |
+有些服务不是简单地登录，而是在它们的页面上填一张简短的表单。打开它们的开关会进入那个页面。
 
-一个账户可以关联不止一次——两个邮箱、两份日历、两家店铺——每一个都是单独的一行。
+| 服务 | 怎么连接 |
+| --- | --- |
+| 电子邮件 | **添加邮件账户**：你的 **邮件地址** 和 **密码**，然后是 **收信方式**——**IMAP（推荐）** 支持文件夹、标记和草稿，**POP3** 只收收件箱。Gmail、Outlook、iCloud、Yahoo、Fastmail、GMX 和 web.de 的常用服务器 Æven 会自动填好，其他地址它会推测；如果你的邮件服务商另有说明，就调整 **收信服务器** 和 **发信服务器（SMTP）**。取消勾选 **通过此账户发送邮件（SMTP）** 就变成 **仅收信**。服务商要求时请用应用专用密码——开启两步验证的 Gmail、iCloud、Outlook 和 Yahoo 都要求。Æven 会先测试连接再保存 |
+| WhatsApp | **关联 WhatsApp 号码**，然后在手机上打开 WhatsApp →“设置”→“已关联的设备”→“关联新设备”，扫描二维码。**改用手机号关联** 会给你一个代码，在 WhatsApp 里输入而不是扫码 |
+| Telegram | **登录 Telegram 账户**，然后在手机上打开 Telegram →“设置”→“设备”→“关联桌面设备”，扫描二维码。**改用手机号登录** 会要你的手机号、Telegram 发给你的验证码，以及你设置过的两步验证密码 |
+| Discord | **添加服务器**：Discord 会在浏览器里打开；选好要把 Æven 机器人加进去的服务器，然后回来。每个服务器都会显示是谁添加的 |
+| Salesforce | 你的 Salesforce 管理员要先为 Æven 设置一个应用，并打开 Salesforce 的 MCP 服务器；页面上列出了他们具体需要做什么。然后选 **连接组织**，填写你组织的 **我的域** 和应用的 **使用者密钥**（如果应用要求，还有 **使用者密码**），再选 **继续到提供方登录** |
+| Shopify | **连接店铺**：在 **店铺** 里填写你店铺的 myshopify.com 地址；Shopify 随后会请你把 Æven 应用安装到那家店铺。**连接其他店铺** 添加下一家 |
+| Azure DevOps | **连接组织**：在 **组织** 里填写组织名或它的 dev.azure.com 地址；Microsoft 随后会请你用工作或学校账户登录 |
+| Oracle Cloud | 你的 OCI 管理员要先在一个身份域里为 Æven 设置一个应用；页面上列出了他们具体需要做什么。然后选 **连接租户**，填写 **MCP 服务器 URL**、**身份域 URL**，以及应用的 **客户端 ID** 和 **客户端密钥**，再选 **继续到提供方登录** |
+
+邮件账户、WhatsApp 号码、Telegram 账户和 Discord 服务器都可以关联不止一个；每个都是单独一行，有自己的开关，所以可以暂停一个、保留其余的。列表里这个连接器本身的开关会一次性暂停或恢复全部，但不会取消任何关联。邮件账户那一行还有 **编辑连接**，用来改服务器或密码。Shopify 店铺按地址列在 Shopify 页面上。
+
+WhatsApp 和 Telegram 是作为你自己账户的一台设备关联的：会话，以及它取到的消息和下载内容，都留在这台电脑上。如果你用的设备上没法用 WhatsApp 或 Telegram，它们的页面会说明。
+
+Æven 在对话里读取 WhatsApp 消息时，会显示成一张聊天卡片——照片、贴纸和文件就地显示，语音消息可以直接播放。
 
 ## 你自己的 MCP 服务器
 
-**自定义 MCP** 在页面最下方的 **自定义连接器** 下，可以连接任何支持 Model Context Protocol 的东西。选择 **添加服务器**，给它一个名字、它的地址，如果服务器需要令牌，又没有可走的登录流程，就通过 **改用访问令牌** 提供。Æven 会在保存前检查服务器；连不上的服务器会说明这一点，你可以移除它再重新添加。
+页面底部 **自定义连接器** 下的 **自定义 MCP**，可以连接任何通过网络使用 Model Context Protocol 的东西。选 **添加服务器**，填写 **连接名称**、**MCP 服务器 URL**，服务器需要的话再填 **访问令牌**——令牌会为你的账户私密保存，之后不会再显示。然后选 **连接**。
 
-对于没有专属连接器的服务，只要它提供 MCP 服务器，这也是连接它的路。
+每个服务器都会列出它的地址和 **移除**。Æven 连不上的服务器会标着 **无法访问**：移除它再重新添加。
+
+对于没有专属连接器的服务，只要它发布了 MCP 服务器，这也是接入的办法。
 
 ## 每个连接器带来什么
 
 | 连接器 | Æven 可以 |
 | --- | --- |
-| Gmail | 发送邮件和管理标签。要读取邮件，请再把 Gmail 添加为邮箱账户 |
+| Gmail | 读取、搜索、起草、发送和整理你的 Gmail |
 | Google Drive | 创建和编辑 Docs、Sheets、Slides 和 Forms，并管理你用 Æven 打开的文件 |
 | Google Calendar | 查看空闲时间并管理事件 |
 | Google 任务 | 阅读、添加和完成 Google 任务列表里的任务 |
 | Google 通讯录 | 搜索、阅读和更新 Google 通讯录里的联系人 |
 | Google Meet | 创建 Meet 会议链接，并读取你会议的会议记录 |
 | BigQuery | 在你的 Google Cloud 项目里浏览数据集和表，并运行 SQL 查询 |
-| Compute Engine | 查看和管理你 Google Cloud 项目里的虚拟机、磁盘和实例组 |
 | Microsoft 365 | 一次登录，做到下面五个 Microsoft 连接器能做的一切 |
 | Outlook | 读取、搜索、起草、整理和发送邮件 |
 | Outlook Calendar | 管理日历、事件和邀请 |
@@ -83,34 +99,57 @@ description: 让 Æven 访问你的邮件、日历、文件、代码仓库、聊
 | Discord | 读取服务器和频道；发布、回复、添加表情回应、上传、开启话题 |
 | Telegram | 读取、搜索和发送消息、媒体、投票和群组变更 |
 | WhatsApp | 读取、搜索和发送消息、媒体和群组变更 |
-| 邮箱账户 | 读取、搜索、整理和发送你添加的账户里的邮件 |
+| 电子邮件 | 读取、搜索、整理和发送你添加的账户里的邮件 |
 | 自定义 MCP | 该服务器的工具能做的任何事 |
 
-已连接的账户也是 [机器人](../automation/automations.md) 使用的账户，其中一些还能唤醒机器人：邮箱账户里的新邮件、Google Calendar、Outlook Calendar 或 Microsoft 365 里的日历事件，或者 GitHub 上的动态。
+已连接的账户也是 [机器人](../automation/automations.md) 使用的账户，其中一些还能唤醒机器人：邮箱账户里的新邮件、Google Calendar（仅限你的主日历）、Outlook Calendar 或 Microsoft 365 里的日历事件，或者 GitHub 上的动态。[什么会唤醒机器人](../automation/what-wakes-a-bot.md)
 
 ## 什么会先问你
 
 读取账户会自行进行。任何会改变东西的操作——发送、编辑、删除、转发、添加表情回应、置顶、静音、定时发送、标记为已读，以及任何群组和频道变更——都会先问你。在 Discord 上，每一次管理和审核调用都会单独询问，并说明它究竟要改什么。
 
-对于 Notion、Calendly、Jira 与 Confluence、Monday、Vercel、Cloudflare、AWS、Supabase、BigQuery、Compute Engine、Azure DevOps、Oracle Cloud、Stripe、Salesforce 和 Shopify，Æven 以服务自己标注为只读的调用为准：这些调用自行进行，其他所有调用都会先问你。
+对于 Notion、Calendly、Jira 与 Confluence、Monday、Vercel、Cloudflare、AWS、Supabase、BigQuery、Azure DevOps、Oracle Cloud、Stripe、Salesforce 和 Shopify，Æven 以服务自己标注为只读的调用为准：这些调用自行进行，其他所有调用都会先问你。
 
 **本会话允许** 覆盖的是那个账户和那种操作，所以一批类似的改动只问一次，而不是四十次。机器人自己的连接器是例外：确认机器人时你已经批准了它们，所以它的运行会直接在这些连接器上行动，不再询问。[Æven 会先问什么](../using/approvals.md)
 
 ## 连接器停止工作时
 
+连接器那一行会说明发生了什么：
+
 | 你看到的 | 该做什么 |
 | --- | --- |
-| 登录已过期 | 重新打开这个连接器并登录——那一行会说明它需要什么 |
-| 无法访问 | 服务器下线了，或者地址变了。移除它再重新添加 |
-| 在服务商处被撤销了访问权 | 重新关联该账户，在这里，或者在服务商自己的安全页面上 |
-| 管理员批准 | 你的组织需要先批准 Æven 才能连接。批准之后，重新登录 |
+| 登录已过期。开启即可重新登录。 | 打开开关，重新登录 |
+| 无法完成登录 | 打开这个连接器再试一次 |
+| 您的管理员需要批准此应用才能连接 | 你的组织要先批准 Æven：把 **管理员批准** 链接发给他们，批准后重新登录 |
+| 无法访问 | 自定义 MCP 服务器下线了，或者地址变了。移除它再重新添加 |
+| 服务器拒绝了密码 | 邮件账户的密码改了。移除这个账户再重新添加 |
+| 此号码已在手机的“已关联的设备”中移除 | 在这里取消关联 WhatsApp，再重新关联这个号码 |
+| Telegram 已结束此会话 | 重新登录那个 Telegram 账户 |
+| Aeven 机器人已不在该服务器中 | 在这里移除这个 Discord 服务器，再重新添加 |
+| Slack 不再接受该工作区的登录 | 断开 Slack，再重新连接这个工作区 |
 
-[解决问题](../help/troubleshooting.md) 涵盖其余的情况。
+[修好一个问题](../help/troubleshooting.md) 涵盖其余的情况。
 
 ## 移除访问权
 
-打开这个连接器，选择账户，然后断开它。服务商允许 Æven 撤销的，Æven 会撤销，不再保留任何访问权；下一个需要这项服务的任务必须重新询问。在服务商的安全页面上撤销，效果相同，之后那一行会显示该账户需要重新关联。
+关掉连接器的开关就会断开它：Æven 会移除这个连接，服务商允许撤销的也会撤销，下一个需要这项服务的任务必须重新询问。在服务商自己的安全页面上撤销 Æven，效果相同，之后那一行会请你重新登录。
+
+用其他方式关联的账户，在连接器页面上逐个移除：
+
+| 服务 | 控件 | 作用 |
+| --- | --- | --- |
+| 电子邮件 | 账户那一行的 **移除** | 移除这个邮箱 |
+| WhatsApp | **取消关联 WhatsApp** | 把 Æven 从这个号码的已关联设备中移除，并删除它在本地的消息 |
+| Telegram | **取消关联 Telegram** | 结束这个 Telegram 会话，并删除它在本地的数据 |
+| Discord | **移除服务器** | 把 Æven 机器人移出这个服务器，并删除这个连接 |
+| 自定义 MCP | **移除** | 移除这个服务器 |
 
 ## 什么会离开你的电脑
 
 连接器的内容是别人的数据：消息文本、文件名、成员列表、记录和日历都会到达作答的模型，和你附上的文件一样。[隐私政策](../legal/privacy.md) 说明了这意味着什么。
+
+## 相关
+
+- [技能](../using/skills.md)
+- [Æven 会先问什么](../using/approvals.md)
+- [机器人](../automation/automations.md)

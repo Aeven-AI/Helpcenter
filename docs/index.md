@@ -26,10 +26,15 @@ These pages are written for using Æven, not for building with it. Every page st
 | Section | What it covers |
 | --- | --- |
 | Getting started | Installing, signing in, and the first conversation |
-| Using Æven | Folders, attachments, sharing, approvals, results, memory, skills, models, images and video, work that keeps running, devices |
+| The conversation | The message box, attachments, commands, steering and queueing, following the work, approvals, goals and plans, dictation, helper agents and work that keeps running |
+| Workspaces and files | The sidebar, moving and exporting conversations, folders, the files Æven makes, the Files panel and the terminal |
+| Making things | Images and video, Motion films, slides, resumes, and sharing an answer |
+| Models, memory and skills | Choosing a model, your own providers and subscriptions, memory, and skills |
+| Browser, apps and devices | The browser beside the conversation and in your own browser, computer use, phones and simulators, and the Recorder |
+| Across your devices | Using Æven on several computers and on the web, and workspace files that follow you |
 | Tips and tricks | Everything Æven can do, features combined, bots worth setting up, and the skill catalog |
 | Bots | Work that repeats without you starting it |
 | Connections | Connectors: Google, Microsoft, GitHub, Slack, Discord, Telegram, WhatsApp, email, MCP |
-| Account and app | Plans, credits, end-to-end encryption, how Æven talks, and your data |
+| Account and app | Your account, plans and credits, every setting, appearance and language, sync, end-to-end encryption, your data, and the desktop app |
 | Help | What to try when something goes wrong |
 | Legal | [Privacy Policy](/docs/privacy) and [Terms of Service](/docs/terms) |

@@ -1,21 +1,78 @@
 ---
 title: Lo que Æven recuerda
-description: Qué pasa de una conversación a otra, qué se queda en una sola conversación y cómo cambiarlo u olvidarlo.
+description: Qué conserva Æven entre conversaciones, cómo leerlo, editarlo, olvidarlo o importarlo en Ajustes → Memoria, y los hechos permanentes que siempre sabe.
 ---
 
 # Lo que Æven recuerda
 
-Æven conserva el conocimiento útil entre conversaciones para que no tengas que repetirte. Todo lo demás se queda donde ocurrió.
+Æven conserva el conocimiento útil entre conversaciones para que no tengas que repetirte: quién eres, cómo te gusta que se hagan las cosas, cuáles son tus proyectos y formas de trabajar que salieron bien.
 
-## Tres tipos de memoria
+## Cómo recuerda
 
-| Tipo | Qué guarda | Dónde está |
-| --- | --- | --- |
-| La conversación | Lo que dijiste y lo que Æven hizo en esta tarea | El historial de esa misma conversación |
-| Memory | Datos y preferencias duraderos sobre ti, tus proyectos y cómo te gusta que se haga el trabajo | **Settings → Memory** |
-| Procedimientos aprendidos | Formas de hacer algo que funcionaron antes y merece la pena repetir | **Settings → Memory** |
+La memoria se va llenando mientras trabajas. Cuando termina un intercambio, Æven lo lee y se queda con lo que vale la pena saber más adelante: una preferencia que mencionaste, un dato de un proyecto, una lección de algo que salió mal. No hace falta que lo pidas, aunque puedes hacerlo: «recuerda que este cliente prefiere actualizaciones breves» lo guarda en el acto.
 
-Una conversación no se convierte automáticamente en memoria. Lo que le cuentas a Æven sobre ti, o lo que aprende y sigue siendo cierto la semana que viene, sí.
+Antes de responder cada mensaje, Æven busca lo que recuerda que encaja y lo usa. No te cita la memoria ni dice de dónde salió algo, salvo que le preguntes cómo lo sabe.
+
+La conversación en sí se queda en su propio historial. La memoria guarda lo que vale la pena llevar a otras conversaciones, no una copia de todo lo dicho.
+
+## Ajustes → Memoria
+
+Abre **Ajustes → Memoria** para ver lo que Æven ha guardado. Las pestañas lo dividen por tipo:
+
+| Pestaña | Qué guarda |
+| --- | --- |
+| **Sobre ti** | Tus preferencias y datos sobre ti |
+| **Proyectos** | Lo que sabe de tus proyectos, agrupado por carpeta de proyecto |
+| **Conocimiento** | Conocimiento general y experiencia que recogió mientras trabajaba, marcados **Conocimiento** o **Experiencia** |
+| **Capacidades** | Procedimientos que aprendió: formas de hacer más rápido la próxima vez un trabajo de varios pasos |
+| **Hechos permanentes** | Frases cortas que escribiste tú, enviadas con cada mensaje |
+
+**Buscar memorias**, arriba de una pestaña, la acota; **Cargar más** trae la página siguiente. Una memoria marcada **Aún resumiéndose** se acaba de capturar y todavía se está redactando.
+
+## Cambiar u olvidar una memoria
+
+Abre una memoria para ver más:
+
+- **Dijiste**: tus propias palabras, cuando la memoria se resumió a partir de ellas.
+- **Detalles**: su **Tipo**, **Cuándo** se guardó y la carpeta de **Proyecto** a la que pertenece.
+- **Mostrar conversación**: abre la conversación de la que salió. Si esa conversación se borró, la página lo dice.
+- **Editar**: reescríbela y luego **Guardar**.
+- **Olvidar**: la quita, después de **¿Olvidar esta memoria?**
+- **Recordar siempre**: la convierte en un hecho permanente, abajo.
+
+Los cambios se aplican desde tu siguiente mensaje; una respuesta que ya se está escribiendo conserva lo que tenía.
+
+## Hechos permanentes
+
+Una memoria se encuentra buscando, y una búsqueda puede fallar. Un hecho permanente nunca se pierde: va en cada mensaje que envías, así que Æven lo sabe antes de buscar nada. Úsalos para lo que siempre es cierto: «Mi zona horaria es Europe/Madrid», «Escribo en español de España».
+
+Solo los añades tú. Escribe uno en **Agregar un hecho permanente** y elige **Agregar**, o abre una memoria y elige **Recordar siempre**; entonces dice **Ahora en cada solicitud**. Cada hecho muestra cuándo se confirmó, con **Editar** y **Quitar** al lado.
+
+Hay sitio para una cantidad limitada de texto: la pestaña muestra cuántos caracteres se usan del total y el límite de cada hecho. Cuando está llena, quita uno antes de añadir otro.
+
+## Procedimientos aprendidos
+
+Cuando Æven termina un trabajo de varios pasos que podría hacer más rápido la próxima vez, aprende cómo y lo pone en **Capacidades**, con la fecha en que lo aprendió. Abre uno para leer **Lo que Aeven recuerda** —el resumen que usa para reconocer cuándo encaja el procedimiento— y, bajo **Procedimiento**, los pasos en sí.
+
+**Editar** reescribe el resumen, **Mostrar conversación** abre el trabajo del que se aprendió y **Olvidar** lo quita. Un procedimiento solo se ofrece cuando una petición encaja con él.
+
+## Traer la memoria de otro asistente
+
+**Importar memoria**, arriba en **Ajustes → Memoria**, trae lo que ChatGPT, Claude, Gemini o Grok saben de ti.
+
+1. Descarga la exportación de tus datos de ese asistente (un archivo .zip) o guarda una conversación como archivo.
+2. Elige **Importar** y escoge el archivo.
+3. Æven abre una conversación nueva con el archivo adjunto y el mensaje *Importa mi memoria desde este archivo.* Lo lee allí y guarda como memorias lo que aprende sobre ti.
+
+Solo se usa el texto; las imágenes, el audio y otros archivos de la exportación se dejan fuera. Æven acepta archivos .zip, .json, .jsonl, .md, .txt, .html y .csv. Si el archivo no contiene conversaciones, o es demasiado grande para adjuntarlo, la fila lo dice.
+
+## Filtrar recuerdos {#filter-memories}
+
+**Ajustes → General → Filtrar recuerdos** cambia cómo elige Æven entre lo que encontró. Desactivado, que es lo predeterminado, recibe todo lo que la memoria encontró y decide qué importa mientras responde. Activado, hace antes una llamada extra al modelo para quedarse solo con las memorias que encajan con tu mensaje: más selectivo, pero cada respuesta empieza aproximadamente un segundo más tarde.
+
+## Dejar algo fuera
+
+No hay ningún interruptor que impida a Æven recordar. Para que algo no llegue a conversaciones posteriores, olvídalo aquí. Para cambiar cómo te habla Æven en general, escríbelo como instrucción en **Ajustes → Personalización**; lo que escribes allí pesa más que lo que Æven deduce. [Cómo te habla Æven](../account/personalisation.md)
 
 ## Quién puede leerla
 
@@ -23,19 +80,12 @@ La memoria pertenece a tu cuenta, así que está en cada dispositivo en el que i
 
 La copia que mantiene tus dispositivos sincronizados está cifrada, y puedes activar el [cifrado de extremo a extremo](../account/encryption.md) para que la clave se quede en tus propios dispositivos. [Tus datos](../account/your-data.md) explica dónde vive cada copia; la [Política de privacidad](../legal/privacy.md) explica qué sale de tu equipo.
 
-## Cambiarla
+## Cuando la memoria no carga
 
-Abre **Settings → Memory** para leer lo que se guarda, corregir una línea equivocada o quitar una que ya no quieres que se use. Los cambios se aplican a la siguiente conversación; la actual mantiene su propio contexto.
-
-## Instrucciones que defines tú
-
-**Settings → Personalisation** contiene las instrucciones permanentes que escribes tú: cómo te gustan las respuestas, qué evitar, qué hacer siempre. Se aplican a todas las conversaciones y tienen prioridad sobre lo que Æven deduce.
-
-## Lo que no hace
-
-Æven no recuerda por accidente. Si algo debe mantenerse, dilo — «recuerda que este cliente prefiere actualizaciones breves» — y compruébalo después en Memory.
+**La memoria no se inició. Reinicia Aeven para recuperarla; tus memorias guardadas están a salvo.**: cierra Æven por completo y vuelve a abrirlo. **No se pudo cargar ahora** con **Reintentar** es un fallo pasajero; inténtalo de nuevo.
 
 ## Relacionado
 
+- [Cómo te habla Æven](../account/personalisation.md)
 - [Tus datos](../account/your-data.md)
-- [Chat y archivos adjuntos](./chat-and-attachments.md)
+- [El cuadro de mensaje y los adjuntos](./chat-and-attachments.md)

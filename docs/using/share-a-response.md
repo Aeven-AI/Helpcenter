@@ -10,10 +10,10 @@ Any answer Æven gives can become a public link: send it in a chat, a mail, or a
 ## Create a link
 
 1. In the row of actions under the answer, choose **Share**.
-2. The dialog opens with a **link preview**: the card the link shows in WhatsApp, iMessage, Slack, and other apps. It takes a moment to appear.
+2. The **Share message** dialog opens with a **link preview**: the card the link shows in WhatsApp, iMessage, Slack, and other apps. It takes a moment to appear.
 3. Choose **Create link**. A spinner turns in the button while the link is made, then the link is copied, ready to paste. On a phone or tablet, your device's share sheet opens instead.
 
-The link also appears in the dialog, with **Copy link** beside it if you want it again.
+The link then appears in the dialog, and the button becomes **Copy link** if you want it again.
 
 Sharing the same answer again does not make a second link. It updates the page behind the link you already have, so a corrected answer reaches everyone who has it.
 
@@ -47,7 +47,18 @@ Your links belong to your Æven account, not to a device: the list is the same i
 - **There is a limit of 5,000 links per account.** Delete some to make room.
 - **Very long answers** may be too large to share; the dialog says so.
 
+## If sharing fails
+
+The dialog says why, under the preview:
+
+| Message | What to do |
+| --- | --- |
+| Sign in to your Aeven account to share. | Sign in, then share again |
+| This response is too large to share. | Share a shorter answer, or ask Æven for a shorter version |
+| You’ve reached the limit of links. Delete some first. | Delete links you no longer need in **Manage** |
+| Aeven can’t be reached right now. Try again shortly. | Check your connection and try again in a moment |
+
 ## Related
 
-- [Chat and attachments](/docs/using/chat-and-attachments)
+- [The message box and attachments](/docs/using/chat-and-attachments)
 - [Your data](/docs/account/your-data)

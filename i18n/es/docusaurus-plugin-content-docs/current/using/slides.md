@@ -9,14 +9,18 @@ description: Elige una de las 36 plantillas de diapositivas, cuéntale a Æven d
 
 ## Elige una plantilla
 
-La pestaña **Presentaciones** muestra 36 plantillas de diapositivas: Dark Pills, Bauhaus Mono, Lush Lux, Startup Pitch, Magazine, Pixel Quest y más. Haz clic en una para recorrer todas sus diapositivas. Todas las plantillas tienen los mismos tipos de diapositiva (portada, agenda, puntos clave, cifras, cronología, cita, gráfico, comparación, equipo, agradecimiento), así que cualquier presentación encaja en cualquier plantilla.
+La pestaña **Presentaciones** muestra 36 plantillas de diapositivas: Dark Pills, Bauhaus Mono, Lush Lux, Startup Pitch, Magazine, Pixel Quest y más. Haz clic en una para abrirla: sus diapositivas ocupan la parte izquierda, con una tira de todas debajo, y al lado se describe para qué sirve la plantilla. Recórrelas con las flechas sobre la diapositiva, las teclas de flecha o la tira (**Diapositiva 3 de 20**).
+
+Todas las plantillas tienen los mismos tipos de diapositiva (portada, agenda, puntos clave, cifras, cronología, cita, gráfico, comparación, equipo, agradecimiento), así que cualquier presentación encaja en cualquier plantilla.
 
 ## Empieza la presentación
 
-- Pulsa **Usar plantilla**, termina la frase en el compositor con el tema de la presentación y envíala.
-- O empieza con lo que ya tienes: en **Empieza con tu propio material**, **Añadir un archivo** (PowerPoint, Keynote, Pages, PDF o Word). Æven conserva su contenido y su hilo y lo rehace con el diseño de la plantilla.
+- Pulsa **Usar plantilla**, termina la frase en el cuadro de mensaje con el tema de la presentación y envíala.
+- O empieza con lo que ya tienes: en **Empieza con tu propio material** (marcado como **Opcional**), elige **Añadir un archivo** (PowerPoint, Keynote, Pages, PDF o Word) o arrastra el archivo a esa zona. **Quitar archivo** lo retira. **Usar plantilla** lo adjunta entonces y pide la presentación rehecha a partir de él: Æven conserva su contenido y su hilo con el diseño de la plantilla.
 
-¿Aún no tienes plantilla? Escribe en el compositor de la pestaña **Presentaciones** (**«Describe la presentación que necesitas»**) o pídelo en cualquier conversación: *«haz una presentación de diez diapositivas con este informe»*.
+**Usar plantilla** solo escribe la petición; no empieza nada hasta que la envías. Lo que envíes desde Inspiración empieza una conversación propia, no una en la carpeta que tenías abierta.
+
+¿Aún no tienes plantilla? Escribe en el cuadro de la pestaña **Presentaciones** (**«Describe la presentación que necesitas»**) o pídelo en cualquier conversación: *«haz una presentación de diez diapositivas con este informe»*.
 
 ## Æven la construye contigo {#aeven-la-construye-contigo}
 
@@ -26,7 +30,7 @@ Cambia lo que quieras pidiéndolo: *«divide la diapositiva 4 en dos»*, *«conv
 
 ## Descargas
 
-Los archivos se guardan en una carpeta **presentations** de tu espacio de trabajo.
+Los archivos se guardan en una carpeta **presentations** de tu espacio de trabajo. Cada presentación terminada también está en la [página Creado](created.md), en **Presentaciones**.
 
 | Formato | Qué recibes |
 | --- | --- |
@@ -39,10 +43,11 @@ Los archivos se guardan en una carpeta **presentations** de tu espacio de trabaj
 
 ## Cuánto cuesta
 
-Una presentación gasta créditos de tu plan como cualquier otra petición. Las presentaciones más largas, y las imágenes que pidas a Æven que genere para ellas, cuestan más. [Cuenta, planes y créditos](../account/plans-and-credits.md)
+Una presentación gasta créditos de tu plan como cualquier otra petición. Las presentaciones más largas, y las imágenes que pidas a Æven que genere para ellas, cuestan más. [Planes y créditos](../account/plans-and-credits.md)
 
 ## Relacionado
 
+- [Currículums](resumes.md)
 - [Imágenes y vídeo](images-and-video.md)
-- [Chat y archivos adjuntos](chat-and-attachments.md)
+- [Archivos que Æven creó o editó](produced-files.md)
 - [Dónde queda tu trabajo](where-your-work-lands.md)

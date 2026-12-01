@@ -11,6 +11,8 @@ Inicia sesión con una sola cuenta y tus equipos, el navegador de tu teléfono y
 
 Las conversaciones, la memoria, los ajustes y la personalización se copian en cada dispositivo donde inicias sesión. Tus archivos se quedan en el equipo que los tiene, salvo los que Æven crea para ti y las carpetas que traigas. Las claves de API y las cuentas conectadas en un dispositivo no viajan.
 
+Las carpetas de tus espacios de trabajo, proyectos de Git incluidos, te acompañan a tus otros equipos. [Los archivos del espacio de trabajo en todas tus computadoras](./workspace-sync.md) Para ver qué se sincroniza y desactivarlo en un dispositivo, abre **Ajustes → Cuenta → Sincronización**. [Sincronización](../account/sync.md)
+
 ## Dónde se ejecuta una conversación
 
 | Dónde escribes | Con la aplicación de escritorio abierta | Sin ningún equipo encendido |
@@ -22,7 +24,17 @@ Una conversación se queda en el dispositivo que la trabajó por última vez, po
 
 ## Dos dispositivos a la vez
 
-Nada se bloquea. Un mensaje enviado mientras se escribe una respuesta sigue **Ajustes → General → Enter mientras trabaja**, igual que en el dispositivo que ejecuta la conversación: **Enviar ahora** lo incorpora a la respuesta en curso y **Encolar** lo deja esperando su turno, mostrado como en cola en tus dispositivos. Un mensaje enviado ahora que llega cuando esa respuesta ya terminó recibe una respuesta propia.
+Nada se bloquea. Un mensaje enviado desde otro dispositivo mientras se escribe una respuesta se incorpora a ella o se pone en cola, según **Ajustes → General → Enter mientras trabaja**, igual que en el dispositivo que ejecuta la conversación. Un mensaje en cola aparece en cola en todos tus dispositivos. [Enviar mientras Æven trabaja](./queue-and-steer.md)
+
+## Cuando un mensaje no llega {#when-a-message-does-not-get-through}
+
+Si el dispositivo que ejecuta la conversación no puede recibir lo que enviaste desde otro dispositivo, un aviso lo dice y te devuelve el texto, así que no pierdes nada de lo que escribiste:
+
+| Aviso | Qué pasó |
+| --- | --- |
+| **Mensaje no enviado**: *Ningún dispositivo recibió este mensaje.* | Ningún dispositivo lo recibió. Envíalo de nuevo |
+| **Edición no aplicada** | El dispositivo que ejecuta la conversación no pudo aplicar tu edición. Envía de nuevo el texto editado |
+| **Comando interrumpido** | El dispositivo que ejecutaba el comando se detuvo antes de terminar. Puede que haya hecho una parte; compruébalo antes de volver a ejecutarlo |
 
 ## Con el equipo apagado
 
@@ -34,4 +46,7 @@ Lo que se sincroniza va cifrado. Para que la clave se quede en tus dispositivos,
 
 ## Relacionado
 
+- [Enviar mientras Æven trabaja](./queue-and-steer.md)
+- [Los archivos del espacio de trabajo en todas tus computadoras](./workspace-sync.md)
+- [Sincronización](../account/sync.md)
 - [Tus datos](../account/your-data.md)

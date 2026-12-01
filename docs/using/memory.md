@@ -1,21 +1,78 @@
 ---
 title: What Æven remembers
-description: What carries over between conversations, what stays in one conversation, and how to change or forget it.
+description: What Æven keeps between conversations, how to read, edit, forget or import it in Settings → Memory, and the standing facts it always knows.
 ---
 
 # What Æven remembers
 
-Æven keeps useful knowledge between conversations so you do not repeat yourself. Everything else stays where it happened.
+Æven keeps useful knowledge between conversations so you do not repeat yourself: who you are, how you like things done, what your projects are, and ways of working that went well.
 
-## Three kinds of memory
+## How it remembers
 
-| Kind | What it holds | Where it lives |
-| --- | --- | --- |
-| The conversation | What you said and what Æven did in this task | That conversation's own history |
-| Memory | Durable facts and preferences about you, your projects, and how you like work done | **Settings → Memory** |
-| Learned procedures | Ways of doing something that worked before and are worth repeating | **Settings → Memory** |
+Memory fills in as you work. When an exchange finishes, Æven reads it and keeps what is worth knowing later — a preference you mentioned, a fact about a project, a lesson from something that went wrong. You do not have to ask; you can, though: "remember that this client prefers short updates" saves it straight away.
 
-A conversation does not automatically become memory. What you tell Æven about yourself, or what it learns that stays true next week, does.
+Before it answers each message, Æven looks up what it remembers that fits, and uses it. It does not quote memory back at you or say where it came from unless you ask how it knows something.
+
+The conversation itself stays in that conversation's own history. Memory holds what is worth carrying over, not a copy of everything said.
+
+## Settings → Memory
+
+Open **Settings → Memory** to see what Æven has kept. The tabs divide it by kind:
+
+| Tab | What it holds |
+| --- | --- |
+| **About you** | Your preferences and facts about you |
+| **Projects** | What it knows about your projects, grouped by project folder |
+| **Knowledge** | General knowledge and experience it picked up while working, marked **Knowledge** or **Experience** |
+| **Capabilities** | Procedures it learned: ways of doing multi-step work faster next time |
+| **Standing facts** | Short statements you wrote, sent with every message |
+
+**Search memories** at the top of a tab narrows it; **Load more** brings in the next page. A memory marked **Still being summarized** was just captured and is still being written up.
+
+## Change or forget a memory
+
+Open a memory to see more of it:
+
+- **You said** — your own words, when the memory was summarised from them.
+- **Details** — its **Kind**, **When** it was kept, and the **Project** folder it belongs to.
+- **Show conversation** — opens the conversation it came from. If that conversation was deleted, the page says so.
+- **Edit** — rewrite it, then **Save**.
+- **Forget** — remove it, after **Forget this memory?**
+- **Always remember** — make it a standing fact, below.
+
+Changes apply from your next message on; a reply already being written keeps what it had.
+
+## Standing facts
+
+A recalled memory is found by searching, and a search can miss. A standing fact is never missed: it goes into every message you send, so Æven knows it before it looks anything up. Use them for what is always true — "My timezone is Europe/Amsterdam", "I write in British English".
+
+Only you add them. Type one under **Add a standing fact** and choose **Add**, or open a memory and choose **Always remember** — it then says **Now in every request**. Each fact shows when it was confirmed, with **Edit** and **Remove** beside it.
+
+There is room for a limited amount of text: the tab shows how many characters are used out of the total, and the limit for each fact. When it is full, remove one before adding another.
+
+## Learned procedures
+
+When Æven finishes multi-step work it could do faster next time, it learns how and lists it under **Capabilities**, with when it was learned. Open one to read **What Aeven recalls** — the summary it uses to recognise when the procedure fits — and, under **Procedure**, the steps themselves.
+
+**Edit** rewrites the summary, **Show conversation** opens the work it was learned from, and **Forget** removes it. A procedure is offered only when a request matches it.
+
+## Bring memory from another assistant
+
+**Import memory**, at the top of **Settings → Memory**, brings in what ChatGPT, Claude, Gemini or Grok knows about you.
+
+1. Download your data export from that assistant (a .zip file), or save one conversation as a file.
+2. Choose **Import** and pick the file.
+3. Æven opens a new conversation with the file attached and the message *Import my memory from this file.* It reads through it there and saves what it learns about you as memories.
+
+Only the text is used; images, audio and other files in the export are left out. Files Æven can take are .zip, .json, .jsonl, .md, .txt, .html and .csv. If the file has no conversations in it, or is too large to attach, the row says so.
+
+## Filter memories {#filter-memories}
+
+**Settings → General → Filter memories** changes how Æven picks from what it found. Off, the default, it receives everything memory turned up and decides what matters while it answers. On, it makes one extra model call first to keep only the memories that fit your message: more selective, but each answer starts about a second later.
+
+## Keeping something out
+
+There is no switch that stops Æven remembering. To keep something out of later conversations, forget it here. To change how Æven talks with you in general, write it as an instruction in **Settings → Personalization** instead; what you write there outranks what Æven infers. [How Æven talks to you](/docs/account/personalisation)
 
 ## Who can read it
 
@@ -23,19 +80,12 @@ Memory belongs to your account, so it is there on each device you sign in on. Æ
 
 The copy that keeps your devices in step is encrypted, and you can turn on [end-to-end encryption](/docs/account/encryption) so that the key stays on your own devices. [Your data](/docs/account/your-data) says where each copy lives; the [Privacy Policy](/docs/privacy) says what leaves your computer.
 
-## Changing it
+## When memory does not load
 
-Open **Settings → Memory** to read what is stored, edit a line that is wrong, or remove one you no longer want used. Changes apply to the next conversation; the current one keeps its own context.
-
-## Instructions you set yourself
-
-**Settings → Personalisation** holds the standing instructions you write: how you like answers, what to avoid, what to always do. These apply to every conversation and take precedence over what Æven infers.
-
-## What it does not do
-
-Æven does not remember by accident. If something should carry over, say so — "remember that this client prefers short updates" — and check it in Memory later.
+**Memory didn't start. Restart Aeven to bring it back; your saved memories are safe.** — quit Æven completely and open it again. **Could not load this right now** with **Retry** is a passing failure; try again.
 
 ## Related
 
+- [How Æven talks to you](/docs/account/personalisation)
 - [Your data](/docs/account/your-data)
-- [Chat and attachments](/docs/using/chat-and-attachments)
+- [The message box and attachments](/docs/using/chat-and-attachments)

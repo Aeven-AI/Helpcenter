@@ -19,7 +19,7 @@ Open **Bots** and send each of these from the composer, confirming each one:
 
 ## 2. Put them on a board
 
-Under **Boards**, choose **New board** and say:
+Under **Boards** — it appears once you have at least two bots — choose **New board**. It puts a request in the composer; add this and send it:
 
 > Researcher hands its findings to Writer. Writer hands the draft to Reviewer and waits for the result. At most one run at once, and a daily token limit.
 
@@ -35,5 +35,5 @@ Open a bot and type only the change, for example *"keep the note under 300 words
 
 ## Related
 
-- [Bots](/docs/automation/automations#boards)
+- [Boards](/docs/automation/boards)
 - [Bots worth setting up](/docs/tips/useful-bots)

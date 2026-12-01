@@ -1,38 +1,73 @@
 ---
 title: El navegador
-description: Mira cómo Æven navega en la barra lateral, o deja que trabaje en tu propio Chrome, Brave o Edge con la extensión de Æven.
+description: "El navegador junto a la conversación: pestañas, la barra de direcciones, la barra de herramientas y su menú Más, los enlaces y los momentos en que Æven te pasa un paso."
 ---
 
 # El navegador
 
-Æven puede abrir sitios web, leerlos y hacer clic y escribir en ellos por ti. Lo ves mientras ocurre: un puntero se mueve a cada enlace, botón y campo antes de que Æven actúe.
+Æven puede abrir sitios web, leerlos y hacer clic y escribir en ellos por ti. En la aplicación de escritorio lo hace en un navegador junto a la conversación, donde lo ves mientras ocurre: un puntero se mueve a cada enlace, botón y campo antes de que Æven actúe, y la barra de direcciones se rellena cuando escribe una dirección.
 
-## En la barra lateral
+El navegador junto a la conversación forma parte de la aplicación de escritorio. En Æven Web, Æven trabaja en tu propio navegador, con la extensión de Æven. [Æven en tu propio navegador](browser-extension.md)
 
-Pídele a Æven que abra un sitio —«abre linkedin», «busca el horario en su web»— y se abre en el **Browser** de la barra lateral derecha. Cada pestaña **Browser** es una pestaña del navegador; Æven puede abrir más de una y cambia entre ellas con su puntero.
+## Abrirlo
 
-- La barra de herramientas sirve para ti y para Æven: atrás, adelante, recargar, copiar una captura y el menú **More** para el zoom, la apariencia y abrir la página en Chrome.
-- Cuando un paso te corresponde —iniciar sesión, un captcha, confirmar un pago—, Æven muestra un mensaje breve que dice qué hacer y te espera. Nunca escribe tus contraseñas.
-- Æven pregunta antes de leer tu portapapeles, buscar en las páginas que visitaste, borrar cookies o usar herramientas que un sitio ofrece a los asistentes.
+Pídele a Æven que abra un sitio —«abre linkedin», «busca el horario en su web»— y se abre en el **Navegador** de la barra lateral derecha. También puedes abrir la barra lateral derecha y elegir **Navegador** tú mismo.
+
+Cada pestaña **Navegador** es una pestaña del navegador. Æven puede abrir más de una y cambia entre ellas con su puntero; para abrir otra tú, usa el **+** al final de las pestañas y elige **Navegador**. Cada pestaña recuerda su página en esa conversación, así que al volver a la conversación la encuentras donde la dejaste.
+
+Los sitios en los que inicias sesión en este navegador siguen con la sesión iniciada, en todas las conversaciones. Esas sesiones pertenecen a tu cuenta de Æven, así que otra cuenta en la misma computadora tiene las suyas.
+
+## La barra de herramientas
+
+| Control | Qué hace |
+| --- | --- |
+| **Atrás**, **Adelante** | Recorre el historial de la pestaña |
+| **Actualizar** | Recarga la página; mientras una página carga, el mismo botón es **Detener** |
+| Barra de direcciones | Escribe una dirección web, o palabras para buscar. Las sugerencias vienen de las páginas que visitaste aquí y de tu motor de búsqueda; usa las flechas y Enter para elegir una, y Escape para cerrarlas |
+| **Abrir en Chrome** | Dentro de la barra de direcciones, con el nombre del navegador de tu computadora (Chrome, Edge, Brave…). Abre la página en una ventana aparte de ese navegador que Æven reserva para su propio trabajo, con sus propias sesiones y no las de tu navegador de siempre |
+| **Copiar captura** | Copia la parte visible de la página al portapapeles como imagen, lista para pegarla en un mensaje o un documento. **Captura copiada** lo confirma |
+| **Más** | El menú de abajo |
+
+El motor de búsqueda para las palabras escritas en la barra de direcciones se elige en **Ajustes → General → Motor de búsqueda**: **Google** o **DuckDuckGo**.
+
+## El menú Más
+
+| Elemento | Qué hace |
+| --- | --- |
+| **Recarga forzada** | Recarga la página sin usar nada guardado de visitas anteriores |
+| **Apariencia** | **Sistema**, **Claro** u **Oscuro**: cómo se ven en esta conversación los sitios que ofrecen una versión oscura |
+| **Zoom** | **Alejar**, **Acercar** y **Restablecer zoom**, con el tamaño actual entre ellos |
+| **Borrar caché** | Elimina las copias guardadas de las páginas, para que carguen de nuevo |
+| **Borrar cookies** | Cierra tu sesión en todos los sitios de este navegador, en todas las conversaciones |
+| **Abrir DevTools** | Abre las herramientas de desarrollo del navegador para la página, para quien crea sitios web |
+
+## Enlaces en una conversación
+
+Hacer clic en un enlace de una conversación lo abre en la misma ventana aparte que **Abrir en Chrome**, o en tu navegador predeterminado si tu computadora no tiene Chrome, Edge, Brave ni otro navegador parecido. Haz clic derecho en un enlace para:
+
+- **Abrir** — lo mismo que hacer clic,
+- **Abrir en la barra lateral** — lo abre en el navegador junto a la conversación,
+- **Copiar enlace** — copia la dirección.
+
+## Cuando un paso te toca a ti
+
+Iniciar sesión, un captcha, confirmar un pago: Æven nunca escribe tus contraseñas ni se salta una verificación. Muestra la página y una ventana breve que dice qué hacer, titulada **Inicia sesión para continuar**, **Completa la verificación**, **Se necesita tu confirmación** o **Tu turno en el navegador**.
+
+- **De acuerdo** — Æven se detiene ahí. Haz el paso en la página y luego responde en la conversación («listo»); Æven sigue a partir de lo que muestra la página.
+- **Ahora no** — Æven deja ese paso sin hacer y te dice qué queda pendiente.
+
+Æven también pregunta antes de enviar, publicar o presentar cualquier cosa en un sitio web, antes de leer tu portapapeles o buscar en las páginas que visitaste, y antes de borrar cookies o usar herramientas que un sitio ofrece a los asistentes. [Lo que Æven pregunta antes de actuar](approvals.md)
+
+## Archivos
+
+Æven puede adjuntar archivos de tu computadora al campo de subida de una página. Los archivos que descarga de una página se guardan en tu carpeta Descargas; si ya hay un archivo con ese nombre, se conserva y el nuevo lleva un número detrás del nombre.
 
 ## En tu propio navegador
 
-La **extensión de Æven** permite que Æven trabaje en el navegador que ya usas, con los sitios en los que ya iniciaste sesión.
+La extensión de Æven permite que Æven trabaje en el Chrome, Brave o Edge que ya usas, con los sitios en los que ya iniciaste sesión, desde la aplicación de escritorio o desde Æven Web. Ahí Æven trabaja solo en pestañas propias. [Æven en tu propio navegador](browser-extension.md)
 
-1. Instala **Æven** desde la [Chrome Web Store](https://chromewebstore.google.com/detail/cpgmlafibkmklfnpjpjbdgoegpljfofa) en Chrome, Brave o Edge.
-2. Mantén ese navegador abierto mientras usas Æven. **Ajustes → General → Extensión del navegador** indica qué navegadores están conectados.
+## Relacionado
 
-Después pídele a Æven que haga algo «en mi navegador». Abre sus propias pestañas en un grupo de pestañas **Æven**, delante, para que lo veas, y trabaja solo en ellas; tus otras pestañas nunca se leen. Con tu aprobación también puede buscar en tu historial de navegación y en tus marcadores.
-
-Mientras Æven actúa en una pestaña, el navegador muestra «Æven empezó a depurar este navegador». Es el navegador avisándote de que una extensión controla una pestaña; la barra desaparece unos segundos después de que Æven se detiene.
-
-| Dónde usas Æven | Cómo se conecta la extensión |
-| --- | --- |
-| La aplicación de escritorio | A través de la aplicación en la misma computadora. Puedes conectar varios navegadores a la vez, y Æven abre el navegador por su cuenta cuando lo necesita y no hay ninguno abierto. |
-| Æven Web | A través de la página de [chat.aeven.io](https://chat.aeven.io) que tienes abierta en el mismo navegador. |
-
-En Æven Web la extensión es el único navegador que tiene Æven, así que «abre linkedin» abre el sitio en una pestaña nueva de tu navegador. Si falta la extensión cuando Æven la necesita, aparece una ventana titulada **Deja que Æven use tu navegador** con **Añadir a Chrome** (Edge y Brave muestran su propio nombre). Añade la extensión en la pestaña que se abre y vuelve: Æven la detecta por sí solo y sigue, sin recargar la página. Si tardaste más de lo que Æven esperó, la ventana muestra **Continuar** en cuanto la extensión está añadida. **Ahora no** deja que Æven termine sin tu navegador. Safari, Firefox y los navegadores de teléfono no pueden añadir la extensión; abre Æven Web en Chrome, Edge o Brave en una computadora, o usa la aplicación de escritorio.
-
-En Æven Web, elegir **Navegador** en la barra lateral derecha abre una pestaña nueva de tu navegador a través de la extensión, en el grupo de pestañas de Æven. Sin la extensión, te ofrece continuar en la aplicación de escritorio. [Tu escritorio desde Æven Web](/docs/using/desktop-from-web)
-
-La sección 2 de la [Política de privacidad](../legal/privacy.md) explica qué lee la extensión y adónde va.
+- [Æven en tu propio navegador](browser-extension.md)
+- [Uso del equipo](computer-use.md)
+- [Lo que Æven pregunta antes de actuar](approvals.md)

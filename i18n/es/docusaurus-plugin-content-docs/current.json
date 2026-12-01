@@ -7,10 +7,6 @@
     "message": "Primeros pasos",
     "description": "The label for category 'Getting started' in sidebar 'help'"
   },
-  "sidebar.help.category.Using Æven": {
-    "message": "Usar Æven",
-    "description": "The label for category 'Using Æven' in sidebar 'help'"
-  },
   "sidebar.help.category.Bots": {
     "message": "Bots",
     "description": "The label for category 'Bots' in sidebar 'help'"
@@ -38,5 +34,29 @@
   "sidebar.help.category.Tips and tricks": {
     "message": "Trucos y consejos",
     "description": "The label for category 'Tips and tricks' in sidebar 'help'"
+  },
+  "sidebar.help.category.The conversation": {
+    "message": "La conversación",
+    "description": "The label for category 'The conversation' in sidebar 'help'"
+  },
+  "sidebar.help.category.Workspaces and files": {
+    "message": "Espacios de trabajo y archivos",
+    "description": "The label for category 'Workspaces and files' in sidebar 'help'"
+  },
+  "sidebar.help.category.Making things": {
+    "message": "Crear cosas",
+    "description": "The label for category 'Making things' in sidebar 'help'"
+  },
+  "sidebar.help.category.Models, memory and skills": {
+    "message": "Modelos, memoria y skills",
+    "description": "The label for category 'Models, memory and skills' in sidebar 'help'"
+  },
+  "sidebar.help.category.Browser, apps and devices": {
+    "message": "Navegador, aplicaciones y dispositivos",
+    "description": "The label for category 'Browser, apps and devices' in sidebar 'help'"
+  },
+  "sidebar.help.category.Across your devices": {
+    "message": "En todos tus dispositivos",
+    "description": "The label for category 'Across your devices' in sidebar 'help'"
   }
 }

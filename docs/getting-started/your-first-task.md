@@ -17,20 +17,22 @@ Once a folder is chosen, type what you want and press Enter. You do not need spe
 
 ## Watch what it does
 
-Æven works step by step and shows the steps in the conversation. Each step names the file it reads, the command it runs, or the app it looks in. You can stop at any point.
+Æven works step by step and shows the steps in the conversation, under a line that reads **Ævening…** while it works. Each step names the file it reads, the command it runs, or the page it opens; click one to see the detail. [Follow what Æven does](/docs/using/follow-the-work)
 
-When Æven needs your decision, it asks in the conversation — to allow an action, to pick between options, or to confirm a detail it could not work out. [How approvals work](/docs/using/approvals).
+You do not have to wait in silence. Type while it works to add something or change course, or choose **Stop generating** to stop. [Send while Æven is working](/docs/using/queue-and-steer)
+
+When Æven needs your decision, it asks in place of the message box: to allow an action, or to choose between options it should not pick for you. [What Æven asks first](/docs/using/approvals) · [Answer Æven's questions](/docs/using/questions)
 
 ## Know when it is done
 
-A task is finished when Æven says so in the conversation and the result is in front of you: the summary in the reply, the file in the folder, the table in the answer. Long tasks also report progress in the conversation, so you can leave and come back.
+A task is finished when the working line changes to how long it took, such as **Took 2m 14s**, and the result is in front of you: the summary in the reply, the file in the folder, the table in the answer. Long tasks often keep a to-do list above the message box that shows how far they have got, so you can leave and come back.
 
 ## If the answer is not what you wanted
 
-Say so in plain words — "shorter", "that is the wrong folder", "use the second document" — and Æven continues from there rather than starting again. You do not need to repeat the original request.
+Say so in plain words — "shorter", "that is the wrong folder", "use the second document" — and Æven continues from there rather than starting again. You do not need to repeat the original request. To rewrite your request instead, edit it. [Copy, edit, branch and rate](/docs/using/message-actions)
 
 ## Next
 
 - [Where your work lands](/docs/using/where-your-work-lands)
-- [Chat and attachments](/docs/using/chat-and-attachments)
+- [The message box and attachments](/docs/using/chat-and-attachments)
 - [What Æven remembers](/docs/using/memory)

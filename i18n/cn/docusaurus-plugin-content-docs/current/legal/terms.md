@@ -119,4 +119,4 @@ slug: /terms
 ## 相关
 
 - [隐私政策](privacy.md)
-- [账号、套餐与积分](../account/plans-and-credits.md)
+- [方案与额度](../account/plans-and-credits.md)

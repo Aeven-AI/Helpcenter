@@ -5,7 +5,7 @@ description: Bots que se ganan su sitio —resumen de la mañana, preparación d
 
 # Bots que vale la pena configurar
 
-Un bot es una petición que se vuelve a ejecutar sola. Los buenos sustituyen algo que ya haces cada semana, dejan el resultado donde lo vas a ver y se quedan callados cuando no hay nada que decir. Cada ejemplo es lo que escribes en el compositor de la página **Bots**; Æven pregunta lo que le falta, muestra la tarea, qué lo activa, sus conectores y permisos, y no guarda nada hasta que confirmas. [Bots](../automation/automations.md)
+Un bot es una petición que se vuelve a ejecutar sola. Los buenos sustituyen algo que ya haces cada semana, dejan el resultado donde lo vas a ver y se quedan callados cuando no hay nada que decir. Cada ejemplo es lo que escribes en el compositor de la página **Bots**; Æven pregunta lo que le falta, muestra la tarea, qué lo activa, sus conectores y permisos, y no guarda nada hasta que confirmas. [Crear o cambiar un bot](../automation/create-a-bot.md)
 
 **Se ejecuta en** indica dónde vive cada uno. Los bots que solo necesitan la web y tus cuentas conectadas se ejecutan en **Æven Cloud** y siguen funcionando con tu computadora apagada. Los que necesitan tus archivos, tu navegador o tus aplicaciones se ejecutan en **tu computadora** mientras Æven está abierto allí.
 
@@ -83,13 +83,13 @@ Este necesita tu navegador, así que se ejecuta en tu computadora mientras Æven
 
 > Cuando se publique una release en el repositorio de nuestra app en GitHub, escribe un anuncio breve a partir de sus notas y publícalo en nuestro canal #announcements de Discord y en nuestro canal de Telegram.
 
-La página del bot muestra después la payload URL y el secreto que hay que añadir como webhook en la configuración del repositorio. «Cuando se publique una release» importa: sin eso, el bot también se activa con cada borrador y cada edición antes de la publicación.
+La página del bot muestra después la payload URL y el secreto que hay que añadir como webhook en la configuración del repositorio. «Cuando se publique una release» importa: sin eso, el bot también se activa con cada borrador y cada edición antes de la publicación. [Iniciar un bot desde otro servicio](../automation/start-from-outside.md#github)
 
 **Nuevo contacto** — Æven Cloud
 
 > Cuando el formulario de la web envíe un nuevo contacto, investiga la empresa, comprueba si ya les hemos escrito y publica en #sales un perfil breve con un primer mensaje sugerido.
 
-Un bot con un **disparador externo** tiene una dirección privada y una clave; cualquier cosa que publique en ella inicia una ejecución. Úsalo para formularios, alertas de monitorización u otro servicio que deba pasarle trabajo a Æven.
+Un bot con un **disparador externo** tiene una dirección privada y una clave; cualquier cosa que publique en ella inicia una ejecución. Úsalo para formularios, alertas de monitorización u otro servicio que deba pasarle trabajo a Æven. [Iniciar un bot desde otro servicio](../automation/start-from-outside.md)
 
 ## Un equipo de bots
 
@@ -97,7 +97,7 @@ Un bot con un **disparador externo** tiene una dirección privada y una clave; c
 
 > Crea un tablero: un bot investigador que reúna cada jueves las noticias de la semana sobre nuestro mercado, un bot redactor que las convierta en un borrador de newsletter en Notion y un bot revisor que compruebe el borrador con nuestra guía de estilo y se lo devuelva al redactor si necesita cambios. Mantén el tablero por debajo de 200.000 tokens al día.
 
-Cada bot conserva sus propios conectores y permisos, solo pasa trabajo a los bots con los que lo conectaste, y la tarjeta del tablero muestra la última cadena. [Tableros](../automation/automations.md#boards)
+Cada bot conserva sus propios conectores y permisos, solo pasa trabajo a los bots con los que lo conectaste, y la tarjeta del tablero muestra la última cadena. [Tableros](../automation/boards.md)
 
 ## Cómo hacer más útil cualquier bot
 
@@ -106,13 +106,15 @@ Cada bot conserva sus propios conectores y permisos, solo pasa trabajo a los bot
 - **Di qué hacer cuando no hay nada nuevo.** "No envíes nada si no hay ninguno" evita que un bot se convierta en ruido; la ejecución se archiva como **Nada nuevo**, y varias seguidas se agrupan en una fila.
 - **Di cuándo parar.** "Para cuando se haya entregado el paquete" permite que un bot se pause solo cuando termina su trabajo.
 - **Actívalo con el evento, no con el reloj.** "Cuando llegue correo nuevo", "treinta minutos antes de cada reunión" o "cuando se publique una release" se ejecuta justo cuando hay algo que hacer, en lugar de comprobar cada hora.
-- **Dale solo los conectores y permisos que necesita.** Un bot actúa con sus propios conectores sin preguntar y nunca pregunta en mitad de la noche, así que léelos y no solo la tarea. Vale la pena escribir "nunca envíes", "solo borradores" y "no borres" en la petición.
+- **Dale solo los conectores y permisos que necesita.** Un bot actúa con sus propios conectores sin preguntar y nunca pregunta en mitad de la noche, así que léelos y no solo la tarea. Vale la pena escribir "nunca envíes", "solo borradores" y "no borres" en la petición. [Qué puede hacer un bot](../automation/bot-permissions.md)
 - **Pruébalo una vez con Ejecutar ahora** antes de fiarte del horario, y luego escribe cualquier cambio en **Cambia este bot…** en la página del bot.
-- **Revisa Se ejecuta en.** Un bot que necesita tus archivos o tu navegador solo se ejecuta mientras Æven está abierto en tu computadora; deja activado **Ejecutar en segundo plano**. Para moverlo, abre el bot y elige **Elegir dónde se ejecuta**.
-- **Empieza por las ideas.** La página **Bots** tiene ideas agrupadas en Para tu función, Empezar el día, Planificar la semana, Mantente al día, Trabajo y dinero y Vida diaria, e **Ideas para ti** sugiere bots a partir de lo que Æven ya sabe de ti.
+- **Revisa Se ejecuta en.** Un bot que necesita tus archivos o tu navegador solo se ejecuta mientras Æven está abierto en tu computadora; deja activado **Ejecutar en segundo plano**. Para moverlo, abre el bot y elige **Elegir dónde se ejecuta**. [Dónde se ejecuta un bot](../automation/where-bots-run.md)
+- **Pon en la petición todo lo que necesita.** Cada ejecución empieza de cero, solo con la tarea, y un bot no puede hacerte preguntas mientras se ejecuta: nombra la bandeja, el canal, la carpeta y lo que no debe tocar.
+- **Empieza por las ideas.** La página **Bots** tiene ideas agrupadas en Para tu función, Empezar el día, Planificar la semana, Mantente al día, Trabajo y dinero y Vida diaria, e **Ideas para ti** sugiere bots a partir de lo que Æven ya sabe de ti. [Partir de una idea](../automation/create-a-bot.md#ideas)
 
 ## Relacionado
 
 - [Bots](../automation/automations.md)
+- [Crear o cambiar un bot](../automation/create-a-bot.md)
 - [Combina funciones](./combine-features.md)
 - [Conectores](../connections/connected-apps.md)

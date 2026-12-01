@@ -7,10 +7,6 @@
     "message": "入门",
     "description": "The label for category 'Getting started' in sidebar 'help'"
   },
-  "sidebar.help.category.Using Æven": {
-    "message": "使用 Æven",
-    "description": "The label for category 'Using Æven' in sidebar 'help'"
-  },
   "sidebar.help.category.Bots": {
     "message": "机器人",
     "description": "The label for category 'Bots' in sidebar 'help'"
@@ -38,5 +34,29 @@
   "sidebar.help.category.Tips and tricks": {
     "message": "技巧与窍门",
     "description": "The label for category 'Tips and tricks' in sidebar 'help'"
+  },
+  "sidebar.help.category.The conversation": {
+    "message": "对话",
+    "description": "The label for category 'The conversation' in sidebar 'help'"
+  },
+  "sidebar.help.category.Workspaces and files": {
+    "message": "工作区与文件",
+    "description": "The label for category 'Workspaces and files' in sidebar 'help'"
+  },
+  "sidebar.help.category.Making things": {
+    "message": "创作",
+    "description": "The label for category 'Making things' in sidebar 'help'"
+  },
+  "sidebar.help.category.Models, memory and skills": {
+    "message": "模型、记忆与技能",
+    "description": "The label for category 'Models, memory and skills' in sidebar 'help'"
+  },
+  "sidebar.help.category.Browser, apps and devices": {
+    "message": "浏览器、应用与设备",
+    "description": "The label for category 'Browser, apps and devices' in sidebar 'help'"
+  },
+  "sidebar.help.category.Across your devices": {
+    "message": "跨设备使用",
+    "description": "The label for category 'Across your devices' in sidebar 'help'"
   }
 }

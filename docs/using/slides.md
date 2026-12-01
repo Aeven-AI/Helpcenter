@@ -9,14 +9,18 @@ description: Pick one of 36 slide templates, tell Æven what the presentation is
 
 ## Pick a template
 
-The **Slides** tab shows 36 slide templates: Dark Pills, Bauhaus Mono, Lush Lux, Startup Pitch, Magazine, Pixel Quest and more. Click one to page through all of its slides. Every template has the same kinds of slides (title, agenda, key points, numbers, timeline, quote, chart, comparison, team, thank you), so any presentation fits any template.
+The **Slides** tab shows 36 slide templates: Dark Pills, Bauhaus Mono, Lush Lux, Startup Pitch, Magazine, Pixel Quest and more. Click one to open it: its slides fill the left side, with a strip of all of them underneath, and what the template suits is described beside them. Page through with the arrows on the slide, the arrow keys or the strip (**Slide 3 of 20**).
+
+Every template has the same kinds of slides (title, agenda, key points, numbers, timeline, quote, chart, comparison, team, thank you), so any presentation fits any template.
 
 ## Start the presentation
 
-- Press **Use template** and finish the sentence in the composer with what the presentation is about, then send it.
-- Or start from what you already have: under **Start from your own material**, **Add a file** (PowerPoint, Keynote, Pages, PDF or Word). Æven keeps its content and story and rebuilds it in the template's design.
+- Press **Use template** and finish the sentence in the message box with what the presentation is about, then send it.
+- Or start from what you already have: under **Start from your own material** (marked **Optional**), choose **Add a file** (PowerPoint, Keynote, Pages, PDF or Word), or drag the file onto that area. **Remove file** takes one off again. **Use template** then attaches it and asks for the deck rebuilt from it: Æven keeps its content and story in the template's design.
 
-No template in mind? Type in the **Slides** tab's composer (**"Describe the presentation you need"**), or ask in any conversation: *"make a ten-slide deck from this report"*.
+**Use template** only writes the request; nothing starts until you send it. What you send from Inspiration starts a conversation of its own, not one in the folder you had open.
+
+No template in mind? Type in the **Slides** tab's box (**"Describe the presentation you need"**), or ask in any conversation: *"make a ten-slide deck from this report"*.
 
 ## Æven builds it with you {#aeven-builds-it-with-you}
 
@@ -26,7 +30,7 @@ Change anything by asking: *"split slide 4 in two"*, *"make the chart a line cha
 
 ## Downloads
 
-The files are saved in a **presentations** folder in your workspace.
+The files are saved in a **presentations** folder in your workspace. Each finished deck is also on the [Created page](/docs/using/created) under **Slides**.
 
 | Format | What you get |
 | --- | --- |
@@ -39,10 +43,11 @@ The files are saved in a **presentations** folder in your workspace.
 
 ## What it costs
 
-A presentation spends credits from your plan like any other request. Longer decks, and pictures you ask Æven to generate for them, cost more. [Account, plans and credits](/docs/account/plans-and-credits)
+A presentation spends credits from your plan like any other request. Longer decks, and pictures you ask Æven to generate for them, cost more. [Plans and credits](/docs/account/plans-and-credits)
 
 ## Related
 
+- [Resumes](/docs/using/resumes)
 - [Images and video](/docs/using/images-and-video)
-- [Chat and attachments](/docs/using/chat-and-attachments)
+- [Files Æven created or edited](/docs/using/produced-files)
 - [Where your work lands](/docs/using/where-your-work-lands)

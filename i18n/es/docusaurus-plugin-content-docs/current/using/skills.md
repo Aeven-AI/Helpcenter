@@ -11,13 +11,13 @@ Una skill es cómo hacer algo. Un [bot](../automation/automations.md) es cuando 
 
 ## Dónde están
 
-**Settings → Skills** tiene dos vistas: **Skills**, las que tienes, y **Catalog**, las que vienen con Æven. Escribe `/` en el cuadro de mensaje para ver qué puedes iniciar por su nombre.
+**Settings → Skills** tiene dos vistas: **Skills**, las que tienes, y **Catalog**, las que vienen con Æven. Escribe `/` en el cuadro de mensaje para ver qué puedes iniciar por su nombre. [Iniciar una desde el cuadro de mensaje](#start-from-message-box)
 
 Las skills integradas vienen con Æven y están siempre disponibles. A propósito no aparecen en tu lista, porque no hay nada que desactivar.
 
 ## Skills que vienen con un conector
 
-La mayoría de los conectores traen sus propias skills: la de Gmail sabe enviar correo y ordenarlo con etiquetas, la de Drive sabe de Docs, Sheets, Slides y comentarios, la de GitHub sabe de repositorios, issues y pull requests, y los conectores de chat conocen sus propias herramientas. Aparecen dentro de los detalles del conector, se activan con el conector y no se pueden habilitar por separado: si desconectas el conector, desaparecen. Un conector que expone sus herramientas directamente, sin procedimientos incluidos, lo indica en su página.
+La mayoría de los conectores traen sus propias skills: la de Gmail sabe enviar correo y ordenarlo con etiquetas, la de Drive sabe de Docs, Sheets, Slides y comentarios, la de GitHub sabe de repositorios, issues y pull requests, y los conectores de chat conocen sus propias herramientas. Aparecen dentro de los detalles del conector, se activan con el conector y no se pueden habilitar por separado: si desconectas el conector, desaparecen. Un conector que expone sus herramientas directamente, sin procedimientos incluidos, lo indica en su página. [La página de un conector](../connections/connected-apps.md#la-página-de-un-conector)
 
 El catálogo también incluye skills escritas para trabajo general. Búscalas, mira con qué frecuencia está instalada una y activa las que quieras; una skill del catálogo que activas se suma a tu biblioteca.
 
@@ -50,6 +50,12 @@ Si Claude Code o Codex están instalados en este equipo, **Settings → Skills**
 | El modelo, cuando reconoce la tarea | Solo mientras **Model can start this skill** esté activado en esa skill |
 
 Una importación toma su primer valor del ajuste propio de la skill, así que una skill que pidió no iniciarse automáticamente sigue así. Desactivarlo es la elección correcta para algo costoso o para un procedimiento que quieres dirigir tú.
+
+## Iniciar una desde el cuadro de mensaje {#start-from-message-box}
+
+Escribe `/` y mira en **Habilidades** dentro del menú; sigue escribiendo para acotar la lista. Elige una y se coloca al principio del mensaje, así que `/nombre` seguido de lo que quieres es toda la petición. Una habilidad marcada **solo usuario** es una que el modelo nunca inicia por su cuenta; solo tú puedes, de esta forma. [Comandos y menciones](./commands.md#start-a-skill)
+
+Cuando Æven sigue una skill, la conversación muestra un paso **Habilidad**: **Cargando la habilidad** mientras lee el procedimiento y después el nombre de la skill. Abre el paso para ver las **Instrucciones** que siguió. [Sigue lo que hace Æven](./follow-the-work.md)
 
 ## Ver qué hay dentro
 

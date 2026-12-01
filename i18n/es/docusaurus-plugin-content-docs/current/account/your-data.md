@@ -1,25 +1,23 @@
 ---
 title: Tus datos
-description: Dónde viven tus archivos, tus conversaciones y tus cuentas conectadas, y cómo eliminarlos.
+description: Dónde viven tus archivos, tus conversaciones y tus cuentas conectadas, cómo descargarlo todo y cómo eliminarlo o eliminar tu cuenta.
 ---
 
 # Tus datos
 
-Æven trabaja con tus propios archivos, en tus propias carpetas, en tu propio computadora. Esta página dice qué se guarda y dónde.
+Æven trabaja con tus propios archivos, en tus propias carpetas, en tu propia computadora. Esta página dice qué se guarda y dónde, cómo llevarte una copia y cómo eliminarlo.
 
 ## En tu computadora
 
 - **Tus archivos** se quedan donde están. Æven los lee y los escribe en la carpeta que elegiste; no copia tus carpetas a ningún otro sitio.
 - **Las conversaciones y los ajustes** se guardan en la carpeta de datos propia de Æven en tu computadora, así que las conversaciones anteriores están ahí cuando vuelves a abrir la aplicación. Una copia también se sincroniza con tu cuenta, para que aparezcan en tus otros dispositivos.
-- **El estado de inicio de sesión** se guarda en ese computadora, así que no tienes que iniciar sesión otra vez en cada arranque.
+- **El estado de inicio de sesión** se guarda en esa computadora, así que no tienes que iniciar sesión otra vez en cada arranque.
 
-## En tus otros dispositivos
+## En tus otros dispositivos {#en-tus-otros-dispositivos}
 
-Inicia sesión con la misma cuenta en un segundo computadora y verás la misma memoria, las mismas conversaciones, los mismos ajustes y la misma personalización. Cada cambio se cifra en el dispositivo donde ocurre y se envía a tu cuenta; los otros dispositivos lo recogen, normalmente en menos de un segundo mientras ambos están conectados.
+Inicia sesión con la misma cuenta en una segunda computadora y verás la misma memoria, las mismas conversaciones, los mismos ajustes y la misma personalización. Cada cambio se cifra en el dispositivo donde ocurre y se envía a tu cuenta; los otros dispositivos lo recogen, normalmente en menos de un segundo mientras ambos están conectados. Las carpetas en las que trabajas también pueden seguirte.
 
-Una conversación sigue en el dispositivo donde Æven la respondió por última vez, porque ahí están los archivos que hizo y las tareas que inició. Con la aplicación de escritorio abierta, una conversación que escribes en [chat.aeven.io](https://chat.aeven.io) se ejecuta en tu computadora; si no hay ningún escritorio encendido, Æven responde en sus servidores, que aparecen como **Æven Cloud**. **Opciones → Elegir escritorio** elige en qué escritorio se ejecuta una conversación. Los archivos ya hechos se quedan en el dispositivo que los hizo. [Tu escritorio desde Æven Web](../using/desktop-from-web.md)
-
-**Settings → Sync** enumera los dispositivos de tu cuenta, muestra si este está al día y tiene **Sync this device**, que impide que una computadora se sincronice sin borrar lo que ya contiene. **Remove** quita un dispositivo de esa lista; una computadora que sigue con la sesión iniciada y sincronizando se vuelve a añadir la próxima vez que sincronice.
+**Ajustes → Cuenta → Sincronización** muestra si este dispositivo está al día, enumera tus dispositivos y te permite detener la sincronización de una computadora sin borrar lo que contiene. [Sincronización](sync.md)
 
 La copia sincronizada se guarda cifrada en los servidores de Æven. Al principio Æven tiene la clave que la abre; Æven no lee tu memoria, y el acceso está limitado a las personas que operan el servicio y queda registrado. Puedes activar el [cifrado de extremo a extremo](./encryption.md), en el que la clave se queda en tus propios dispositivos y Æven no puede abrir lo sincronizado.
 
@@ -29,21 +27,45 @@ Tu cuenta, tu plan y tu saldo de créditos viven con tu cuenta de Æven. La copi
 
 El contenido de una tarea se envía al modelo que la responde para producir la respuesta. [Elige un modelo](../using/models.md) dice qué modelo responde.
 
+## Descargarlo todo {#descargarlo-todo}
+
+**Ajustes → Cuenta → Tus datos → Exportar datos** lo descarga todo en un único archivo zip: tus chats, tus recuerdos, los archivos que Æven hizo para ti, las grabaciones y los ajustes, además de lo que los servidores de Æven guardan sobre tu cuenta: perfil, plan, pagos y uso. Nunca se incluyen contraseñas, tokens de acceso ni claves de cifrado.
+
+Elige **Exportar** y escoge dónde guardar el archivo (algunos navegadores lo dejan directamente en tus descargas); la descarga empieza al instante. La fila va contando mientras avanza y dice **Exportación guardada.** al terminar.
+
+| Mensaje | Qué hacer |
+| --- | --- |
+| **Ya hay una exportación en curso.** | Espera unos minutos a que termine y vuelve a intentarlo |
+| **No se pudo completar la exportación.** | Elige **Exportar** otra vez |
+
 ## Eliminar cosas
 
 | Para eliminar | Haz esto |
 | --- | --- |
 | Una conversación | Bórrala de la barra lateral |
-| Un enlace compartido | **Compartir → Gestionar** bajo cualquier respuesta, y la papelera junto al enlace — [Compartir una respuesta](/docs/using/share-a-response) |
-| Un recuerdo | Elimínalo en **Settings → Memory** |
-| Una conexión | Elimínala en **Settings → Connectors** o revócala en el proveedor |
-| Una skill que importaste | **Remove skill** en **Settings → Skills** |
-| Tu cuenta y sus datos | Usa la opción de eliminar de la página de la cuenta o escríbenos desde [aeven.io](https://aeven.io) |
+| Un enlace compartido | **Compartir → Gestionar** bajo cualquier respuesta, y la papelera junto al enlace — [Compartir una respuesta](../using/share-a-response.md) |
+| Un recuerdo | Elimínalo en **Ajustes → Memoria** |
+| Una conexión | Elimínala en **Ajustes → Conectores** o revócala en el proveedor |
+| Una skill que importaste | **Eliminar habilidad** en **Ajustes → Habilidades** |
+| Tu cuenta y todos sus datos | **Eliminar cuenta**: mira más abajo |
 
-Eliminar un bot detiene sus ejecuciones futuras; los archivos que ya produjo se quedan en tu carpeta hasta que los borres.
+Eliminar un bot detiene sus ejecuciones futuras; los archivos que ya produjo se quedan en tu carpeta hasta que los borres. Quitar o borrar las ejecuciones de un bot archiva sus conversaciones y no elimina nada. [Ejecuciones y resultados](../automation/bot-runs.md#clear)
+
+## Eliminar tu cuenta {#eliminar-tu-cuenta}
+
+**Ajustes → Cuenta → Tus datos → Eliminar cuenta** cierra tu cuenta. Antes, Æven enumera lo que se pierde y te pide que escribas el correo de tu cuenta y, si la verificación en dos pasos está activada, un código de tu aplicación de autenticación o un código de recuperación.
+
+Al confirmar:
+
+- Tu cuenta se cierra al instante y se cierra la sesión en todos tus dispositivos.
+- Tu plan no se renovará y pierdes el crédito que te quede.
+- **Tras 30 días se borra todo**: tu cuenta y tus chats, recuerdos, archivos y grabaciones en todos tus dispositivos y en Æven Cloud, junto con tus archivos sincronizados.
+
+¿Cambiaste de idea? Inicia sesión dentro de esos 30 días. Æven dice **Tu cuenta está programada para eliminarse** con la fecha; **Recuperar cuenta** lo devuelve todo como estaba, incluido el plan que terminó la eliminación.
 
 ## Relacionado
 
+- [Sincronización](sync.md)
+- [Tu cuenta](your-account.md)
 - [Lo que Æven recuerda](../using/memory.md)
 - [Conectores](../connections/connected-apps.md)
-- [Skills](../using/skills.md)
