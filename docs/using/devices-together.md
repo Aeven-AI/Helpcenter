@@ -22,7 +22,7 @@ A conversation stays with the device that last worked on it, because its files a
 
 ## Two devices at once
 
-Nothing is locked. A message sent while an answer is being written waits its turn and shows as queued on your devices.
+Nothing is locked. A message sent while an answer is being written follows **Settings → General → Enter while busy**, as it would on the device running the conversation: **Steer** sends it into the answer in progress, and **Queue** keeps it waiting its turn, shown as queued on your devices. A steer that arrives after that answer has finished gets an answer of its own.
 
 ## When a computer is off
 
