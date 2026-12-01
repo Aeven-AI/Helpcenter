@@ -5,7 +5,7 @@ description: Bots that earn their place — morning briefs, meeting prep, inbox 
 
 # Bots worth setting up
 
-A bot is a request that runs again on its own. The good ones replace something you do every week anyway, deliver the result where you will see it, and stay quiet when there is nothing to say. Each example below is what you type in the composer on the **Bots** page; Æven asks what it is missing, shows the task, what wakes it, its connectors and permissions, and saves nothing until you confirm. [Bots](/docs/automation/automations)
+A bot is a request that runs again on its own. The good ones replace something you do every week anyway, deliver the result where you will see it, and stay quiet when there is nothing to say. Each example below is what you type in the composer on the **Bots** page; Æven asks what it is missing, shows the task, what wakes it, its connectors and permissions, and saves nothing until you confirm. [Create or change a bot](/docs/automation/create-a-bot)
 
 **Runs on** says where each one lives. Bots that only need the web and your connected accounts run in **Æven Cloud** and keep working while your computer is off. Bots that need your files, your browser or your apps run on **your computer** while Æven is open there.
 
@@ -83,13 +83,13 @@ This one needs your browser, so it runs on your computer while Æven is open the
 
 > When a release is published in our app repository on GitHub, write a short announcement from its notes and post it in our Discord #announcements channel and our Telegram channel.
 
-The bot's page then shows the payload URL and secret to add as a webhook in the repository's settings. "When a release is published" matters: without it the bot also wakes for every draft and edit before publication.
+The bot's page then shows the payload URL and secret to add as a webhook in the repository's settings. "When a release is published" matters: without it the bot also wakes for every draft and edit before publication. [Start a bot from another service](/docs/automation/start-from-outside#github)
 
 **New lead** — Æven Cloud
 
 > When the website form posts a new lead, research the company, check whether we have mailed them before, and post a short profile with a suggested first message in #sales.
 
-A bot with an **inbound trigger** has a private address and a key; anything that posts to it starts a run. Use it for forms, monitoring alerts, or another service that should hand work to Æven.
+A bot with an **inbound trigger** has a private address and a key; anything that posts to it starts a run. Use it for forms, monitoring alerts, or another service that should hand work to Æven. [Start a bot from another service](/docs/automation/start-from-outside)
 
 ## A team of bots
 
@@ -97,7 +97,7 @@ A bot with an **inbound trigger** has a private address and a key; anything that
 
 > Set up a board: a researcher bot that collects this week's news on our market every Thursday, a writer bot that turns it into a newsletter draft in Notion, and a reviewer bot that checks the draft against our style guide and sends it back to the writer if it needs changes. Keep the board under 200,000 tokens a day.
 
-Each bot keeps its own connectors and permissions, hands work only to the bots you connected it to, and the board card shows the latest chain. [Boards](/docs/automation/automations#boards)
+Each bot keeps its own connectors and permissions, hands work only to the bots you connected it to, and the board card shows the latest chain. [Boards](/docs/automation/boards)
 
 ## How to make any bot more useful
 
@@ -106,13 +106,15 @@ Each bot keeps its own connectors and permissions, hands work only to the bots y
 - **Say what to do when there is nothing new.** "Skip the message if there are none" keeps a bot from becoming noise; the run is filed as **Nothing new**, and a string of them folds into one row.
 - **Say when to stop.** "Stop once the parcel is delivered" lets a bot pause itself when its job is done.
 - **Wake it on the event, not the clock.** "When new mail arrives", "thirty minutes before each meeting" or "when a release is published" runs exactly when there is something to do, instead of checking every hour.
-- **Give it only the connectors and permissions it needs.** A bot acts on its own connectors without asking and never asks in the middle of the night, so read them, not only the task. "Never send", "drafts only" and "do not delete" are worth writing into the request.
+- **Give it only the connectors and permissions it needs.** A bot acts on its own connectors without asking and never asks in the middle of the night, so read them, not only the task. "Never send", "drafts only" and "do not delete" are worth writing into the request. [What a bot may do](/docs/automation/bot-permissions)
 - **Try it once with Run now** before trusting the schedule, then type any change into **Change this bot…** on the bot's page.
-- **Check Runs on.** A bot that needs your files or browser runs only while Æven is open on your computer; keep **Run in the background** on. To move a bot, open it and choose **Choose where it runs**.
-- **Start from Ideas.** The **Bots** page has ideas grouped as For your role, Start the day, Plan the week, Stay informed, Work and money and Everyday life, and **Ideas for you** suggests bots from what Æven already knows about you.
+- **Check Runs on.** A bot that needs your files or browser runs only while Æven is open on your computer; keep **Run in the background** on. To move a bot, open it and choose **Choose where it runs**. [Where a bot runs](/docs/automation/where-bots-run)
+- **Put everything it needs in the request.** Each run starts fresh with only the task, and a bot cannot ask you questions while it runs: name the inbox, the channel, the folder and what to leave alone.
+- **Start from Ideas.** The **Bots** page has ideas grouped as For your role, Start the day, Plan the week, Stay informed, Work and money and Everyday life, and **Ideas for you** suggests bots from what Æven already knows about you. [Start from an idea](/docs/automation/create-a-bot#ideas)
 
 ## Related
 
 - [Bots](/docs/automation/automations)
+- [Create or change a bot](/docs/automation/create-a-bot)
 - [Put features together](/docs/tips/combine-features)
 - [Connectors](/docs/connections/connected-apps)

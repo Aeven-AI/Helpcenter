@@ -123,11 +123,11 @@ Puedes solicitar una lista actualizada de encargados del tratamiento en [privacy
 | Red de registro | 30 días después de registrarte |
 | Cualquier otra cosa en tu computadora | Hasta que la borres: no tenemos copia |
 
-Eliminar tu cuenta borra los datos de cuenta que guardamos, incluida la copia sincronizada y todo lo que Æven Web guardó para ti. Los demás archivos y conversaciones de tu computadora se quedan ahí, porque nunca fueron nuestros.
+Eliminar tu cuenta la cierra al instante y la borra 30 días después; si inicias sesión antes, se recupera. [Tus datos](../account/your-data.md#eliminar-tu-cuenta) El borrado elimina los datos de cuenta que guardamos, incluida la copia sincronizada y todo lo que Æven Web guardó para ti. Los demás archivos y conversaciones de tu computadora se quedan ahí, porque nunca fueron nuestros.
 
 ## 9. Tus derechos
 
-Tienes derecho a ver qué guardamos sobre ti, a que se corrija, a que se elimine, a recibirlo en un formato portátil, a oponerte al tratamiento basado en intereses legítimos y a retirar el consentimiento que diste. Escribe a [privacy@aeven.io](mailto:privacy@aeven.io); respondemos en un plazo de 30 días.
+Tienes derecho a ver qué guardamos sobre ti, a que se corrija, a que se elimine, a recibirlo en un formato portátil, a oponerte al tratamiento basado en intereses legítimos y a retirar el consentimiento que diste. Escribe a [privacy@aeven.io](mailto:privacy@aeven.io); respondemos en un plazo de 30 días. Para llevarte una copia tú mismo, **Ajustes → Cuenta → Tus datos → Exportar datos** descarga tus datos en un único archivo. [Tus datos](../account/your-data.md#descargarlo-todo)
 
 Si no estás satisfecho con nuestra respuesta, puedes reclamar ante la autoridad neerlandesa de protección de datos, la **Autoriteit Persoonsgegevens**, o ante la autoridad de control de tu lugar de residencia.
 

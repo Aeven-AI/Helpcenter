@@ -10,10 +10,10 @@ Cualquier respuesta de Æven puede convertirse en un enlace público: envíalo e
 ## Crear un enlace
 
 1. En la fila de acciones debajo de la respuesta, elige **Compartir**.
-2. El diálogo se abre con una **vista previa del enlace**: la tarjeta que muestra el enlace en WhatsApp, iMessage, Slack y otras apps. Tarda un momento en aparecer.
+2. El diálogo **Compartir mensaje** se abre con una **vista previa del enlace**: la tarjeta que muestra el enlace en WhatsApp, iMessage, Slack y otras apps. Tarda un momento en aparecer.
 3. Elige **Crear enlace**. Un indicador gira en el botón mientras se crea el enlace; después se copia, listo para pegar. En un teléfono o una tableta se abre en su lugar el menú para compartir del dispositivo.
 
-El enlace también aparece en el diálogo, con **Copiar enlace** al lado por si lo quieres otra vez.
+Después el enlace aparece en el diálogo, y el botón pasa a ser **Copiar enlace** por si lo quieres otra vez.
 
 Compartir de nuevo la misma respuesta no crea un segundo enlace. Actualiza la página detrás del enlace que ya tienes, así una respuesta corregida llega a todos los que lo tienen.
 
@@ -47,7 +47,18 @@ Tus enlaces pertenecen a tu cuenta de Æven, no a un dispositivo: la lista es la
 - **Hay un límite de 5.000 enlaces por cuenta.** Elimina algunos para hacer sitio.
 - **Las respuestas muy largas** pueden ser demasiado grandes para compartir; el diálogo lo indica.
 
+## Si no se puede compartir
+
+El diálogo explica por qué, debajo de la vista previa:
+
+| Mensaje | Qué hacer |
+| --- | --- |
+| Inicia sesión en tu cuenta de Aeven para compartir. | Inicia sesión y vuelve a compartir |
+| Esta respuesta es demasiado grande para compartirla. | Comparte una respuesta más corta, o pide a Æven una versión más breve |
+| Has alcanzado el límite de enlaces. Elimina algunos primero. | Elimina en **Gestionar** los enlaces que ya no necesites |
+| No se puede conectar con Aeven ahora mismo. Inténtalo de nuevo en un momento. | Comprueba tu conexión e inténtalo de nuevo en un momento |
+
 ## Relacionado
 
-- [Chat y archivos adjuntos](/docs/using/chat-and-attachments)
-- [Tus datos](/docs/account/your-data)
+- [El cuadro de mensaje y los adjuntos](./chat-and-attachments.md)
+- [Tus datos](../account/your-data.md)

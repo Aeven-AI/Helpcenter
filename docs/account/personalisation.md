@@ -18,17 +18,17 @@ Changes apply from your next message; nothing already in a conversation is rewri
 | Straight to the point | Brief and plain in every reply, personal topics included |
 | Playful | Light and casual, with room for humour |
 
-Automatic is the setting that surprises people least: it changes register as the conversation does. If you would rather have one tone everywhere, pick it and Æven stops adapting.
+Choosing a voice saves it; there is no button to press. Automatic is the setting that surprises people least: it changes register as the conversation does. If you would rather have one tone everywhere, pick it and Æven stops adapting.
 
-## Notes about your answers
+## Your preferences
 
-The notes field is for the rest: *"Keep it casual outside work. Answer in Dutch when I write Dutch. No bullet lists for personal things."* Say what you want and what you do not; both are read.
+**Your preferences** is for the rest, in your own words: *"Keep it casual outside work. Answer in Dutch when I write Dutch. No bullet lists for personal things."* Say what you want and what you do not; both are read.
 
-There is a length limit and the field counts as you type. Saving is enough — no restart, no new conversation.
+There is a length limit and the field counts as you type. Choose **Save**, and Æven uses it from your next message — no restart, no new conversation.
 
 ## The master prompt
 
-Below the notes sits the master prompt: the instructions that define who Æven is. Yours replace the built-in prompt for your own sessions, which is how you get an assistant with a different character rather than a differently tuned one. Reset returns to the built-in prompt.
+Below sits the **Master prompt**: the instructions that define who Æven is. Edit it and choose **Save**, and yours replaces the built-in prompt for your own sessions, which is how you get an assistant with a different character rather than a differently tuned one. While yours is in use, the heading is marked **Yours**; **Reset to default** returns to the built-in prompt.
 
 Delegated helpers keep the built-in prompt, so work Æven hands to a subagent behaves predictably whatever you write here.
 
@@ -42,4 +42,4 @@ Delegated helpers keep the built-in prompt, so work Æven hands to a subagent be
 
 - [What Æven remembers](/docs/using/memory)
 - [Your data](/docs/account/your-data)
-- [Account, plans and credits](/docs/account/plans-and-credits)
+- [Settings](/docs/account/settings)

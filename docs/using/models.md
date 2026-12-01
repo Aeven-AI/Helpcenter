@@ -1,6 +1,6 @@
 ---
 title: Choose a model
-description: Pick which AI model answers, what the difference means in practice, and what to do when one is unavailable.
+description: Pick which AI model answers and how hard it thinks, choose the models that make images and video, and what to do when a model is unavailable.
 ---
 
 # Choose a model
@@ -11,34 +11,50 @@ description: Pick which AI model answers, what the difference means in practice,
 
 The Æven models are included with the app and need no setup: they answer as soon as you are signed in, and your plan's credits pay for what you use. They are the recommended default — they are tuned for how Æven works, with its tools, approvals and long conversations, so a task that uses several steps and a few files behaves the way the rest of these pages describe.
 
-If a model is all you want from Æven, you never have to open this page's next section.
+If a model is all you want from Æven, you never have to open the pages on [providers](/docs/using/model-providers) or [subscriptions](/docs/using/model-subscriptions).
 
 ## Where the choice lives
 
-The model is set in the message box, not in a settings screen — it belongs to what you are about to ask. The control shows the model answering right now:
+The model is set in the message box, not in a settings screen — it belongs to what you are about to ask. The round button beside the message box, named **Model & effort** when you point at it, opens a small card:
 
 ![The model control in the composer, open: Model and Effort](/img/app/model-menu.png)
 
 *Model, and how hard it should think.*
 
-- **Model** picks who answers. The change applies to your next message; a conversation you already started keeps its model until you change it there.
-- **Effort** is how much reasoning the model spends before it answers. Higher is slower and better on hard questions; lower is faster for small ones.
+- **Model** shows the model answering now. Choose it to open the list of every model you can use, with the provider under each name and a search field at the top. A provider whose list could not be read appears as a row with the reason, so you can tell it is missing rather than empty.
+- **Effort** is how much reasoning the model spends before it answers. The levels are the ones that model offers, plus **Default**, which leaves it to the provider. Higher is slower and better on hard questions; lower is faster for small ones. A model that offers no levels shows no Effort row.
 
-**Settings → Models** is where a model is connected rather than chosen: your own key, an endpoint, or a local address, as below.
+Typing **/model** in the message box opens the same list.
 
-The name of the model answering is visible in the conversation, so you can tell which one produced a result you liked.
+## What a change applies to
 
-## Your own provider
+A model you pick applies to this conversation from your next message on. It is also remembered as the model new conversations start with. Other conversations you already started keep the model they had until you change it there.
 
-Your own key is a first-class way to run Æven, not a workaround. If your account is set up with your own API key, an OpenAI-compatible endpoint, or a model you subscribe to elsewhere, **Settings → Models** takes the key or the address and the model name. Saving is enough; no restart is needed.
+The model that answered is named in the conversation, so you can tell which one produced a result you liked.
 
-Running a model on your own machine counts as your own provider too: point Æven at its local address and it answers from there. The conversations, memory and connections stay where they were — they belong to Æven, not to the model.
+## Images and video
+
+Pictures and clips are made by their own models, chosen separately. In the message box, open **Settings** (the sliders button) and choose **Image model** or **Video model**; each opens a searchable list with the current choice marked. Typing **/image-model** or **/video-model** opens the same lists.
+
+The list holds the image or video models of every provider and subscription you have connected, minus the ones you switched off for that provider. Your choice is kept for the next images or clips in every conversation. [Images and video](/docs/using/images-and-video)
+
+## Adding more models
+
+- **Your own API key**, an OpenAI-compatible gateway, or a model running on your own machine: [Add a model provider](/docs/using/model-providers).
+- **A ChatGPT or Grok subscription** you already pay for: [Use an AI subscription](/docs/using/model-subscriptions).
+
+Whatever answers, the conversations, memory and connections stay where they were — they belong to Æven, not to the model.
 
 ## When a model is unavailable
 
-A message that fails usually reports why: a key that expired, a plan limit reached, or a service outage. [Fix a problem](/docs/help/troubleshooting) lists the common cases and what to do.
+If the model a conversation uses can no longer be reached — its provider was deleted, its key removed, or its subscription signed out — the message box says **This model is unavailable — select one to continue**. Pick another model in the same control and send again.
+
+A choice Æven cannot apply is refused on the spot, with the reason. A message that fails later usually reports why too: a key that expired, a plan limit reached, or a service outage. [Fix a problem](/docs/help/troubleshooting) lists the common cases and what to do.
 
 ## Related
 
+- [Add a model provider](/docs/using/model-providers)
+- [Use an AI subscription](/docs/using/model-subscriptions)
+- [Plugin settings](/docs/account/plugins) — which models helper agents may pick
 - [Plans and credits](/docs/account/plans-and-credits)
 - [What Æven remembers](/docs/using/memory)

@@ -5,7 +5,7 @@ description: "La voz, tus propias notas y el prompt maestro: qué cambia la form
 
 # Cómo te habla Æven
 
-Dos personas que hacen la misma pregunta quieren respuestas distintas. **Settings → Personalization** es donde dices cómo te gustan las tuyas: el tono, la longitud, el idioma, las cosas que debería dejar de hacer.
+Dos personas que hacen la misma pregunta quieren respuestas distintas. **Ajustes → Personalización** es donde dices cómo te gustan las tuyas: el tono, la longitud, el idioma, las cosas que debería dejar de hacer.
 
 Los cambios se aplican desde tu siguiente mensaje; nada de lo que ya está en una conversación se reescribe.
 
@@ -13,22 +13,22 @@ Los cambios se aplican desde tu siguiente mensaje; nada de lo que ya está en un
 
 | Voz | Cómo suena |
 | --- | --- |
-| Automatic | Lee el momento: breve y exacto para el trabajo, cálido y personal para la vida, alentador para el entrenamiento. Es la opción predeterminada |
-| Warm | Cálido y amable de verdad en cada respuesta, trabajo incluido |
-| Straight to the point | Breve y llano en cada respuesta, temas personales incluidos |
-| Playful | Ligero e informal, con espacio para el humor |
+| Automática | Lee el momento: breve y exacto para el trabajo, cálido y personal para la vida, alentador para el entrenamiento. Es la opción predeterminada |
+| Cálida | Cálido y amable de verdad en cada respuesta, trabajo incluido |
+| Directa | Breve y llano en cada respuesta, temas personales incluidos |
+| Juguetona | Ligero e informal, con espacio para el humor |
 
-Automatic es el ajuste que menos sorprende a la gente: cambia de registro a la vez que la conversación. Si prefieres un solo tono en todas partes, elígelo y Æven deja de adaptarse.
+Elegir una voz la guarda; no hay botón que pulsar. Automática es el ajuste que menos sorprende a la gente: cambia de registro a la vez que la conversación. Si prefieres un solo tono en todas partes, elígelo y Æven deja de adaptarse.
 
-## Notas sobre tus respuestas
+## Tus preferencias
 
-El campo de notas es para el resto: *«Mantén un tono informal fuera del trabajo. Respóndeme en neerlandés cuando te escriba en neerlandés. Nada de listas con viñetas para cosas personales.»* Di lo que quieres y lo que no; se leen las dos cosas.
+**Tus preferencias** es para el resto, con tus palabras: *«Mantén un tono informal fuera del trabajo. Respóndeme en neerlandés cuando te escriba en neerlandés. Nada de listas con viñetas para cosas personales.»* Di lo que quieres y lo que no; se leen las dos cosas.
 
-Hay un límite de longitud y el campo cuenta mientras escribes. Con guardar basta: ni reiniciar ni abrir una conversación nueva.
+Hay un límite de longitud y el campo cuenta mientras escribes. Elige **Guardar** y Æven lo usa desde tu próximo mensaje: ni reiniciar ni abrir una conversación nueva.
 
 ## El prompt maestro
 
-Debajo de las notas está el prompt maestro: las instrucciones que definen quién es Æven. El tuyo sustituye al prompt integrado en tus propias sesiones, y así obtienes un asistente con un carácter distinto en lugar de uno afinado de otra manera. Reset vuelve al prompt integrado.
+Debajo está el **Prompt maestro**: las instrucciones que definen quién es Æven. Edítalo y elige **Guardar**, y el tuyo sustituye al prompt integrado en tus propias sesiones; así obtienes un asistente con un carácter distinto en lugar de uno afinado de otra manera. Mientras el tuyo está en uso, el encabezado lleva la marca **Tuyo**; **Restaurar el original** vuelve al prompt integrado.
 
 Los ayudantes delegados conservan el prompt integrado, así que el trabajo que Æven pasa a un subagente se comporta de forma predecible, escribas lo que escribas aquí.
 
@@ -42,4 +42,4 @@ Los ayudantes delegados conservan el prompt integrado, así que el trabajo que �
 
 - [Lo que Æven recuerda](../using/memory.md)
 - [Tus datos](your-data.md)
-- [Cuenta, planes y créditos](plans-and-credits.md)
+- [Ajustes](settings.md)

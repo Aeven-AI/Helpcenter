@@ -1,6 +1,6 @@
 ---
 title: Elegir un modelo
-description: Elige qué modelo de IA responde, qué significa la diferencia en la práctica y qué hacer cuando uno no está disponible.
+description: Elige qué modelo de IA responde y cuánto piensa, elige los modelos que crean imágenes y video, y qué hacer cuando un modelo no está disponible.
 ---
 
 # Elegir un modelo
@@ -11,34 +11,50 @@ description: Elige qué modelo de IA responde, qué significa la diferencia en l
 
 Los modelos de Æven vienen incluidos con la aplicación y no necesitan configuración: responden en cuanto inicias sesión, y los créditos de tu plan pagan lo que usas. Son la opción predeterminada recomendada: están ajustados a cómo funciona Æven, con sus herramientas, sus aprobaciones y las conversaciones largas, así que una tarea que usa varios pasos y unos cuantos archivos se comporta como describen el resto de estas páginas.
 
-Si un modelo es todo lo que quieres de Æven, no hace falta que abras la siguiente sección de esta página.
+Si un modelo es todo lo que quieres de Æven, no hace falta que abras las páginas sobre [proveedores](./model-providers.md) ni [suscripciones](./model-subscriptions.md).
 
 ## Dónde está la elección
 
-El modelo se elige en el cuadro de mensaje, no en una pantalla de ajustes: pertenece a lo que estás a punto de preguntar. El control muestra el modelo que responde en este momento:
+El modelo se elige en el cuadro de mensaje, no en una pantalla de ajustes: pertenece a lo que estás a punto de preguntar. El botón redondo junto al cuadro de mensaje, que se llama **Modelo y esfuerzo** cuando pasas el puntero por encima, abre una pequeña tarjeta:
 
-![El control de modelo en el cuadro de mensaje, abierto: Model y Effort](/img/app/model-menu.png)
+![El control de modelo en el cuadro de mensaje, abierto: Modelo y Esfuerzo](/img/app/model-menu.png)
 
-*Model, y cuánto debe esforzarse en pensar.*
+*El modelo, y cuánto debe esforzarse en pensar.*
 
-- **Model** elige quién responde. El cambio se aplica a tu siguiente mensaje; una conversación que ya empezaste mantiene su modelo hasta que lo cambies allí.
-- **Effort** es cuánto razonamiento dedica el modelo antes de responder. Más alto es más lento y mejor en preguntas difíciles; más bajo es más rápido en las pequeñas.
+- **Modelo** muestra el modelo que responde ahora. Elígelo para abrir la lista de todos los modelos que puedes usar, con el proveedor bajo cada nombre y un campo de búsqueda arriba. Un proveedor cuya lista no se pudo leer aparece como una fila con el motivo, para que sepas que falta y no que está vacío.
+- **Esfuerzo** es cuánto razonamiento dedica el modelo antes de responder. Los niveles son los que ofrece ese modelo, más **Predeterminado**, que lo deja en manos del proveedor. Más alto es más lento y mejor en preguntas difíciles; más bajo es más rápido en las pequeñas. Un modelo que no ofrece niveles no muestra la fila Esfuerzo.
 
-**Settings → Models** es donde un modelo se conecta en lugar de elegirse: tu propia clave, un endpoint o una dirección local, como se explica abajo.
+Escribir **/model** en el cuadro de mensaje abre la misma lista.
 
-El nombre del modelo que responde se ve en la conversación, así puedes saber cuál produjo un resultado que te gustó.
+## A qué se aplica un cambio
 
-## Tu propio proveedor
+El modelo que eliges se aplica a esta conversación desde tu siguiente mensaje. También se recuerda como el modelo con el que empiezan las conversaciones nuevas. Las demás conversaciones que ya empezaste conservan su modelo hasta que lo cambies allí.
 
-Tu propia clave es una forma de primera clase de usar Æven, no una solución provisional. Si tu cuenta está configurada con tu propia clave de API, un endpoint compatible con OpenAI o un modelo al que estás suscrito en otro sitio, **Settings → Models** acepta la clave o la dirección y el nombre del modelo. Basta con guardar; no hace falta reiniciar.
+El modelo que respondió aparece en la conversación, así puedes saber cuál produjo un resultado que te gustó.
 
-Ejecutar un modelo en tu propia máquina también cuenta como tu propio proveedor: apunta Æven a su dirección local y responde desde ahí. Las conversaciones, la memoria y las conexiones se quedan donde estaban: pertenecen a Æven, no al modelo.
+## Imágenes y video {#images-and-video}
 
-## Cuando un modelo no está disponible
+Las imágenes y los clips los crean sus propios modelos, que se eligen aparte. En el cuadro de mensaje, abre **Ajustes** (el botón de los controles deslizantes) y elige **Modelo de imagen** o **Modelo de video**; cada uno abre una lista con búsqueda y la elección actual marcada. Escribir **/image-model** o **/video-model** abre las mismas listas.
 
-Un mensaje que falla normalmente explica por qué: una clave caducada, un límite del plan alcanzado o una caída del servicio. [Solucionar un problema](../help/troubleshooting.md) enumera los casos habituales y qué hacer.
+La lista reúne los modelos de imagen o de video de todos los proveedores y suscripciones que conectaste, menos los que desactivaste para ese proveedor. Tu elección se conserva para las próximas imágenes o clips en todas las conversaciones. [Imágenes y vídeo](./images-and-video.md)
+
+## Añadir más modelos
+
+- **Tu propia clave de API**, una pasarela compatible con OpenAI o un modelo que se ejecuta en tu propia máquina: [Añadir un proveedor de modelos](./model-providers.md).
+- **Una suscripción a ChatGPT o Grok** que ya pagas: [Usar una suscripción de IA](./model-subscriptions.md).
+
+Responda quien responda, las conversaciones, la memoria y las conexiones se quedan donde estaban: pertenecen a Æven, no al modelo.
+
+## Cuando un modelo no está disponible {#cuando-un-modelo-no-esta-disponible}
+
+Si ya no se puede llegar al modelo que usa una conversación —se eliminó su proveedor, se quitó su clave o se cerró la sesión de su suscripción—, el cuadro de mensaje dice **Este modelo no está disponible: elige uno para continuar**. Elige otro modelo en el mismo control y vuelve a enviar.
+
+Una elección que Æven no puede aplicar se rechaza en el acto, con el motivo. Un mensaje que falla más tarde también suele explicar por qué: una clave caducada, un límite del plan alcanzado o una caída del servicio. [Solucionar un problema](../help/troubleshooting.md) enumera los casos habituales y qué hacer.
 
 ## Relacionado
 
-- [Cuenta, planes y créditos](../account/plans-and-credits.md)
+- [Añadir un proveedor de modelos](./model-providers.md)
+- [Usar una suscripción de IA](./model-subscriptions.md)
+- [Ajustes de complementos](../account/plugins.md): qué modelos pueden elegir los agentes auxiliares
+- [Planes y créditos](../account/plans-and-credits.md)
 - [Lo que Æven recuerda](./memory.md)

@@ -5,7 +5,7 @@ description: Deja abierta la aplicación de escritorio y una conversación en ch
 
 # Tu escritorio desde Æven Web
 
-[chat.aeven.io](https://chat.aeven.io) trabaja en nuestros servidores, en un entorno aislado. Deja la aplicación de escritorio de Æven abierta y con la sesión iniciada, y una conversación que escribes en la web se ejecuta en tu computadora: Æven puede usar tus carpetas, tus aplicaciones, el control del equipo y el navegador junto a la conversación, desde cualquier navegador, también el del teléfono. No hay nada que configurar. Es lo que también significa la Æ de Æven: **Almost Everywhere** (casi en todas partes).
+[chat.aeven.io](https://chat.aeven.io) trabaja en nuestros servidores, en un entorno aislado. Deja la aplicación de escritorio de Æven abierta y con la sesión iniciada, y una conversación que escribes en la web se ejecuta en tu computadora: Æven puede usar tus carpetas, tus aplicaciones y el uso del equipo, desde cualquier navegador, también el del teléfono. No hay nada que configurar. Es lo que también significa la Æ de Æven: **Almost Everywhere** (casi en todas partes).
 
 ## Dónde se ejecuta cada cosa
 
@@ -26,11 +26,20 @@ Elige **Opciones** arriba en la conversación y luego **Elegir escritorio**. La 
 - **Vuelve a pulsar el escritorio marcado** para quitar la selección: en la web, la conversación vuelve a ejecutarse en Æven Cloud.
 - **Un escritorio desconectado** no se puede elegir. Al pulsarlo se explica que podrás elegirlo cuando esté encendido y que, hasta entonces, la conversación continúa en Æven Cloud.
 
+Si tu cuenta todavía no tiene ningún escritorio, la lista lo dice: instala Æven en tu computadora e inicia sesión con la misma cuenta.
+
 Nada de esto está disponible mientras Æven responde; elige cuando termine la respuesta.
 
 ## Desde la aplicación de escritorio
 
 Con más de un escritorio en tu cuenta, las **Opciones** de la aplicación de escritorio también tienen **Elegir escritorio**. **Este equipo** aparece primero en la lista y luego los demás escritorios. Elige otro escritorio y la conversación se ejecuta ahí desde todos los dispositivos —este equipo, la web y tus otros escritorios— mientras ese escritorio esté encendido. Elige **Este equipo** para traerla de vuelta.
+
+## Cuando algo necesita la aplicación de escritorio {#when-something-needs-the-desktop-app}
+
+Algunas cosas solo ocurren en tu propia computadora. En Æven Web, elegir **Grabadora** o **Emulador de dispositivos** en la barra lateral derecha abre una ventana titulada **Disponible en Aeven para escritorio**, que explica por qué. La misma ventana se abre cuando una conversación trabaja en una carpeta de tu computadora y ningún escritorio la está ejecutando, y cuando Æven la ofrece porque lo que pediste necesita tu computadora, como trabajar en sus aplicaciones o con un modelo local.
+
+- **Abrir en Aeven para escritorio** abre la misma conversación en la aplicación de escritorio de esta computadora.
+- **Descargar Aeven** abre la página de descarga. Si pulsaste **Abrir en Aeven para escritorio** y no pasó nada, la ventana dice **¿No se abrió nada? Instala primero Aeven para escritorio.**
 
 ## Apagar un escritorio
 

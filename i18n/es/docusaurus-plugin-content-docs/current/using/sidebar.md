@@ -5,50 +5,100 @@ description: Espacios de trabajo, sesiones, búsqueda y las opciones de vista qu
 
 # La barra lateral
 
-La barra lateral izquierda es donde se guarda tu trabajo: las carpetas que has abierto y las conversaciones que has tenido en ellas. Todo lo demás en Æven se abre desde aquí.
+La barra lateral izquierda es donde se guarda tu trabajo: las carpetas en las que trabajas y las conversaciones que has tenido en ellas. Todo lo demás en Æven se abre desde aquí.
 
-## Espacios de trabajo y sesiones
+## Empezar una conversación
 
-Un **espacio de trabajo** es una carpeta que elegiste, listada por su nombre. Debajo están sus **sesiones**: las conversaciones que ocurrieron en esa carpeta, de la más reciente a la más antigua.
+**Chat**, arriba, inicia una conversación nueva en el espacio de trabajo en el que estás. La fila de cada espacio de trabajo tiene también un botón **Chat nuevo**, que aparece al señalar la fila, para iniciar una en ese espacio de trabajo. Si ese espacio de trabajo ya tiene una conversación nueva en la que aún no has escrito, Æven te lleva de vuelta a ella, con lo que hubieras escrito, en lugar de abrir otra.
 
-- **New Session** inicia una conversación en el espacio de trabajo seleccionado.
-- **Add workspace** abre el selector de carpetas y añade otra carpeta a la lista.
-- Una conversación que no se inició en una carpeta aparece bajo **Ungrouped**.
+Antes de enviar el primer mensaje todavía puedes cambiar de espacio de trabajo. [Elegir una carpeta](./choose-a-folder.md)
 
-Haz clic derecho en un espacio de trabajo para cambiarle el nombre, vincular otra carpeta o eliminarlo. Eliminarlo lo quita de la lista; la carpeta y los registros de sus sesiones siguen en el disco, y sus sesiones quedan archivadas.
+Bajo **Chat** hay tres filas más: **Bots** abre tus [bots](../automation/automations.md), **Creado** abre [todo lo que Æven ha creado](./created.md) e **Inspiración** abre [ideas listas para imágenes, vídeos, presentaciones y currículums](./images-and-video.md#inspiración).
 
-## Agrupar por
+## Espacios de trabajo
 
-**View options → Group by** decide sobre qué se agrupa la lista:
+Un **espacio de trabajo** es una carpeta que elegiste, listada por su nombre. Debajo están sus **sesiones**: las conversaciones que ocurrieron en esa carpeta. Cada espacio de trabajo muestra cinco al principio; **Mostrar todo** enumera el resto y **Mostrar menos** las vuelve a plegar. Haz clic en la fila de un espacio de trabajo para plegarlo o desplegarlo.
+
+![El menú Opciones de un espacio de trabajo: Renombrar, Vincular espacio de trabajo y Eliminar espacio de trabajo](/img/app/workspace-menu.png)
+
+*Señala un espacio de trabajo y elige ⋯ para abrir su menú.*
+
+- **Chats** es el espacio de trabajo que viene con Æven, para las conversaciones que no necesitan una carpeta tuya. No se puede renombrar, eliminar ni mover. [Dónde queda tu trabajo](./where-your-work-lands.md)
+- **Runs** reúne una conversación por cada ejecución de tus [bots](../automation/automations.md), mientras haya alguna.
+- **Agregar espacio de trabajo** (el botón de carpeta de arriba) añade otra carpeta e inicia una conversación en ella. [Elegir una carpeta](./choose-a-folder.md)
+- Una conversación que no pertenece a ningún espacio de trabajo aparece bajo **Sin grupo**.
+
+Señala un espacio de trabajo y elige **Opciones** (⋯) para abrir su menú:
+
+| Opción | Qué hace |
+| --- | --- |
+| **Renombrar** | Cambia el nombre que aparece en la lista. Dos espacios de trabajo no pueden llamarse igual |
+| **Vincular espacio de trabajo** | Asocia el espacio de trabajo a una carpeta de esta computadora: una que se movió, o la carpeta correcta para un espacio de trabajo que vino de otra computadora |
+| **Eliminar espacio de trabajo** | Lo quita de la lista. La carpeta y los registros de sesiones siguen en el disco, y sus sesiones se archivan |
+
+El mismo menú muestra el estado de los archivos del espacio de trabajo cuando se están sincronizando con tus otras computadoras, con **Instalar Git** y **Comparar versiones** cuando hacen falta. [Los archivos del espacio de trabajo en todas tus computadoras](./workspace-sync.md)
+
+## Sesiones
+
+Cada fila de sesión muestra el nombre de la conversación y una marca de en qué punto está:
+
+| Marca | Significado |
+| --- | --- |
+| Girando | Æven está trabajando en ella, o siguen en marcha ayudantes o [trabajos](./background-jobs.md) que inició |
+| Bocadillo con signo de interrogación | Te está esperando: una aprobación, un plan por revisar o una pregunta |
+| Bocadillo vacío | No hay nada en marcha |
+| Despertador | Tiene una tarea programada |
+
+Una conversación a la que todavía se le está poniendo nombre muestra **Sesión nueva** hasta que llega su nombre. Las conversaciones que llevan los agentes auxiliares no tienen fila propia; llegas a ellas desde la conversación que los inició. [Agentes auxiliares](./helper-agents.md)
+
+Haz clic en una fila para abrirla. En un navegador, Cmd-clic, Ctrl-clic o el clic central la abren en una pestaña o ventana nueva.
+
+Señala una sesión y elige **Opciones** (⋮) para **Renombrar**, **Bifurcar sesión** y **Archivar sesión**, o **Desarchivar sesión** en una archivada. El menú **Opciones** de la propia conversación también los tiene, junto con **Exportar sesión** y **Mover a espacio de trabajo**. [Mover, bifurcar, exportar o archivar una conversación](./conversation-menu.md)
+
+## Opciones de vista
+
+**Opciones de vista** (el botón de controles deslizantes de arriba) decide cómo se presenta la lista.
+
+![El menú Opciones de vista: Agrupar por, Ordenar por y Mostrar](/img/app/view-options.png)
+
+*Las marcas indican lo que usa la lista ahora.*
+
+### Agrupar por
 
 | Ajuste | La lista muestra |
 | --- | --- |
-| Por espacio de trabajo | Un grupo por espacio de trabajo: la carpeta a la que pertenece cada conversación. Es lo predeterminado |
-| Por estado | Agrupa según en qué punto está una conversación y no según dónde ocurrió, con todo lo que no tiene estado reunido bajo **Ungrouped** |
+| **Por espacio de trabajo** | Un grupo por espacio de trabajo. Es lo predeterminado |
+| **Por estado** | Tres grupos según en qué punto está cada conversación: **Requiere tu respuesta** (te espera), **En curso** (Æven o sus ayudantes están ocupados) y **Trabajo completado** |
 
-Por espacio de trabajo responde a "¿dónde estaba trabajando?"; por estado responde a "¿qué sigue abierto?". Cambia de uno a otro cuando la otra sea la pregunta que tienes: nada se mueve ni se renombra, solo cambia la agrupación.
+Por espacio de trabajo responde a «¿dónde estaba trabajando?»; por estado responde a «¿qué me necesita?». Una conversación pasa sola de un grupo de estado a otro cuando cambia su estado. Cambia de agrupación cuando la otra sea la pregunta que tienes: nada se mueve ni se renombra, solo cambia la agrupación.
 
-## Ordenar por
+### Ordenar por
 
-**View options → Order by** decide el orden dentro de cada grupo: **Last updated**, lo predeterminado, o **Manual**, donde ordenas las sesiones tú mismo arrastrándolas y la disposición se queda como la dejaste.
+Con **Por espacio de trabajo**, **Ordenar por** decide el orden:
 
-## Mostrar
+- **Última actualización**, lo predeterminado: **Runs** y **Chats** se quedan arriba y, debajo, van primero los espacios de trabajo y las conversaciones con actividad más reciente.
+- **Manual**: ordenas la lista tú mismo arrastrando las sesiones dentro de su espacio de trabajo, y los espacios de trabajo entre sí. La disposición se queda como la dejaste. **Runs** se queda arriba y **Chats** no se puede arrastrar.
 
-- **Mostrar ejecuciones** añade el grupo de ejecuciones: una conversación por cada ejecución de tus [bots](../automation/automations.md).
-- **Show archived** añade el grupo **Archived conversations** a la lista. Las sesiones archivadas conservan su historial y se pueden desarchivar desde su menú; archivar es la forma de despejar la lista sin borrar nada.
+### Mostrar
+
+- **Mostrar ejecuciones** muestra el grupo **Runs**. Está activado de forma predeterminada.
+- **Mostrar archivadas** añade **Conversaciones archivadas** al final de la lista. Archivar es la forma de despejar la lista sin borrar nada. Archivar la conversación de una ejecución de un bot también quita esa ejecución de la lista de ejecuciones del bot, y desarchivarla la devuelve. [Ejecuciones y resultados](../automation/bot-runs.md#clear)
 
 ## Búsqueda
 
-El campo de la parte superior busca en tus conversaciones. Al escribir se buscan coincidencias en los nombres de sesión al momento; la búsqueda en el contenido mira también dentro de ellas y necesita **Session search** activado en **Settings → Plugin settings**.
+La lupa de arriba abre la búsqueda. Sin nada escrito, enumera tus **Sesiones recientes**.
 
-Los resultados dicen qué son: cuando la búsqueda en el contenido está desactivada o no se pudo completar, Æven lo dice y muestra solo coincidencias en el nombre. Una consulta muy amplia devuelve los primeros resultados y te pide que la concretes, en lugar de fingir que lo mostró todo.
+Escribe para buscar: los nombres de conversaciones y de espacios de trabajo coinciden al momento, y las coincidencias dentro de las conversaciones llegan un instante después, con las palabras que coincidieron. Elegir una coincidencia dentro de una conversación la abre en ese mensaje. Pulsa Esc para cerrar la búsqueda.
 
-## El menú de la sesión
+Buscar dentro de las conversaciones necesita **Búsqueda en sesiones** activada en **Ajustes → Ajustes de complementos**. [Ajustes de complementos](../account/plugins.md) Cuando está desactivada, o no pudo terminar, la búsqueda lo dice y muestra solo coincidencias por nombre. Una búsqueda muy amplia muestra los primeros resultados y te pide que la concretes.
 
-Haz clic derecho en una sesión para **Rename**, **Fork session**, **Archive session** y, en una archivada, **Unarchive session**. Hacer un fork copia una conversación hasta este momento en una sesión nueva, así que puedes probar otra dirección sin perder la original. [Dónde queda tu trabajo](./where-your-work-lands.md)
+## Ocultarla y cambiar su tamaño
+
+El botón de arriba a la izquierda de la conversación, **Cerrar barra lateral** o **Abrir barra lateral**, pliega la barra lateral y la vuelve a mostrar. Arrastra su borde para ensancharla o estrecharla. En una ventana estrecha se abre sobre la conversación y se vuelve a plegar en cuanto abres algo.
 
 ## Relacionado
 
-- [Elige una carpeta](./choose-a-folder.md)
-- [Chat y archivos adjuntos](./chat-and-attachments.md)
+- [Elegir una carpeta](./choose-a-folder.md)
+- [Mover, bifurcar, exportar o archivar una conversación](./conversation-menu.md)
+- [La barra lateral derecha](./right-sidebar.md)
 - [Bots](../automation/automations.md)

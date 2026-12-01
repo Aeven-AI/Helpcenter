@@ -1,0 +1,113 @@
+---
+title: El panel Archivos
+description: Explora la carpeta de la conversación, abre y edita archivos junto al chat, recupera una versión anterior y deja que Æven te muestre archivos mientras trabaja.
+---
+
+# El panel Archivos
+
+El panel **Archivos** muestra la carpeta en la que trabaja la conversación, en forma de árbol, y abre cualquier archivo de ella junto al chat. Puedes leer, editar, renombrar y eliminar ahí sin salir de Æven, y Æven puede abrirte archivos en él.
+
+## Abrirlo
+
+Abre la [barra lateral derecha](./right-sidebar.md) y elige **Archivos**. También se abre cuando haces clic en un archivo que Æven creó en una respuesta y cuando Æven te enseña un archivo por su cuenta. [Archivos que Æven creó o editó](./produced-files.md)
+
+## Encontrar un archivo
+
+Haz clic en una carpeta para abrirla; las carpetas se cargan a medida que las abres. Los archivos y carpetas que el proyecto oculta de forma predeterminada, como `.git` o `node_modules`, no aparecen; haz clic derecho en una parte vacía del árbol y elige **Mostrar archivos ignorados** para verlos.
+
+**Buscar archivos**, arriba, encuentra archivos y carpetas por su nombre en cualquier lugar de la carpeta. Elige un resultado para abrirlo. Una búsqueda muy amplia muestra las primeras coincidencias y te pide que la afines.
+
+El árbol se mantiene al día solo: los archivos que Æven u otra aplicación añade o quita aparecen y desaparecen por su cuenta. **Actualizar** lo vuelve a cargar cuando quieras asegurarte.
+
+| Tecla | En el árbol |
+| --- | --- |
+| Flechas arriba y abajo | Moverse entre filas |
+| Flechas derecha e izquierda | Abrir o cerrar una carpeta |
+| Intro | Abrir el archivo o la carpeta |
+| F2 | Renombrar |
+| Supr, o Cmd+Retroceso / Ctrl+Retroceso | Eliminar |
+| Cmd+N o Ctrl+N | Nuevo archivo |
+| Cmd+Mayús+N o Ctrl+Mayús+N | Nueva carpeta |
+
+## Clic derecho en un archivo o una carpeta
+
+| Opción | Qué hace |
+| --- | --- |
+| **Abrir** | Abre el archivo en el panel |
+| **Abrir con** | Lo abre en otra aplicación de tu computadora, o lo muestra en Finder o en el Explorador. Solo en la app de escritorio |
+| **Abrir en una pestaña nueva** | Abre el archivo en una segunda pestaña de Archivos |
+| **Mostrar en Finder** / **Mostrar en Explorer** | En una carpeta: la muestra en tu gestor de archivos. Solo en la app de escritorio |
+| **Descargar** | Descarga una copia |
+| **Nuevo archivo…**, **Nueva carpeta…** | En una carpeta: crea uno dentro; escribe el nombre y pulsa Intro |
+| **Cambiar nombre…** | Le cambia el nombre ahí mismo |
+| **Duplicar** | Hace una copia a su lado |
+| **Eliminar…** | Pregunta antes. En una computadora con papelera, el elemento va a la papelera, desde donde puedes restaurarlo (**Mover a la papelera**); si no, se elimina para siempre (**Eliminar**) |
+| **Copiar ruta**, **Copiar ruta relativa** | Copia su ruta completa, o su ruta dentro de la carpeta |
+
+Cuando la conversación solo puede leer archivos, las opciones que cambian algo aparecen en gris y dicen **Solo lectura**. Eso depende del ajuste de permisos de la conversación. [Lo que Æven pregunta antes de actuar](./approvals.md)
+
+## Leer un archivo
+
+Un archivo se abre en lugar del árbol, o a su lado cuando la barra es lo bastante ancha. La barra de encima muestra dónde está el archivo; haz clic en una carpeta de esa ruta para mostrarla en el árbol.
+
+| Archivo | Cómo se muestra |
+| --- | --- |
+| Texto y código | En un editor, con colores según el lenguaje |
+| Markdown | Como texto con formato |
+| Imágenes, video, audio | Como imagen o con un reproductor |
+| Páginas web (HTML) | Como la página en funcionamiento, o como su código fuente |
+| Películas Motion | Como la película. [Películas Motion](./motion-films.md) |
+
+Una página web tiene un campo de ruta en lugar de la ruta de la carpeta: escribe otra página del mismo sitio y pulsa Intro para ir a ella, o sigue los propios enlaces de la página. **Mostrar el código fuente** y **Mostrar la página renderizada** alternan entre el código y la página.
+
+Los PDF, Word, Excel, PowerPoint y otros documentos necesitan su propia aplicación: en la app de escritorio se abren en ella y en Æven Web se descargan.
+
+**Más opciones** (el ⋮ de la barra del archivo) reúne **Recargar archivo**, **Descargar archivo**, **Versiones anteriores** y **Mostrar árbol de archivos** u **Ocultar árbol de archivos**. En la app de escritorio, el botón con el icono de la aplicación abre el archivo en su aplicación habitual, y la flecha de al lado enumera las demás que pueden abrirlo. **Cerrar archivo** (×) vuelve al árbol.
+
+## Editar un archivo
+
+Haz clic en un archivo de texto o de código y escribe. Tus cambios se guardan solos un segundo después de que dejes de escribir, cuando pulsas Cmd+S o Ctrl+S, y cuando cierras el archivo. Un punto después del nombre del archivo en la pestaña significa que hay algo sin guardar.
+
+Haz clic derecho en el editor para **Deshacer**, **Rehacer**, **Cortar**, **Copiar**, **Pegar** y **Seleccionar todo**, y para **Ajustar líneas** y **Mostrar números de línea**, que se quedan como los dejes para el siguiente archivo.
+
+Un archivo muy grande se abre mostrando su primera parte, en solo lectura, con **Se muestran las primeras líneas de un archivo más largo**.
+
+### Cuando el archivo cambia en otro sitio
+
+Cuando Æven, otra aplicación u otra de tus computadoras cambia el archivo abierto, el texto nuevo aparece en su lugar y una barra de color en el margen marca cada cambio: verde para las líneas añadidas, azul para las cambiadas y rojo donde se quitaron líneas. Haz clic en una barra para ver las líneas como estaban y luego elige **Conservar** o **Revertir**. Revertir es una edición normal y se guarda como las tuyas.
+
+Si el archivo cambia mientras tienes cambios sin guardar, Æven pregunta cuál conservar:
+
+| Mensaje | Tus opciones |
+| --- | --- |
+| **“…” cambió mientras lo editabas** | **Usar la versión nueva** descarta tus cambios sin guardar; **Conservar mis cambios** guarda los tuyos encima |
+| **“…” se eliminó mientras lo editabas** | **Seguir editando** para copiar lo que necesites, o **Descartar mis cambios** |
+| **No se pudo guardar “…”** | **Reintentar**, o **Cerrar** y decidir más tarde |
+
+## Versiones anteriores
+
+En la app de escritorio, Æven guarda las versiones anteriores de un archivo: el texto justo antes de cada cambio que Æven hace con sus herramientas de archivos, y justo antes de tus propias ediciones en el panel. Los cambios hechos por comandos u otras aplicaciones no dejan versión.
+
+Elige **Más opciones → Versiones anteriores**. La lista nombra cada versión, como **Antes de la edición de Æven · 14:32** o **Antes de tu edición · 14:35**; elige una para ver qué ha cambiado desde entonces. **Restaurar esta versión** la devuelve al editor y se guarda como cualquier edición.
+
+Para revisar lo que Æven acaba de cambiar, haz clic derecho en un archivo de una respuesta y elige **Revisar cambios**: se abre la misma ventana, en la versión de antes del último cambio de Æven. [Archivos que Æven creó o editó](./produced-files.md)
+
+Æven Web no guarda versiones anteriores.
+
+## Æven y el panel Archivos
+
+Æven sabe qué archivos tienes abiertos en pestañas de Archivos, y dónde está en pausa un video o una película que estás viendo. Puedes hablar de ellos directamente: «revisa el archivo que tengo abierto», «¿qué falla en este momento del video?».
+
+Æven también puede usar el panel por sí mismo: abrir o cerrar un archivo, mostrar una carpeta, buscar, alternar una página entre la versión en funcionamiento y el código, y reproducir, pausar o saltar en un video. Su puntero muestra la fila que abrió.
+
+Æven solo llega a un panel Archivos en una ventana que esté mostrando la conversación. Cuando la conversación no está abierta en ningún sitio, Æven te pide que la abras.
+
+## Archivos fuera de la carpeta
+
+Cuando tú o Æven abrís un archivo que no está en la carpeta de la conversación, como algo que Æven creó en tu carpeta de Æven, el árbol de al lado muestra la carpeta de ese archivo, en solo lectura.
+
+## Relacionado
+
+- [La barra lateral derecha](./right-sidebar.md)
+- [Dónde queda tu trabajo](./where-your-work-lands.md)
+- [Elegir una carpeta](./choose-a-folder.md)

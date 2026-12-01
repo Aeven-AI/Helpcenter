@@ -1,38 +1,73 @@
 ---
 title: The browser
-description: Watch Æven browse in the sidebar, or let it work in your own Chrome, Brave or Edge through the Æven extension.
+description: The browser beside the conversation — tabs, the address bar, the toolbar and its More menu, links, and the moments Æven hands a step to you.
 ---
 
 # The browser
 
-Æven can open websites, read them, and click and type in them for you. You watch it happen: a pointer moves to each link, button and field before Æven acts.
+Æven can open websites, read them, and click and type in them for you. In the desktop app it does this in a browser beside the conversation, where you watch it happen: a pointer moves to each link, button and field before Æven acts, and the address bar fills in as it types an address.
 
-## In the sidebar
+The browser beside the conversation is part of the desktop app. On Æven Web, Æven works in your own browser instead, through the Æven extension. [Æven in your own browser](/docs/using/browser-extension)
 
-Ask Æven to open a site — "open linkedin", "find the opening hours on their website" — and it opens in the **Browser** in the right sidebar. Each **Browser** pill is a tab; Æven can open more than one and switches between them with its pointer.
+## Opening it
 
-- The toolbar works for you and for Æven: back, forward, reload, copy a screenshot, and the **More** menu for zoom, appearance, and opening the page in Chrome.
-- When a step is yours — signing in, a captcha, confirming a payment — Æven shows a short message saying what to do and waits for you. It never types your passwords.
-- Æven asks before it reads your clipboard, searches the pages you visited, clears cookies, or uses tools a site offers to assistants.
+Ask Æven to open a site — "open linkedin", "find the opening hours on their website" — and it opens in the **Browser** in the right sidebar. You can also open the right sidebar and choose **Browser** yourself.
+
+Each **Browser** pill is a tab. Æven can open more than one and switches between them with its pointer; to open another yourself, use the **+** at the end of the pills and choose **Browser**. Each tab remembers its page in that conversation, so coming back to the conversation shows where you left off.
+
+Sites you sign in to in this browser stay signed in, in every conversation. The sign-ins belong to your Æven account, so another account on the same computer has its own.
+
+## The toolbar
+
+| Control | What it does |
+| --- | --- |
+| **Back**, **Forward** | Moves through the tab's history |
+| **Refresh** | Reloads the page; while a page loads, the same button is **Stop** |
+| Address bar | Type a web address, or words to search for. Suggestions come from the pages you visited here and from your search engine; use the arrow keys and Enter to pick one, Escape to close them |
+| **Open in Chrome** | Inside the address bar, named after the browser on your computer (Chrome, Edge, Brave…). Opens the page in a separate window of that browser that Æven keeps for its own work, with its own sign-ins rather than those of your everyday browser |
+| **Copy screenshot** | Copies the visible page to your clipboard as an image, ready to paste into a message or a document. **Screenshot copied** confirms it |
+| **More** | The menu below |
+
+The search engine for words typed in the address bar is set in **Settings → General → Search engine**: **Google** or **DuckDuckGo**.
+
+## The More menu
+
+| Item | What it does |
+| --- | --- |
+| **Hard reload** | Reloads the page without using anything saved from earlier visits |
+| **Appearance** | **System**, **Light** or **Dark**: how sites that offer a dark version show in this conversation |
+| **Zoom** | **Zoom out**, **Zoom in** and **Reset zoom**, with the current size between them |
+| **Clear cache** | Removes the saved copies of pages, so they load fresh |
+| **Clear cookies** | Signs you out of every site in this browser, in every conversation |
+| **Open DevTools** | Opens the browser's developer tools for the page, for people who build websites |
+
+## Links in a conversation
+
+Clicking a link in a conversation opens it in the same separate browser window as **Open in Chrome**, or in your default browser when your computer has no Chrome, Edge, Brave or similar browser. Right-click a link for:
+
+- **Open** — the same as clicking it,
+- **Open in sidebar** — opens it in the browser beside the conversation,
+- **Copy Link** — copies the address.
+
+## When a step is yours
+
+Signing in, a captcha, confirming a payment: Æven never types your passwords or gets around a check. It shows the page and a short window saying what to do, titled **Sign in to continue**, **Complete the check**, **Your confirmation is needed** or **Your turn in the browser**.
+
+- **OK** — Æven stops there. Do the step in the page, then reply in the conversation ("done") and Æven carries on from what the page shows.
+- **Not now** — Æven leaves that step undone and tells you what is left.
+
+Æven also asks before it sends, posts or submits anything on a website, before it reads your clipboard or searches the pages you visited, and before it clears cookies or uses tools a site offers to assistants. [What Æven asks first](/docs/using/approvals)
+
+## Files
+
+Æven can attach files from your computer to a page's upload field. Files it downloads from a page are saved in your Downloads folder; a file that already exists there is kept, and the new one gets a number after its name.
 
 ## In your own browser
 
-The **Æven extension** lets Æven work in the browser you already use, with the sites you are already signed in to.
+The Æven extension lets Æven work in the Chrome, Brave or Edge you already use, with the sites you are already signed in to, from the desktop app or from Æven Web. Æven works only in tabs of its own there. [Æven in your own browser](/docs/using/browser-extension)
 
-1. Install **Æven** from the [Chrome Web Store](https://chromewebstore.google.com/detail/cpgmlafibkmklfnpjpjbdgoegpljfofa) in Chrome, Brave or Edge.
-2. Keep that browser open while you use Æven. **Settings → General → Browser extension** says which browsers are connected.
+## Related
 
-Then ask Æven to do something "in my browser". It opens its own tabs in an **Æven** tab group, in front, so you can watch, and works only in those tabs; your other tabs are never read. With your approval it can also search your browsing history and bookmarks.
-
-While Æven acts in a tab, the browser shows "Æven started debugging this browser". That is the browser telling you an extension is controlling a tab; the bar goes away a few seconds after Æven stops.
-
-| Where you use Æven | How the extension connects |
-| --- | --- |
-| The desktop app | Through the app on the same computer. Several browsers can be connected at once, and Æven opens the browser itself when it needs it and none is running. |
-| Æven Web | Through the [chat.aeven.io](https://chat.aeven.io) page you have open, in the same browser. |
-
-On Æven Web the extension is the only browser Æven has, so "open linkedin" opens the site in a new tab of your browser. If the extension is missing when Æven needs it, a window titled **Let Æven use your browser** offers **Add to Chrome** (Edge and Brave show their own name). Add the extension in the tab that opens and come back: Æven notices it by itself and carries on, without reloading the page. If you took longer than Æven waited, the window shows **Continue** once the extension is added. **Not now** lets Æven finish without your browser. Safari, Firefox and phone browsers cannot add the extension; open Æven Web in Chrome, Edge or Brave on a computer, or use the desktop app.
-
-Choosing **Browser** in the right sidebar on Æven Web opens a new tab of your browser through the extension, in Æven's tab group. Without the extension, it offers to continue in the desktop app instead. [Your desktop from Æven Web](/docs/using/desktop-from-web)
-
-[Privacy Policy](/docs/privacy) section 2 explains what the extension reads and where it goes.
+- [Æven in your own browser](/docs/using/browser-extension)
+- [Computer use](/docs/using/computer-use)
+- [What Æven asks first](/docs/using/approvals)

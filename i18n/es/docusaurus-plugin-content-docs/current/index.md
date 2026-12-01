@@ -26,10 +26,15 @@ Estas páginas están escritas para usar Æven, no para construir con él. Cada 
 | Sección | Qué cubre |
 | --- | --- |
 | Primeros pasos | Instalar, iniciar sesión y la primera conversación |
-| Usar Æven | Carpetas, archivos adjuntos, compartir, aprobaciones, resultados, memoria, skills, modelos, imágenes y video, trabajo que sigue en marcha, dispositivos |
+| La conversación | El cuadro de mensaje, los archivos adjuntos, los comandos, reconducir y poner en cola, seguir el trabajo, las aprobaciones, objetivos y planes, el dictado, los agentes auxiliares y el trabajo que sigue en marcha |
+| Espacios de trabajo y archivos | La barra lateral, mover y exportar conversaciones, las carpetas, los archivos que crea Æven, el panel Archivos y la terminal |
+| Crear cosas | Imágenes y video, películas Motion, presentaciones, currículums y compartir una respuesta |
+| Modelos, memoria y skills | Elegir un modelo, tus propios proveedores y suscripciones, la memoria y las skills |
+| Navegador, aplicaciones y dispositivos | El navegador junto a la conversación y en tu propio navegador, el uso del ordenador, teléfonos y simuladores, y la Grabadora |
+| En todos tus dispositivos | Usar Æven en varios ordenadores y en la web, y los archivos del espacio de trabajo que te siguen |
 | Trucos y consejos | Todo lo que Æven puede hacer, funciones combinadas, bots que vale la pena configurar y el catálogo de skills |
 | Bots | Trabajo que se repite sin que lo inicies tú |
 | Conexiones | Conectores: Google, Microsoft, GitHub, Slack, Discord, Telegram, WhatsApp, correo, MCP |
-| Cuenta y aplicación | Planes, créditos, cómo habla Æven y tus datos, y el cifrado de extremo a extremo |
+| Cuenta y aplicación | Tu cuenta, planes y créditos, todos los ajustes, apariencia e idioma, la sincronización, el cifrado de extremo a extremo, tus datos y la aplicación de escritorio |
 | Ayuda | Qué probar cuando algo va mal |
 | Legal | [Política de privacidad](./legal/privacy.md) y [Términos del servicio](./legal/terms.md) |

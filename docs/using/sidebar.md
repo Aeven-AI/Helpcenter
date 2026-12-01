@@ -5,50 +5,100 @@ description: Workspaces, sessions, search, and the View options that decide how 
 
 # The sidebar
 
-The left sidebar is where your work is kept: the folders you have opened, and the conversations you have had in them. Everything else in Æven is opened from here.
+The left sidebar is where your work is kept: the folders you work in, and the conversations you have had in them. Everything else in Æven is opened from here.
 
-## Workspaces and sessions
+## Start a conversation
 
-A **workspace** is a folder you chose, listed by name. Under it sit its **sessions** — the conversations that happened in that folder, newest first.
+**Chat** at the top starts a new conversation in the workspace you are in. Each workspace's row also has a **New chat** button, shown when you point at the row, that starts one in that workspace. If that workspace already has a new conversation you have not written in yet, Æven takes you back to it, with anything you had typed, rather than opening a second one.
 
-- **New Session** starts a conversation in the selected workspace.
-- **Add workspace** opens the folder picker and adds another folder to the list.
-- A conversation that was not started in a folder sits under **Ungrouped**.
+Before you send the first message you can still change the workspace. [Choose a folder](/docs/using/choose-a-folder)
 
-Right-click a workspace to rename it, link a different folder to it, or delete it. Deleting removes it from the list; the folder and its session logs stay on disk, and its sessions are archived.
+Under **Chat** sit three more rows: **Bots** opens your [bots](/docs/automation/automations), **Created** opens [everything Æven created](/docs/using/created), and **Inspiration** opens ready-made [ideas for pictures, videos, decks and resumes](/docs/using/images-and-video#inspiration).
 
-## Group by
+## Workspaces
 
-**View options → Group by** decides what the list is grouped on:
+A **workspace** is a folder you chose, listed by its name. Under it sit its **sessions**: the conversations that happened in that folder. Each workspace shows five at first; **Show all** lists the rest and **Show less** folds them again. Click a workspace's row to fold or unfold it.
+
+![A workspace's Options menu: Rename, Link workspace and Delete workspace](/img/app/workspace-menu.png)
+
+*Point at a workspace and choose ⋯ to open its menu.*
+
+- **Chats** is the workspace that comes with Æven, for conversations that need no folder of yours. It cannot be renamed, deleted or moved. [Where your work lands](/docs/using/where-your-work-lands)
+- **Runs** holds one conversation for each run of your [bots](/docs/automation/automations), while there are any.
+- **Add workspace** (the folder button at the top) adds another folder and starts a conversation in it. [Choose a folder](/docs/using/choose-a-folder)
+- A conversation that belongs to no workspace sits under **Ungrouped**.
+
+Point at a workspace and choose **Options** (⋯) for its menu:
+
+| Choice | What it does |
+| --- | --- |
+| **Rename** | Changes the name shown in the list. Two workspaces cannot share a name |
+| **Link workspace** | Points the workspace at a folder on this computer: one that moved, or the right folder for a workspace that came from another computer |
+| **Delete workspace** | Removes it from the list. The folder and the session logs stay on disk, and its sessions are archived |
+
+The same menu shows the state of the workspace's files when they are syncing with your other computers, with **Install Git** and **Compare versions** when they are needed. [Workspace files on all your computers](/docs/using/workspace-sync)
+
+## Sessions
+
+Each session row shows the conversation's name and a mark for where it stands:
+
+| Mark | Meaning |
+| --- | --- |
+| Spinning | Æven is working on it, or helpers or [background jobs](/docs/using/background-jobs) it started are still running |
+| Speech bubble with a question mark | It is waiting for you: an approval, a plan to review, or a question |
+| Plain speech bubble | Nothing is running |
+| Alarm clock | It has a scheduled task |
+
+A conversation still being named shows **New Session** until its name arrives. Conversations that helper agents run have no row of their own; you reach them from the conversation that started them. [Helper agents](/docs/using/helper-agents)
+
+Click a row to open it. In a browser, Cmd-click, Ctrl-click or middle-click opens it in a new tab or window instead.
+
+Point at a session and choose **Options** (⋮) for **Rename**, **Fork session** and **Archive session**, or **Unarchive session** on an archived one. The conversation's own **Options** menu has these too, along with **Export session** and **Move to workspace**. [Move, fork, export or archive a conversation](/docs/using/conversation-menu)
+
+## View options
+
+**View options** (the sliders button at the top) decides how the list is laid out.
+
+![The View options menu: Group by, Order by and Show](/img/app/view-options.png)
+
+*Ticks mark what the list uses now.*
+
+### Group by
 
 | Setting | The list shows |
 | --- | --- |
-| By workspace | One group per workspace — the folder each conversation belongs to. The default |
-| By status | Groups by where a conversation stands rather than where it happened, with everything that has no status collected under **Ungrouped** |
+| **By workspace** | One group per workspace. The default |
+| **By status** | Three groups by where each conversation stands: **Needs input** (waiting for you), **Working** (Æven or its helpers are busy) and **Completed work** |
 
-By workspace answers "where was I working"; by status answers "what is still open". Switch between them whenever the other question is the one you have — nothing moves or is renamed, only the grouping changes.
+By workspace answers "where was I working?"; by status answers "what needs me?". A conversation moves between the status groups on its own as its state changes. Switch whenever the other question is the one you have: nothing moves or is renamed, only the grouping changes.
 
-## Order by
+### Order by
 
-**View options → Order by** decides the order inside each group: **Last updated**, the default, or **Manual**, where you arrange sessions yourself by dragging them and the arrangement stays as you left it.
+With **By workspace**, **Order by** decides the order:
 
-## Show
+- **Last updated**, the default: **Runs** and **Chats** stay at the top, and below them the most recently active workspaces and conversations come first.
+- **Manual**: you arrange the list yourself by dragging sessions within their workspace, and workspaces among themselves. The arrangement stays as you left it. **Runs** stays at the top, and **Chats** cannot be dragged.
 
-- **Show runs** adds the **Runs** group: one conversation for each run of your [bots](/docs/automation/automations).
-- **Show archived** adds the **Archived conversations** group to the list. Archived sessions keep their history and can be unarchived from their menu; archiving is how you clear the list without deleting anything.
+### Show
+
+- **Show runs** shows the **Runs** group. It is on by default.
+- **Show archived** adds **Archived conversations** at the end of the list. Archiving is how you clear the list without deleting anything. Archiving a bot run's conversation also takes the run off the bot's list of runs, and unarchiving it brings it back. [Runs and results](/docs/automation/bot-runs#clear)
 
 ## Search
 
-The field at the top searches your conversations. Typing matches session names immediately; content search looks inside them as well, and needs **Session search** switched on in **Settings → Plugin settings**.
+The magnifying glass at the top opens the search. With nothing typed, it lists your **Recent sessions**.
 
-Results say which they are: when content search is off, or could not complete, Æven says so and shows name matches only. A very broad query returns the first results and asks you to narrow it rather than pretending it showed everything.
+Type to search: conversation and workspace names match at once, and matches inside conversations follow a moment later, with the words that matched. Choosing a match inside a conversation opens it at that message. Press Esc to close the search.
 
-## The session menu
+Searching inside conversations needs **Session search** switched on in **Settings → Plugin settings**. [Plugin settings](/docs/account/plugins) When it is off, or could not finish, the search says so and shows name matches only. A very broad search shows the first results and asks you to narrow it.
 
-Right-click a session for **Rename**, **Fork session**, **Archive session** and, on an archived one, **Unarchive session**. Forking copies a conversation up to now into a new session, so you can try a different direction without losing the original. [Where your work lands](/docs/using/where-your-work-lands)
+## Hide and resize it
+
+The button at the top left of the conversation, **Close sidebar** or **Open sidebar**, folds the sidebar away and brings it back. Drag its edge to make it wider or narrower. In a narrow window it opens over the conversation and folds itself again once you open something.
 
 ## Related
 
 - [Choose a folder](/docs/using/choose-a-folder)
-- [Chat and attachments](/docs/using/chat-and-attachments)
+- [Move, fork, export or archive a conversation](/docs/using/conversation-menu)
+- [The right sidebar](/docs/using/right-sidebar)
 - [Bots](/docs/automation/automations)

@@ -11,6 +11,8 @@ Sign in to one account and your computers, your phone's browser and Æven Cloud 
 
 Conversations, memory, settings and personalisation are copied to each device you sign in on. Your files stay on the computer that has them, except those Æven makes for you and the folders you bring over. API keys and connected accounts set up on one device do not travel.
 
+The folders of your workspaces, Git projects included, follow you to your other computers. [Workspace files on all your computers](/docs/using/workspace-sync) To see what syncs and turn it off on one device, open **Settings → Account → Sync**. [Sync](/docs/account/sync)
+
 ## Where a conversation runs
 
 | You type | With your desktop app open | With no desktop on |
@@ -22,7 +24,17 @@ A conversation stays with the device that last worked on it, because its files a
 
 ## Two devices at once
 
-Nothing is locked. A message sent while an answer is being written follows **Settings → General → Enter while busy**, as it would on the device running the conversation: **Steer** sends it into the answer in progress, and **Queue** keeps it waiting its turn, shown as queued on your devices. A steer that arrives after that answer has finished gets an answer of its own.
+Nothing is locked. A message sent from another device while an answer is being written is steered into it or queued, as **Settings → General → Enter while busy** decides, just as on the device running the conversation. A queued message shows as queued on all your devices. [Send while Æven is working](/docs/using/queue-and-steer)
+
+## When a message does not get through {#when-a-message-does-not-get-through}
+
+If the device running the conversation cannot take what you sent from another device, a notice says so and gives your text back, so nothing you typed is lost:
+
+| Notice | What happened |
+| --- | --- |
+| **Message not sent**: *No device picked up this message.* | No device took it. Send it again |
+| **Edit not applied** | The device running the conversation could not apply your edit. Send the edited text again |
+| **Command interrupted** | The device running the command stopped before it finished. It may have done part of it, so check before you run it again |
 
 ## When a computer is off
 
@@ -34,4 +46,7 @@ What syncs is encrypted. To keep the key on your own devices, turn on [end-to-en
 
 ## Related
 
+- [Send while Æven is working](/docs/using/queue-and-steer)
+- [Workspace files on all your computers](/docs/using/workspace-sync)
+- [Sync](/docs/account/sync)
 - [Your data](/docs/account/your-data)

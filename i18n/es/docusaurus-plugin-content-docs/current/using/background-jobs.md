@@ -1,11 +1,15 @@
 ---
 title: Trabajo que sigue en marcha
-description: La lista de trabajos — comandos largos, subagentes y flujos de trabajo que se ejecutan mientras tú sigues con lo tuyo, y cómo detener uno.
+description: La lista de trabajos — comandos largos, agentes auxiliares y flujos de trabajo que se ejecutan mientras tú sigues con lo tuyo, qué está haciendo cada uno y cómo detener uno.
 ---
 
 # Trabajo que sigue en marcha
 
-Una tarea rara vez es un solo paso. Æven ejecuta comandos, le pasa parte del trabajo a un agente de apoyo y encadena pasos en un flujo de trabajo, y nada de eso tiene que dejar la conversación quieta. La lista **Jobs** muestra lo que se está ejecutando ahora mismo y lo que acaba de terminar.
+Una tarea rara vez es un solo paso. Æven ejecuta comandos, le pasa parte del trabajo a un [agente auxiliar](helper-agents.md) y encadena pasos en un flujo de trabajo, y nada de eso tiene que dejar la conversación quieta. La lista de trabajos muestra lo que se está ejecutando ahora mismo y lo que acaba de terminar.
+
+## Dónde encontrarla
+
+En cuanto una conversación tiene un trabajo, aparece un botón arriba de la conversación: **2 trabajos activos** con un indicador mientras hay trabajo en marcha, **3 finalizados** cuando todo ha terminado. Haz clic para abrir la lista; vuelve a hacer clic, o pulsa Esc, para cerrarla.
 
 ## Qué aparece ahí
 
@@ -13,24 +17,39 @@ Una tarea rara vez es un solo paso. Æven ejecuta comandos, le pasa parte del tr
 | --- | --- |
 | Bash | Un comando que se ejecuta en tu computadora |
 | PowerShell | Lo mismo, en Windows |
-| Subagent | Un agente auxiliar que trabaja en su propia parte de la tarea |
-| Workflow | Varios auxiliares que avanzan juntos por fases |
+| Subagente | Un agente auxiliar que trabaja en su propia parte de la tarea |
+| Flujo de trabajo | Varios auxiliares que avanzan juntos por fases |
 
-Cada fila es un trabajo. Despliega la fila para ver el comando que ejecuta, su salida hasta ahora, su progreso y, cuando termina, su resultado.
+Los trabajos en ejecución van primero, del más reciente al más antiguo, y cada uno muestra cuánto tiempo lleva. Los terminados van después, en **Finalizados**, con su resultado (**Listo**, **Detenido** o **Fallido**) y cuándo terminaron.
 
-## Seguir uno
+## Qué está haciendo un trabajo
 
-Un trabajo en ejecución muestra cuánto tiempo lleva. Mientras se ejecuta puedes seguir preguntando, abrir otra conversación o dejarlo tranquilo — el trabajo informa en la conversación que lo inició, que es donde corresponde su resultado.
+Haz clic en un trabajo para desplegarlo:
+
+| Detalle | Qué dice |
+| --- | --- |
+| **Inicio** | La hora a la que empezó |
+| **En ejecución** o **Duración** | Cuánto tiempo lleva o llevó |
+| **Fin** | Cuándo terminó y hace cuánto |
+| **Resultado** | **Listo**, **Detenido** o **Fallido** |
+| **Progreso** o **Detalles** | Una línea del trabajo sobre dónde está o por qué terminó |
+
+Debajo, **Salida** muestra lo que el trabajo ha escrito hasta ahora y se actualiza mientras se ejecuta (**Esperando la salida…** hasta que llega la primera línea), y **Comando** muestra el comando que ejecuta. Cada uno tiene **Copiar** una vez abierto.
+
+Mientras se ejecuta puedes seguir preguntando, abrir otra conversación o dejarlo tranquilo. El trabajo informa en la conversación que lo inició, que es donde corresponde su resultado.
 
 ## Detener uno
 
-**Stop job** lo termina de inmediato. Un trabajo detenido no se puede reanudar; vuelve a pedir el trabajo y empieza desde el principio. Æven te pide confirmación, porque un comando a medio terminar puede dejar cosas atrás.
+Pulsa el botón de detener de un trabajo en ejecución. Æven te pregunta antes, **¿Detener «…»?**, porque el trabajo termina de inmediato y no se puede reanudar; vuelve a pedir el trabajo y empieza desde el principio. Elige **Detener el trabajo** para confirmar o **Cancelar** para que siga.
+
+El trabajo pasa entonces a **Deteniéndose** y se mueve a **Finalizados** como **Detenido**. Si no se pudo detener, el botón dice **No se pudo detener; inténtalo de nuevo**.
 
 ## Cuando termina
 
-La lista conserva los trabajos terminados con su resultado: **Done**, **Stopped** o **Failed**, cuánto tardó cada uno y cuándo. **Clear** vacía la sección de terminados; las conversaciones a las que pertenecían quedan intactas.
+**Finalizados** se pliega y se despliega con un clic. **Limpiar** quita para siempre los trabajos terminados de la lista; las conversaciones a las que pertenecían quedan intactas.
 
 ## Relacionado
 
+- [Agentes auxiliares](helper-agents.md)
 - [Lo que Æven pregunta antes de actuar](approvals.md)
 - [Solucionar un problema](../help/troubleshooting.md)

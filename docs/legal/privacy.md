@@ -123,11 +123,11 @@ A current list of processors is available on request from [privacy@aeven.io](mai
 | Sign-up network | 30 days after you sign up |
 | Anything else on your computer | Until you delete it — we have no copy |
 
-Deleting your account removes the account data we hold, including the synced copy and everything Æven Web stored for you. Other files and conversations on your computer stay there, because they were never ours.
+Deleting your account closes it at once and erases it 30 days later; signing in before then restores it. [Your data](/docs/account/your-data#delete-your-account) The erasure removes the account data we hold, including the synced copy and everything Æven Web stored for you. Other files and conversations on your computer stay there, because they were never ours.
 
 ## 9. Your rights
 
-You have the right to see what we hold about you, to have it corrected, to have it deleted, to receive it in a portable format, to object to processing based on legitimate interests, and to withdraw consent you gave. Write to [privacy@aeven.io](mailto:privacy@aeven.io); we answer within 30 days.
+You have the right to see what we hold about you, to have it corrected, to have it deleted, to receive it in a portable format, to object to processing based on legitimate interests, and to withdraw consent you gave. Write to [privacy@aeven.io](mailto:privacy@aeven.io); we answer within 30 days. To take a copy yourself, **Settings → Account → Your data → Export data** downloads your data as one file. [Your data](/docs/account/your-data#download-everything)
 
 If you are not satisfied with our answer, you can complain to the Dutch Data Protection Authority, the **Autoriteit Persoonsgegevens**, or to the supervisory authority where you live.
 

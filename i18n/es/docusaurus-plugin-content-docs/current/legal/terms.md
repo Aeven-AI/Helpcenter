@@ -119,4 +119,4 @@ Podemos actualizar estas condiciones. Los cambios sustanciales se anuncian en la
 ## Relacionado
 
 - [Política de privacidad](privacy.md)
-- [Cuenta, planes y créditos](../account/plans-and-credits.md)
+- [Planes y créditos](../account/plans-and-credits.md)

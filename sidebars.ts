@@ -1,5 +1,14 @@
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs'
 
+// Getting started stays open; every other group opens when one of its pages is shown.
+const group = (label: string, items: string[]) => ({
+  type: 'category' as const,
+  label,
+  collapsible: true,
+  collapsed: true,
+  items,
+})
+
 const sidebars: SidebarsConfig = {
   help: [
     {
@@ -17,89 +26,98 @@ const sidebars: SidebarsConfig = {
         'getting-started/your-first-task',
       ],
     },
-    {
-      type: 'category',
-      label: 'Using Æven',
-      collapsible: false,
-      items: [
-        'using/sidebar',
-        'using/choose-a-folder',
-        'using/chat-and-attachments',
-        'using/share-a-response',
-        'using/approvals',
-        'using/where-your-work-lands',
-        'using/memory',
-        'using/skills',
-        'using/models',
-        'using/images-and-video',
-        'using/motion-films',
-        'using/slides',
-        'using/background-jobs',
-        'using/browser',
-        'using/computer-use',
-        'using/dictation',
-        'using/devices-together',
-        'using/desktop-from-web',
-        'using/recorder',
-        'using/devices',
-      ],
-    },
-    {
-      type: 'category',
-      label: 'Tips and tricks',
-      collapsible: false,
-      items: [
-        'tips/everything-aeven-can-do',
-        'tips/combine-features',
-        'tips/useful-bots',
-        'tips/skill-catalog',
-      ],
-    },
-    {
-      type: 'category',
-      label: 'Bots',
-      collapsible: false,
-      items: [
-        'automation/automations',
-        'automation/bot-board',
-      ],
-    },
-    {
-      type: 'category',
-      label: 'Connections',
-      collapsible: false,
-      items: [
-        'connections/connected-apps',
-      ],
-    },
-    {
-      type: 'category',
-      label: 'Account and app',
-      collapsible: false,
-      items: [
-        'account/plans-and-credits',
-        'account/encryption',
-        'account/personalisation',
-        'account/your-data',
-      ],
-    },
-    {
-      type: 'category',
-      label: 'Help',
-      collapsible: false,
-      items: [
-        'help/troubleshooting',
-      ],
-    },
-    {
-      type: 'category',
-      label: 'Legal',
-      collapsible: false,
-      items: [
-        'legal/privacy',
-        'legal/terms',
-      ],
-    },
+    group('The conversation', [
+      'using/chat-and-attachments',
+      'using/commands',
+      'using/queue-and-steer',
+      'using/follow-the-work',
+      'using/message-actions',
+      'using/questions',
+      'using/approvals',
+      'using/location',
+      'using/goals-and-plans',
+      'using/context',
+      'using/dictation',
+      'using/helper-agents',
+      'using/background-jobs',
+    ]),
+    group('Workspaces and files', [
+      'using/sidebar',
+      'using/conversation-menu',
+      'using/choose-a-folder',
+      'using/where-your-work-lands',
+      'using/produced-files',
+      'using/created',
+      'using/right-sidebar',
+      'using/files-panel',
+      'using/terminal',
+    ]),
+    group('Making things', [
+      'using/images-and-video',
+      'using/motion-films',
+      'using/slides',
+      'using/resumes',
+      'using/share-a-response',
+    ]),
+    group('Models, memory and skills', [
+      'using/models',
+      'using/model-providers',
+      'using/model-subscriptions',
+      'using/memory',
+      'using/skills',
+    ]),
+    group('Browser, apps and devices', [
+      'using/browser',
+      'using/browser-extension',
+      'using/computer-use',
+      'using/devices',
+      'using/device-tools',
+      'using/recorder',
+    ]),
+    group('Across your devices', [
+      'using/devices-together',
+      'using/desktop-from-web',
+      'using/workspace-sync',
+    ]),
+    group('Tips and tricks', [
+      'tips/everything-aeven-can-do',
+      'tips/combine-features',
+      'tips/useful-bots',
+      'tips/skill-catalog',
+    ]),
+    group('Bots', [
+      'automation/automations',
+      'automation/create-a-bot',
+      'automation/what-wakes-a-bot',
+      'automation/bot-runs',
+      'automation/bot-permissions',
+      'automation/where-bots-run',
+      'automation/start-from-outside',
+      'automation/boards',
+      'automation/bot-board',
+    ]),
+    group('Connections', [
+      'connections/connected-apps',
+    ]),
+    group('Account and app', [
+      'account/your-account',
+      'account/plans-and-credits',
+      'account/settings',
+      'account/appearance-and-language',
+      'account/personalisation',
+      'account/plugins',
+      'account/sync',
+      'account/encryption',
+      'account/your-data',
+      'account/desktop-app',
+    ]),
+    group('Help', [
+      'help/troubleshooting',
+    ]),
+    group('Legal', [
+      'legal/privacy',
+      'legal/terms',
+    ]),
   ],
 }
 

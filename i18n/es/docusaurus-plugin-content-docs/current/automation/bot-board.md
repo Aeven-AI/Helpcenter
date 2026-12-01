@@ -19,7 +19,7 @@ Abre **Bots** y envía cada uno desde el compositor, confirmando cada vez:
 
 ## 2. Ponlos en un tablero
 
-En **Tableros**, elige **Nuevo tablero** y di:
+En **Tableros** — aparece en cuanto tienes al menos dos bots — elige **Nuevo tablero**. Pone una petición en el compositor; añade esto y envíala:
 
 > Investigador pasa sus hallazgos a Redactor. Redactor pasa el borrador a Revisor y espera el resultado. Como máximo una ejecución a la vez, y un límite diario de tokens.
 
@@ -35,5 +35,5 @@ Abre un bot y escribe solo el cambio, por ejemplo *«que la nota no pase de 300 
 
 ## Relacionado
 
-- [Bots](./automations.md#boards)
+- [Tableros](./boards.md)
 - [Bots que vale la pena configurar](../tips/useful-bots.md)
