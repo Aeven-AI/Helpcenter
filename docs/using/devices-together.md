@@ -18,9 +18,9 @@ The folders of your workspaces, Git projects included, follow you to your other 
 | You type | With your desktop app open | With no desktop on |
 | --- | --- | --- |
 | On that computer | It runs there | — |
-| At [chat.aeven.io](https://chat.aeven.io), from a phone or any browser | It runs on your desktop, with your files and apps | It runs in Æven Cloud, in a sandbox of your own |
+| At [chat.aeven.io](https://chat.aeven.io), from a phone or any browser | It runs in Æven Cloud, unless you chose your desktop for it or it uses a Claude or Copilot model | It runs in Æven Cloud, in a sandbox of your own |
 
-A conversation stays with the device that last worked on it, because its files and running jobs are there. Use **Options → Choose desktop** to move it. If your desktop does not take a message within about ten seconds, Æven Cloud does. [Your desktop from Æven Web](/docs/using/desktop-from-web)
+A conversation you type in the desktop app runs on that computer; one you type on the web runs in Æven Cloud. Use **Options → Choose desktop** to send it to a desktop with its files and apps. If that desktop does not take a message within about ten seconds, Æven Cloud does. [Your desktop from Æven Web](/docs/using/desktop-from-web)
 
 ## Two devices at once
 

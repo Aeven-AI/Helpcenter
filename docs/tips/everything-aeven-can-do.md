@@ -130,7 +130,7 @@ Sign in on another computer or at [chat.aeven.io](https://chat.aeven.io) and the
 
 | Capability | What it gives you |
 | --- | --- |
-| [Choose the desktop](/docs/using/desktop-from-web) | A conversation stays on the device that last worked on it, with its files and running jobs; **Options → Choose desktop** moves it |
+| [Choose the desktop](/docs/using/desktop-from-web) | A conversation on the web runs in Æven Cloud; **Options → Choose desktop** sends it to your desktop, with its files and apps |
 | [Continue in the desktop app](/docs/using/desktop-from-web#when-something-needs-the-desktop-app) | When Æven Web needs your computer, one click opens the same conversation in the desktop app |
 | [Workspace files on every computer](/docs/using/workspace-sync) | Folders and Git projects follow you to your other computers, with a comparison when a file changed on two |
 | [Sync control](/docs/account/sync) | See how far sync has got, list your devices, or keep one computer to itself |
@@ -156,7 +156,7 @@ Sign in on another computer or at [chat.aeven.io](https://chat.aeven.io) and the
 
 ## Desktop or Web? {#desktop-or-web}
 
-Æven Web is the quick way in: nothing to install, and your conversations and memory are already there. It works on our servers, in a sandbox with its own files, and works in your own browser through the extension. On its own it cannot touch your computer: no folders of yours, no terminal, no apps, no phones or simulators, no browser beside the conversation. Keep the desktop app open, though, and a conversation on the web runs on your computer with all of that. [Your desktop from Æven Web](/docs/using/desktop-from-web)
+Æven Web is the quick way in: nothing to install, and your conversations and memory are already there. It works on our servers, in a sandbox with its own files, and works in your own browser through the extension. On its own it cannot touch your computer: no folders of yours, no terminal, no apps, no phones or simulators, no browser beside the conversation. Keep the desktop app open, though, and you can send a conversation on the web to your computer, with all of that. [Your desktop from Æven Web](/docs/using/desktop-from-web)
 
 For serious work, use the desktop app. [Install Æven](/docs/getting-started/install-and-sign-in)
 

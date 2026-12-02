@@ -18,9 +18,9 @@ Las carpetas de tus espacios de trabajo, proyectos de Git incluidos, te acompañ
 | Dónde escribes | Con la aplicación de escritorio abierta | Sin ningún equipo encendido |
 | --- | --- | --- |
 | En ese equipo | Se ejecuta allí | — |
-| En [chat.aeven.io](https://chat.aeven.io), desde un teléfono o cualquier navegador | Se ejecuta en tu equipo, con tus archivos y aplicaciones | Se ejecuta en Æven Cloud, en un entorno aislado solo tuyo |
+| En [chat.aeven.io](https://chat.aeven.io), desde un teléfono o cualquier navegador | Se ejecuta en Æven Cloud, salvo que elijas tu equipo para ella o use un modelo de Claude o Copilot | Se ejecuta en Æven Cloud, en un entorno aislado solo tuyo |
 
-Una conversación se queda en el dispositivo que la trabajó por última vez, porque allí están sus archivos y tareas en curso. Usa **Opciones → Elegir escritorio** para moverla. Si tu equipo no toma un mensaje en unos diez segundos, lo hace Æven Cloud. [Tu equipo desde Æven Web](./desktop-from-web.md)
+Una conversación que escribes en la aplicación de escritorio se ejecuta en ese equipo; una que escribes en la web se ejecuta en Æven Cloud. Usa **Opciones → Elegir escritorio** para enviarla a un equipo con sus archivos y aplicaciones. Si ese equipo no toma un mensaje en unos diez segundos, lo hace Æven Cloud. [Tu equipo desde Æven Web](./desktop-from-web.md)
 
 ## Dos dispositivos a la vez
 
