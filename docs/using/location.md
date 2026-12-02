@@ -9,7 +9,7 @@ Some requests need to know where you are: "what's the weather here?", "find a ph
 
 ## When Æven asks
 
-A card takes the place of the message box: **Allow Aeven to know your precise location?**, with the reason Æven gave for needing it. At the same time your computer or browser shows its own location prompt; approve it there.
+A card takes the place of the message box: **Allow Aeven to know your precise location?**, with the reason Æven gave for needing it. At the same time your computer or browser shows its own location prompt; approve it there. While Æven waits for it, the card says **Approve the location prompt, then wait for the position.**
 
 | Choice | What it does |
 | --- | --- |
@@ -24,7 +24,7 @@ Once your location is read, Æven uses it for that request and the card goes awa
 | Message | What to do |
 | --- | --- |
 | **Your system settings do not allow Aeven to use your location.** | Allow location for Æven, or for your browser, in your computer's settings (**Open settings** goes there), then press **OK** |
-| **Location is blocked for this site.** | Allow location for the site in your browser's site settings, then press **OK** |
+| **Location is blocked for this site. Allow it in your browser's site settings, then press OK.** | Allow location for the site in your browser's site settings, then press **OK** |
 | **Your location is unavailable** | Your computer could not find its position. Try again with **OK**, or answer **No** |
 
 ## Related

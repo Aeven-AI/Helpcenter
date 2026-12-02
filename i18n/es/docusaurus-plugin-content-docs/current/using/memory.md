@@ -22,7 +22,7 @@ Abre **Ajustes → Memoria** para ver lo que Æven ha guardado. Las pestañas lo
 | Pestaña | Qué guarda |
 | --- | --- |
 | **Sobre ti** | Tus preferencias y datos sobre ti |
-| **Proyectos** | Lo que sabe de tus proyectos, agrupado por carpeta de proyecto |
+| **Proyectos** | Lo que sabe de tus proyectos, agrupado por carpeta de proyecto; las memorias cuya carpeta no puede saber van en **Proyecto desconocido** |
 | **Conocimiento** | Conocimiento general y experiencia que recogió mientras trabajaba, marcados **Conocimiento** o **Experiencia** |
 | **Capacidades** | Procedimientos que aprendió: formas de hacer más rápido la próxima vez un trabajo de varios pasos |
 | **Hechos permanentes** | Frases cortas que escribiste tú, enviadas con cada mensaje |
@@ -35,7 +35,7 @@ Abre una memoria para ver más:
 
 - **Dijiste**: tus propias palabras, cuando la memoria se resumió a partir de ellas.
 - **Detalles**: su **Tipo**, **Cuándo** se guardó y la carpeta de **Proyecto** a la que pertenece.
-- **Mostrar conversación**: abre la conversación de la que salió. Si esa conversación se borró, la página lo dice.
+- **Mostrar conversación**: abre la conversación de la que salió. Si esa conversación se borró, la página dice **Esa conversación ya no está en esta app.**
 - **Editar**: reescríbela y luego **Guardar**.
 - **Olvidar**: la quita, después de **¿Olvidar esta memoria?**
 - **Recordar siempre**: la convierte en un hecho permanente, abajo.
@@ -46,25 +46,41 @@ Los cambios se aplican desde tu siguiente mensaje; una respuesta que ya se está
 
 Una memoria se encuentra buscando, y una búsqueda puede fallar. Un hecho permanente nunca se pierde: va en cada mensaje que envías, así que Æven lo sabe antes de buscar nada. Úsalos para lo que siempre es cierto: «Mi zona horaria es Europe/Madrid», «Escribo en español de España».
 
-Solo los añades tú. Escribe uno en **Agregar un hecho permanente** y elige **Agregar**, o abre una memoria y elige **Recordar siempre**; entonces dice **Ahora en cada solicitud**. Cada hecho muestra cuándo se confirmó, con **Editar** y **Quitar** al lado.
+Solo los añades tú. Escribe uno en **Agregar un hecho permanente** y elige **Agregar**, o abre una memoria y elige **Recordar siempre**; entonces dice **Ahora en cada solicitud.** Cada hecho muestra cuándo se confirmó, con **Editar** y **Quitar** al lado.
 
-Hay sitio para una cantidad limitada de texto: la pestaña muestra cuántos caracteres se usan del total y el límite de cada hecho. Cuando está llena, quita uno antes de añadir otro.
+**Quitar** pregunta **¿Quitar este hecho permanente?** antes de borrarlo.
+
+Hay sitio para una cantidad limitada de texto: la pestaña muestra cuánto se usa (**… de … caracteres usados**) y el límite de cada hecho (**Hasta … caracteres cada uno**). Si un hecho se rechaza, la pestaña dice por qué:
+
+| Lo que ves | Qué hacer |
+| --- | --- |
+| **Demasiado largo: un hecho permanente admite como máximo … caracteres.** | Acórtalo o divídelo en dos hechos |
+| **Sin espacio: se usan … de … caracteres. Quita uno primero.** | Quita un hecho que ya no necesites y añade el nuevo |
+| **Esa afirmación está vacía.** | Escribe el hecho antes de elegir **Agregar** |
+| **Ese hecho permanente ya no existe.** | Se quitó mientras tanto, por ejemplo en otro dispositivo; no hay nada que hacer |
 
 ## Procedimientos aprendidos
 
 Cuando Æven termina un trabajo de varios pasos que podría hacer más rápido la próxima vez, aprende cómo y lo pone en **Capacidades**, con la fecha en que lo aprendió. Abre uno para leer **Lo que Aeven recuerda** —el resumen que usa para reconocer cuándo encaja el procedimiento— y, bajo **Procedimiento**, los pasos en sí.
 
-**Editar** reescribe el resumen, **Mostrar conversación** abre el trabajo del que se aprendió y **Olvidar** lo quita. Un procedimiento solo se ofrece cuando una petición encaja con él.
+**Buscar procedimientos**, arriba, acota la lista. **Editar** reescribe el resumen, **Mostrar conversación** abre el trabajo del que se aprendió y **Olvidar** lo quita tras **¿Olvidar este procedimiento?** Un procedimiento solo se ofrece cuando una petición encaja con él.
 
 ## Traer la memoria de otro asistente
 
-**Importar memoria**, arriba en **Ajustes → Memoria**, trae lo que ChatGPT, Claude, Gemini o Grok saben de ti.
+**Importar memoria**, arriba en **Ajustes → Memoria** —*Trae recuerdos de otro asistente.*—, trae lo que ChatGPT, Claude, Gemini o Grok saben de ti. El botón de información de al lado, **Cómo funciona la importación**, resume los pasos de abajo.
 
 1. Descarga la exportación de tus datos de ese asistente (un archivo .zip) o guarda una conversación como archivo.
 2. Elige **Importar** y escoge el archivo.
 3. Æven abre una conversación nueva con el archivo adjunto y el mensaje *Importa mi memoria desde este archivo.* Lo lee allí y guarda como memorias lo que aprende sobre ti.
 
-Solo se usa el texto; las imágenes, el audio y otros archivos de la exportación se dejan fuera. Æven acepta archivos .zip, .json, .jsonl, .md, .txt, .html y .csv. Si el archivo no contiene conversaciones, o es demasiado grande para adjuntarlo, la fila lo dice.
+Solo se usa el texto; las imágenes, el audio y otros archivos de la exportación se dejan fuera. Æven acepta archivos .zip, .json, .jsonl, .md, .txt, .html y .csv. Si la importación no puede empezar, la fila dice por qué:
+
+| Lo que ves | Qué hacer |
+| --- | --- |
+| **No se encontraron conversaciones en este archivo.** | Elige la exportación en sí, o un archivo que contenga una conversación guardada |
+| **Este archivo es demasiado grande para adjuntarlo.** | Exporta una parte más pequeña o guarda solo las conversaciones que necesites |
+| **Este tipo de archivo no se puede importar.** | Usa uno de los tipos de archivo de arriba |
+| **No se pudo pasar el archivo a Æven. Inténtalo de nuevo.** | Un fallo pasajero; elige **Importar** otra vez |
 
 ## Filtrar recuerdos {#filter-memories}
 
@@ -82,7 +98,7 @@ La copia que mantiene tus dispositivos sincronizados está cifrada, y puedes act
 
 ## Cuando la memoria no carga
 
-**La memoria no se inició. Reinicia Aeven para recuperarla; tus memorias guardadas están a salvo.**: cierra Æven por completo y vuelve a abrirlo. **No se pudo cargar ahora** con **Reintentar** es un fallo pasajero; inténtalo de nuevo.
+**La memoria no se inició. Reinicia Aeven para recuperarla; tus memorias guardadas están a salvo.**: cierra Æven por completo y vuelve a abrirlo. **No se pudo cargar ahora** con **Reintentar** es un fallo pasajero; inténtalo de nuevo. También lo es **No funcionó. Inténtalo de nuevo.** bajo una edición, un olvido o un hecho permanente que no se aplicó.
 
 ## Relacionado
 

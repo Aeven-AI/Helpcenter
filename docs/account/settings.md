@@ -41,7 +41,7 @@ General holds the settings that need no page of their own. From top to bottom:
 | **Enter while busy** | What Enter does while Æven is still working: **Steer** the work in progress (the default) or **Queue** your message | [Send while Æven is working](/docs/using/queue-and-steer) |
 | **Search engine** | The search engine for words typed in the address bar of the browser beside the conversation | [The browser](/docs/using/browser) |
 | **Use your Chrome** | Lets Æven open and use tabs in your everyday Chrome | [Æven in your own browser](/docs/using/browser-extension#your-everyday-chrome-without-the-extension) |
-| **Filter memories** | Picks only the memories that fit your message before answering | [Memory](/docs/using/memory#filter-memories) |
+| **Filter memories** | *More selective, but slower.* Picks only the memories that fit your message before answering | [Memory](/docs/using/memory#filter-memories) |
 | **Permission mode** | How much Æven may do in a new session before it asks | [What Æven asks first](/docs/using/approvals#permission-modes) |
 | **Appearance** | Theme, font size, text animation and conversation display | [Appearance and language](/docs/account/appearance-and-language) |
 | **Voice** | The voice model that turns your speech into text, and **Read-aloud voices**, the voice that reads each language | [Dictation and read-aloud](/docs/using/dictation) |

@@ -27,11 +27,12 @@ Cada paso es una fila. Una fila resume en pocas palabras lo que se hizo; haz cli
 | Fila | Qué muestra al abrirla |
 | --- | --- |
 | **Pensó durante 12 s** | El razonamiento de Æven antes de actuar, cuando el modelo lo comparte |
-| Un comando | El comando y su salida, con **En ejecución**, **Completado** o **Falló**. Una salida larga se acorta; **… líneas más** muestra el resto |
+| Un comando | El comando y su salida, con **En ejecución**, **Completado** o **Falló**. Una salida larga se acorta; **… líneas más** muestra el resto. **Sin salida** significa que el comando no mostró nada; **(enviar entrada)** indica que Æven escribió en un programa que ya estaba en marcha |
 | **Editar** o **Escribir** | El archivo que cambió, con las líneas añadidas y quitadas. Haz clic en el nombre del archivo para abrirlo |
 | **Leer** | La parte de un archivo que leyó: **Mostrando 40 de 300 líneas** |
-| **Buscar** en tus archivos | Qué buscó y dónde lo encontró: **12 coincidencias · 3 archivos** |
-| **Buscar en la web** u **Obtener de la web** | Las páginas que buscó o abrió; **Las 8 fuentes** las muestra todas |
+| **Buscar** en tus archivos | Qué buscó y dónde lo encontró: **12 coincidencias · 3 archivos**, o **24 rutas** cuando buscó nombres de archivo. Una lista larga muestra una parte, como **Mostrando 50 de 312 rutas**; **Sin resultados** significa que nada coincidió |
+| **Buscar en la web** u **Obtener de la web** | Las páginas que buscó o abrió; **Las 8 fuentes** las muestra todas. **No se encontraron resultados** significa que la búsqueda volvió vacía; **Contenido truncado** significa que solo se leyó el principio de una página larga |
+| **Inyección de contexto** y el nombre de una habilidad | Las instrucciones de una habilidad que iniciaste con `/`, tal como las recibió Æven. [Iniciar una habilidad](./commands.md#start-a-skill) |
 | **Habilidad** | Una habilidad que siguió, con sus **Instrucciones**. [Skills](./skills.md) |
 | **Pregunta** | Las preguntas que te hizo y tus respuestas: **2/3 respondidas**, o **Sin responder** para una que omitiste. [Responder a las preguntas de Æven](./questions.md) |
 | **Actualizar lista de tareas** | Su avance en una lista de pasos: **3/5 completadas** |
@@ -47,7 +48,9 @@ Para un trabajo con varias partes, Æven se escribe una lista de tareas y la va 
 
 | Mensaje | Qué significa |
 | --- | --- |
-| **Hubo un corte breve — se reintentó automáticamente**, **Aeven estaba ocupado — se reintentó automáticamente**, **Hubo un problema — se reintentó automáticamente** | Una petición al modelo falló un momento y Æven la volvió a enviar por su cuenta. No se perdió nada |
+| **Se cortó la conexión — reintentando en 5 s**, **Aeven está ocupado — reintentando en 5 s**, **Algo salió mal — reintentando en 5 s** | Una petición al modelo falló un momento y Æven está a punto de volver a enviarla por su cuenta. Haz clic en la línea para ver por qué y qué intento es, como **Intento 2 de 5** |
+| **Hubo un corte breve — se reintentó automáticamente**, **Aeven estaba ocupado — se reintentó automáticamente**, **Hubo un problema — se reintentó automáticamente** | Lo mismo, una vez que la petición pasó. No se perdió nada |
+| **Se dejó de reintentar** | Æven dejó de volver a enviar la petición, por ejemplo porque detuviste la respuesta |
 | **Compactando el contexto…**, **Contexto compactado** | Æven condensó la parte más antigua de una conversación larga. [Contexto y Compactar](./context.md) |
 
 ## Cuando una respuesta se detiene {#when-an-answer-stops}
@@ -68,12 +71,14 @@ Si una respuesta no puede terminarse, una tarjeta dice por qué y qué hacer:
 
 ## Orientarte en una conversación larga
 
-- Las marcas finas al lado de la conversación representan tus mensajes. Señálalas para separarlas y haz clic en una para saltar a ese mensaje; los anteriores se cargan si hace falta.
+- Las marcas finas al lado de la conversación representan tus mensajes. Señálalas para separarlas y haz clic en una para saltar a ese mensaje; los anteriores se cargan si hace falta. Se ocultan cuando la conversación es demasiado estrecha para que quepan a su lado.
 - **Volver abajo** (la flecha sobre el cuadro de mensaje) vuelve al mensaje más reciente. Después de saltar muy atrás dice **Volver a lo más reciente**.
 
 ## Archivos e imágenes en la conversación
 
-Haz clic en el nombre de un archivo en un paso o una respuesta para abrirlo en su aplicación habitual. Si el archivo no está en este equipo, Æven lo dice (**Puede que se haya creado en otro de tus dispositivos**) y ofrece **Abrir carpeta**.
+Haz clic en el nombre de un archivo en un paso o una respuesta para abrirlo en su aplicación habitual. Si no funciona, una ventana titulada **No se pudo abrir el archivo** (o **No se pudo abrir la carpeta**) dice por qué. Cuando el archivo no está en este equipo, dice por ejemplo **“informe.pdf” no está en Documents en este equipo. Puede que se haya creado en otro de tus dispositivos.**, y **Abrir carpeta** abre la carpeta donde debería estar. Para una carpeta, dice **… no está en este equipo.**
+
+Si una conversación no se puede abrir, dice **No se pudo cargar el historial:** con el motivo. Vuelve a abrirla en un momento; si sigue pasando, consulta [Solucionar un problema](../help/troubleshooting.md).
 
 Haz clic en una imagen para verla a tamaño completo. [Imágenes y vídeo](./images-and-video.md#qué-puedes-hacer-con-el-resultado) explica lo que ofrece esa vista.
 

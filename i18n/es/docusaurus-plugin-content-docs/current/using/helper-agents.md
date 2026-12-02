@@ -37,7 +37,7 @@ Un auxiliar marcado como **Acepta mensajes posteriores** tiene el cuadro de mens
 
 Una **Tarea única** no tiene cuadro de mensaje. En su lugar: **Registro de subagente único**. *Las tareas de una sola vez no aceptan mensajes posteriores; aquí puedes revisar el registro completo de la ejecución.* Pregunta en la conversación principal.
 
-Si la conversación que inició un auxiliar está desconectada, el auxiliar no puede recibir mensajes por el momento: **Este subagente es de solo lectura por ahora**. Vuelve a abrir la conversación principal para continuar.
+Si la conversación que inició un auxiliar está desconectada, el auxiliar no puede recibir mensajes por el momento: **Este subagente es de solo lectura por ahora**, con *La sesión principal está desconectada; vuelve a abrirla para seguir enviando mensajes.* Vuelve a abrir la conversación principal para continuar.
 
 ## Detener un auxiliar
 
@@ -47,7 +47,7 @@ Pulsa el botón de detener de un auxiliar que esté trabajando en la lista **Age
 
 Para trabajos más grandes, Æven puede ejecutar un **flujo de trabajo**: varios auxiliares organizados en fases. Un flujo de trabajo aparece en la conversación como un panel con su nombre, cuántos miembros (auxiliares) tiene y su estado: **En ejecución**, **Completado**, **Fallido**, **Cancelado** o **Interrumpido**.
 
-Abre el panel para ver cada fase, con sus miembros y un recuento como **En ejecución 2 · Fallidos 1**, o **Completados 4** cuando han terminado todos. Mientras un miembro está en ejecución, haz clic en él para abrir su conversación.
+Abre el panel para ver cada fase, con sus miembros y un recuento como **En ejecución 2 · Fallidos 1**, o **Completados 4** cuando han terminado todos. Los miembros que no pertenecen a ninguna fase se agrupan en **Sin fase**, y un flujo de trabajo que aún no ha iniciado ningún miembro dice **Ningún miembro iniciado**. Mientras un miembro está en ejecución, haz clic en él para abrir su conversación.
 
 El panel se queda abierto mientras el flujo se ejecuta o cuando algo salió mal, y se pliega solo cuando todos los miembros han terminado sin problemas. Haz clic en su cabecera para abrirlo o plegarlo tú.
 

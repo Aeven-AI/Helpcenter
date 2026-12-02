@@ -18,13 +18,13 @@ Abre el botón **Ajustes** (los controles deslizantes, junto a **+** en el cuadr
 Haz clic en la fila para ver dos opciones:
 
 - **Compactar** condensa la conversación ahora (ver más abajo).
-- **Detalles** muestra la lectura como una barra, dividida según lo que ocupa el espacio: **Prompt del sistema** (las instrucciones permanentes de Æven), **Herramientas** (lo que puede usar) y **Mensajes** (la propia conversación).
+- **Detalles** muestra la lectura como una barra, encabezada por ejemplo con **Contexto usado al 42%**, dividida según lo que ocupa el espacio: **Prompt del sistema** (las instrucciones permanentes de Æven), **Herramientas** (lo que puede usar) y **Mensajes** (la propia conversación).
 
 Cada modelo retiene una cantidad distinta, así que la misma conversación puede marcar otra cifra después de [cambiar de modelo](./models.md).
 
 ## Qué hace Æven por su cuenta
 
-Cuando una conversación se acerca al límite, Æven la condensa automáticamente: la parte más antigua se sustituye por un resumen y la parte reciente se conserva palabra por palabra. La conversación muestra **Compactando el contexto…** mientras ocurre y luego **Contexto compactado** con cuánto historial se condensó. **Ver el resumen de compactación** muestra exactamente lo que Æven conservó.
+Cuando una conversación se acerca al límite, Æven la condensa automáticamente: la parte más antigua se sustituye por un resumen y la parte reciente se conserva palabra por palabra. La conversación muestra **Compactando el contexto…** mientras ocurre y luego **Contexto compactado** con cuánto historial se condensó, como **Se compactaron 48 elementos del historial (~30.000 tokens)**. **Ver el resumen de compactación** muestra exactamente lo que Æven conservó; **Resumen de compactación no disponible** significa que no hay resumen que mostrar.
 
 No tienes que hacer nada. La conversación sigue, y lo condensado sigue visible en pantalla; solo la copia de trabajo de Æven es más corta.
 

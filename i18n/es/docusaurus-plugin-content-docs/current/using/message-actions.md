@@ -45,6 +45,8 @@ Una vez valorada una respuesta, **Añadir una nota** abre un pequeño cuadro de 
 
 Las valoraciones y notas se guardan con la conversación. Æven no las lee y no cambian sus respuestas; para cambiar una respuesta, dilo en la conversación.
 
+Si una valoración o una nota no se puede guardar, aparece **No se pudieron guardar los comentarios** junto a los botones; vuelve a intentarlo en un momento. **Estos comentarios cambiaron en otro lugar; se muestra el estado más reciente** significa que se cambiaron en ese mismo momento en otro lugar, como otro de tus dispositivos, y lo que ves ahora es la versión más nueva. **No se pudieron cargar los comentarios** significa que las valoraciones no se pueden mostrar ahora.
+
 ## Leer en voz alta
 
 **Leer este mensaje en voz alta** lee un mensaje desde el principio; mientras suena puedes **Pausar la lectura**, **Reanudar la lectura** o **Detener la lectura**. [Dictado y lectura en voz alta](./dictation.md#read-aloud)

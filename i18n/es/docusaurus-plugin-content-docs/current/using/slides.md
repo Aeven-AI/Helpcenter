@@ -9,7 +9,7 @@ description: Elige una de las 36 plantillas de diapositivas, cuéntale a Æven d
 
 ## Elige una plantilla
 
-La pestaña **Presentaciones** muestra 36 plantillas de diapositivas: Dark Pills, Bauhaus Mono, Lush Lux, Startup Pitch, Magazine, Pixel Quest y más. Haz clic en una para abrirla: sus diapositivas ocupan la parte izquierda, con una tira de todas debajo, y al lado se describe para qué sirve la plantilla. Recórrelas con las flechas sobre la diapositiva, las teclas de flecha o la tira (**Diapositiva 3 de 20**).
+La pestaña **Presentaciones** muestra 36 plantillas de diapositivas: Dark Pills, Bauhaus Mono, Lush Lux, Startup Pitch, Magazine, Pixel Quest y más. Haz clic en una para abrirla: sus diapositivas ocupan la parte izquierda, con una tira de todas debajo, y al lado se describe para qué sirve la plantilla, con cuatro líneas sobre lo que obtienes: cuántos diseños tiene (**Tus diapositivas con exactamente este diseño: 20 diseños, además de gráficos y todo lo que necesites**), **Aeven te hace unas preguntas, propone un esquema y crea las diapositivas contigo**, **Una plantilla, no una presentación terminada: cambia cualquier diapositiva con solo pedirlo** y **Descarga en PDF, PowerPoint y Keynote**. Recórrelas con las flechas sobre la diapositiva, las teclas de flecha o la tira (**Diapositiva 3 de 20**).
 
 Todas las plantillas tienen los mismos tipos de diapositiva (portada, agenda, puntos clave, cifras, cronología, cita, gráfico, comparación, equipo, agradecimiento), así que cualquier presentación encaja en cualquier plantilla.
 

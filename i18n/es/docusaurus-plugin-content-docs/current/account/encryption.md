@@ -21,33 +21,48 @@ Una **llave de acceso** es lo que tu dispositivo o tu gestor de contraseñas usa
 ## Actívalo
 
 1. Abre **Ajustes → Cuenta** y busca **Seguridad de la cuenta**. Las filas de la llave de acceso están ahí mientras este dispositivo se sincroniza. [Sincronización](sync.md)
-2. Activa **Proteger con una llave de acceso**, lee lo que dice sobre perder el acceso y confirma.
-3. Se abre tu navegador. Crea allí la llave de acceso y vuelve a Æven.
-4. Guarda la **clave de recuperación** que ofrece Æven y escríbela de nuevo para demostrar que la tienes. Æven no puede volver a mostrarla.
+2. Activa **Proteger con una llave de acceso** (mientras está desactivada dice **Que solo tus dispositivos lean tus datos.**). Marca **Entiendo que si pierdo a la vez todos mis dispositivos y la llave de acceso, mis datos sincronizados no se pueden recuperar, ni siquiera Æven puede.** y elige **Usar una llave de acceso**.
+3. Se abre tu navegador y Æven dice **Termina en tu navegador. Esto se actualiza cuando acabes.** Crea allí la llave de acceso y vuelve a Æven. **Cancelar** detiene el paso.
+4. Después aparece **Guarda una clave de recuperación**. Elige **Crear clave de recuperación** y **Tu clave de recuperación** te la muestra, un código de 28 caracteres (*Guárdala ahora. Æven no puede volver a mostrarla.*): **Copiar** o **Descargar** como archivo; luego elige **Continuar**, escríbela en **Confirma tu clave de recuperación** y elige **Listo**. **Omitir** te deja sin ella por ahora.
 
-Guarda la clave de recuperación en un sitio distinto al de la llave de acceso, por ejemplo en papel. Æven también puede ofrecerte la protección por sí solo al iniciar sesión, con **Usar una llave de acceso**.
+La fila dice entonces **Solo tus dispositivos leen tus datos.** Guarda la clave de recuperación en un sitio distinto al de la llave de acceso, por ejemplo en papel. Æven también puede ofrecerte la protección por sí solo al iniciar sesión: **Mantén tus datos en privado**, con **Usar una llave de acceso** o **Ahora no**.
 
 Después tus dispositivos vuelven a enviar sus datos con la clave nueva. Lo que existía solo en la copia sincronizada anterior, y en ninguno de tus dispositivos, no vuelve.
 
-Si ves que tu navegador o tu proveedor de llaves de acceso no puede hacerlo, tu cuenta queda como estaba. Prueba con otro navegador o gestor de contraseñas.
-
 La misma llave de acceso también inicia sesión: elige **Iniciar sesión con llave de acceso** en la pantalla de inicio de sesión. [Tu cuenta](your-account.md#iniciar-sesión)
+
+### Cuando el paso de la llave de acceso no termina {#passkey-step-messages}
+
+| Mensaje | Qué hacer |
+| --- | --- |
+| **El paso de la llave de acceso no terminó.** | Elige **Reintentar** |
+| **Esta llave de acceso no puede desbloquear tus datos sincronizados.** | Elegiste otra llave de acceso. Æven indica cuál usar, por ejemplo *Usa tu llave de acceso de iCloud Keychain en tu Mac.* Elige **Reintentar** |
+| **Este gestor de contraseñas ya tiene tu llave de acceso de Æven.** | Guarda la nueva en otro gestor de contraseñas, por ejemplo en tu teléfono |
+| **Este navegador o proveedor de llaves de acceso no puede hacerlo, así que tus datos se siguen sincronizando como antes.** | No ha cambiado nada. Prueba con otro navegador o proveedor |
+| **No coincide. Vuelve atrás y revisa la clave que guardaste.** | La clave de recuperación que escribiste no es la que se mostró. Elige **Atrás** y revísala |
 
 ## En un dispositivo nuevo
 
-Inicia sesión, elige **Desbloquear con llave de acceso** y confirma. Tus conversaciones, memoria y ajustes se copian entonces en ese dispositivo. Si no tienes a mano una llave de acceso, elige **¿No puedes usar tu llave de acceso?** y **Usar una clave de recuperación**.
+Al iniciar sesión, Æven te pide **Desbloquea tus datos sincronizados** y dice qué llave de acceso usar, por ejemplo *Usa tu llave de acceso de iCloud Keychain en tu Mac.*, o *Usa la llave de acceso con la que protegiste tus datos.* cuando no puede saberlo. Elige **Desbloquear con llave de acceso** y confirma. Tus conversaciones, memoria y ajustes se copian entonces en ese dispositivo.
 
-Sin ninguna de las dos, **Empezar de nuevo en este dispositivo** sube las conversaciones y la memoria de este dispositivo con una clave nueva. Lo que solo está en tus datos sincronizados, y no en este dispositivo, se pierde, y tus otros dispositivos preguntan antes de volver a sincronizarse.
+**Ahora no** aparta la pregunta; **Seguridad de la cuenta** muestra entonces **Desbloquear este dispositivo** con el mismo botón **Desbloquear con llave de acceso**, y este dispositivo no se sincroniza hasta que lo desbloquees.
+
+Si no tienes a mano una llave de acceso, mira bajo **¿No puedes usar tu llave de acceso?**:
+
+- **Usar una clave de recuperación** (aparece si guardaste una): escríbela en **Usa tu clave de recuperación** y elige **Desbloquear**. **Esa clave de recuperación no desbloquea tus datos sincronizados.** significa que no es la correcta.
+- **Empezar de nuevo en este dispositivo** pregunta primero **¿Empezar de nuevo en este dispositivo?**. **Empezar de nuevo** sube las conversaciones y la memoria de este dispositivo con una clave nueva. Lo que solo está en tus datos sincronizados, y no en este dispositivo, se pierde, y tus otros dispositivos preguntan antes de volver a sincronizarse.
 
 ## Cuida tu acceso
 
-Con la protección activada, **Seguridad de la cuenta** enumera cada llave de acceso con la fecha en que se añadió.
+Con la protección activada, **Seguridad de la cuenta** tiene estas filas. Sus botones funcionan mientras este dispositivo está en línea.
 
-- **Añadir una llave de acceso** en un segundo lugar, por ejemplo tu teléfono, evita que perder un dispositivo te deje fuera. Si Æven dice que el gestor de contraseñas ya tiene tu llave de acceso de Æven, guarda la nueva en otro.
-- **Quitar** saca una llave de acceso de la lista; tus otras llaves de acceso siguen funcionando. Quitar tu única llave de acceso desactiva la protección.
-- Una llave de acceso marcada **Solo desbloquea. Aún no inicia sesión.** ofrece **Usar para iniciar sesión**.
-- **Cambiar clave de recuperación** si alguien más ha podido verla. La anterior deja de funcionar.
-- Desactivar la protección devuelve la clave a Æven, y tus dispositivos vuelven a enviar sus datos.
+| Fila | Qué hace |
+| --- | --- |
+| **Proteger con una llave de acceso** | Al desactivarla pregunta **¿Desactivar la protección con llave de acceso?**; **Desactivar** devuelve la clave a Æven, y tus dispositivos vuelven a enviar sus datos |
+| **Llaves de acceso** | *Inicia sesión y desbloquea tus datos sincronizados con Touch ID o tu teléfono.* **Añadir una llave de acceso** en un segundo lugar, por ejemplo tu teléfono, evita que perder un dispositivo te deje fuera |
+| Cada llave de acceso | Lleva el nombre del lugar donde está guardada, como *iCloud Keychain en tu Mac*, con la fecha en que se añadió (**Añadida el**…). **Quitar** pregunta **¿Quitar esta llave de acceso?**; tus otras llaves siguen funcionando. Quitar tu única llave pregunta **¿Quitar tu única llave de acceso?** y desactiva la protección |
+| Una llave marcada **Solo desbloquea. Aún no inicia sesión.** | **Usar para iniciar sesión** hace que también inicie sesión |
+| **Clave de recuperación** | **Por si pierdes tus llaves de acceso.** mientras no tienes una, **También desbloquea tus datos.** después. **Crear clave de recuperación** crea una; **Cambiar clave de recuperación** crea otra si alguien más ha podido verla, y la anterior deja de funcionar |
 
 Si la protección con llave de acceso se desactiva en otro lugar, este dispositivo muestra **Se desactivó la protección con llave de acceso** y te espera: **Seguir sincronizando** continúa con Æven guardando la clave.
 

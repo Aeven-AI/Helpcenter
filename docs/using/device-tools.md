@@ -27,7 +27,7 @@ The section is called **Simulator** on iOS and **Emulator** on Android.
 | **Appearance** | **Light**, **Dark** | Both |
 | **Text size** | **Small**, **Default**, **Large**, **Extra large** | Both |
 | **Liquid Glass** | **Clear**, **Tinted** | iOS, on versions that have it |
-| **Color filter** | **None**, **Grayscale** and three colour-blindness filters | iOS |
+| **Color filter** | **None**, **Grayscale**, and three colour-blindness filters: **Red / green (protanopia)**, **Green / red (deuteranopia)**, **Blue / yellow (tritanopia)** | iOS |
 | **Orientation** | **Rotate to…** **Portrait**, **Landscape left**, **Upside down**, **Landscape right** | Android |
 | **Reduce Motion** | On or off | Both |
 | **Increase Contrast**, **Reduce Transparency**, **Show Borders**, **VoiceOver** | On or off | iOS |
@@ -53,7 +53,7 @@ Type the **Alert text** and choose **Send**: the app in front receives it as a p
 
 ## Event log (iOS)
 
-Open **Event log** to follow what the simulator reports while you use it, newest at the bottom, up to the last hundred events. Close it to stop following.
+Open **Event log** to follow what the simulator reports while you use it, newest at the bottom, up to the last hundred events; **No events yet.** until the first one arrives. Close it to stop following.
 
 ## Related
 

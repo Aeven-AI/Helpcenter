@@ -16,7 +16,7 @@ No tienes que esperar a que termine una respuesta. Escribe en el cuadro de mensa
 
 ## Elige qué hace Intro
 
-**Ajustes → General → Enter mientras trabaja** decide qué hace **Intro** mientras Æven trabaja: **Enviar ahora** (el valor predeterminado) o **Encolar**. **Cmd+Intro** (**Ctrl+Intro** en Windows) hace siempre lo otro, así que ambas opciones están a una tecla. La flecha de enviar se comporta como Intro.
+**Ajustes → General → Enter mientras trabaja** (**Encolar o enviar ahora.**) decide qué hace **Intro** mientras Æven trabaja: **Enviar ahora** (el valor predeterminado) o **Encolar**. **Cmd+Intro** (**Ctrl+Intro** en Windows) hace siempre lo otro, así que ambas opciones están a una tecla. La flecha de enviar se comporta como Intro.
 
 Cuando Æven no está trabajando, Intro simplemente envía.
 
@@ -26,13 +26,13 @@ Un mensaje en cola aparece en la conversación debajo del trabajo en curso, marc
 
 | Botón | Qué hace |
 | --- | --- |
-| **Editar mensaje en cola** | Cambia su texto en el sitio; **Guardar** o **Cancelar edición**. Un mensaje con imágenes o archivos no se puede editar |
+| **Editar mensaje en cola** | Cambia su texto en el sitio; **Guardar** o **Cancelar edición**. Un mensaje con imágenes o archivos no se puede editar: el botón dice **Contiene contenido que no es texto; aún no se puede editar** |
 | **Eliminar mensaje en cola** | Lo quita; nunca se envía |
 | **Enviar ahora** | Lo incorpora al trabajo en curso en lugar de esperar. Solo mientras Æven trabaja |
 
-Varios mensajes en cola se envían uno tras otro, en orden. Para enviarlos todos ahora a la vez, deja vacío el cuadro y pulsa **Cmd/Ctrl+Intro**; en un equipo con teclado y una ventana lo bastante ancha, el cuadro lo indica: **Cmd/Ctrl+Enter envía ahora todos los mensajes en cola**.
+Varios mensajes en cola se envían uno tras otro, en orden. Para enviarlos todos ahora a la vez, deja vacío el cuadro y pulsa **Cmd/Ctrl+Intro**; en un equipo con teclado y una ventana lo bastante ancha, el cuadro lo indica: **Cmd/Ctrl+Enter envía ahora todos los mensajes en cola**. Si no se consigue, Æven dice **No se pudo enviar ahora. Reintenta.**
 
-Si una edición o eliminación llega tarde, Æven dice **No se pudo editar: puede que este mensaje ya se esté enviando.** (o **No se pudo eliminar** …): el mensaje ya estaba en camino.
+Si una edición o eliminación llega tarde, Æven dice **No se pudo editar: puede que este mensaje ya se esté enviando.** o **No se pudo eliminar: puede que este mensaje ya se esté enviando.**: el mensaje ya estaba en camino. Si **Enviar ahora** no se consigue, dice **No se pudo enviar. Inténtalo de nuevo.**
 
 Un mensaje marcado **Enviado de nuevo** se envió desde otro de tus dispositivos y su respuesta nunca llegó, así que Æven lo envió otra vez. [Cómo trabajan juntos tus dispositivos](./devices-together.md)
 

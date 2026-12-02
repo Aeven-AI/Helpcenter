@@ -38,6 +38,19 @@ With more than one desktop on your account, the desktop app's **Options** has **
 
 Some things happen only on your own computer. On Æven Web, choosing **Recorder** or **Device Emulator** in the right sidebar opens a window titled **Available in Aeven Desktop**, which says why. The same window opens when a conversation works in a folder on your computer and no desktop is running it, and when Æven offers it because what you asked needs your computer, such as working in its apps or a local model.
 
+The window gives one reason:
+
+| What needs your computer | The window says |
+| --- | --- |
+| **Recorder** | *The Recorder records the meeting audio your computer plays, so it runs on your own computer. Continue in Aeven Desktop to use it.* |
+| **Device Emulator** | *Simulators and emulators run on your own computer. Continue in Aeven Desktop to use them.* |
+| A conversation in a folder on your computer | *This conversation works in a folder on your computer, and no Aeven Desktop is running it right now. Continue in Aeven Desktop to keep working in it.* |
+| Working in your computer's apps | *Working in the apps on your computer happens on your own computer. Continue in Aeven Desktop and Aeven can use them for you.* |
+| A local model | *Local models run on your own computer. Continue in Aeven Desktop to use them.* |
+| Files on your computer | *Your files stay on your own computer. Continue in Aeven Desktop to work with them directly.* |
+| The browser beside the conversation | *The browser beside the conversation runs on your own computer. Continue in Aeven Desktop to use it.* |
+| The terminal | *The terminal runs commands on your own computer. Continue in Aeven Desktop to use it.* |
+
 - **Open in Aeven Desktop** opens the same conversation in the desktop app on this computer.
 - **Download Aeven** opens the download page. If you pressed **Open in Aeven Desktop** and nothing happened, the window says **Nothing opened? Install Aeven Desktop first.**
 

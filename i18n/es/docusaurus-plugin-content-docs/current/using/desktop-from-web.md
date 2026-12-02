@@ -38,6 +38,19 @@ Con más de un escritorio en tu cuenta, las **Opciones** de la aplicación de es
 
 Algunas cosas solo ocurren en tu propia computadora. En Æven Web, elegir **Grabadora** o **Emulador de dispositivos** en la barra lateral derecha abre una ventana titulada **Disponible en Aeven para escritorio**, que explica por qué. La misma ventana se abre cuando una conversación trabaja en una carpeta de tu computadora y ningún escritorio la está ejecutando, y cuando Æven la ofrece porque lo que pediste necesita tu computadora, como trabajar en sus aplicaciones o con un modelo local.
 
+La ventana da un solo motivo:
+
+| Lo que necesita tu computadora | La ventana dice |
+| --- | --- |
+| **Grabadora** | *La grabadora graba el audio de la reunión que reproduce tu ordenador, así que funciona en tu propio ordenador. Continúa en Aeven para escritorio para usarla.* |
+| **Emulador de dispositivos** | *Los simuladores y emuladores funcionan en tu propio ordenador. Continúa en Aeven para escritorio para usarlos.* |
+| Una conversación en una carpeta de tu computadora | *Esta conversación trabaja en una carpeta de tu ordenador y ahora no hay ningún Aeven para escritorio abierto que la ejecute. Continúa en Aeven para escritorio para seguir con ella.* |
+| Trabajar en las aplicaciones de tu computadora | *Trabajar con las aplicaciones de tu ordenador ocurre en tu propio ordenador. Continúa en Aeven para escritorio y Aeven podrá usarlas por ti.* |
+| Un modelo local | *Los modelos locales funcionan en tu propio ordenador. Continúa en Aeven para escritorio para usarlos.* |
+| Archivos de tu computadora | *Tus archivos se quedan en tu propio ordenador. Continúa en Aeven para escritorio para trabajar con ellos directamente.* |
+| El navegador junto a la conversación | *El navegador junto a la conversación funciona en tu propio ordenador. Continúa en Aeven para escritorio para usarlo.* |
+| El terminal | *El terminal ejecuta comandos en tu propio ordenador. Continúa en Aeven para escritorio para usarlo.* |
+
 - **Abrir en Aeven para escritorio** abre la misma conversación en la aplicación de escritorio de esta computadora.
 - **Descargar Aeven** abre la página de descarga. Si pulsaste **Abrir en Aeven para escritorio** y no pasó nada, la ventana dice **¿No se abrió nada? Instala primero Aeven para escritorio.**
 

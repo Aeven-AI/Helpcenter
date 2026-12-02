@@ -29,14 +29,14 @@ El contenido de una tarea se envía al modelo que la responde para producir la r
 
 ## Descargarlo todo {#descargarlo-todo}
 
-**Ajustes → Cuenta → Tus datos → Exportar datos** lo descarga todo en un único archivo zip: tus chats, tus recuerdos, los archivos que Æven hizo para ti, las grabaciones y los ajustes, además de lo que los servidores de Æven guardan sobre tu cuenta: perfil, plan, pagos y uso. Nunca se incluyen contraseñas, tokens de acceso ni claves de cifrado.
+**Ajustes → Cuenta → Tus datos → Exportar datos** (*Descarga todo en un zip.*) lo descarga todo en un único archivo zip; el **?** de al lado, **Qué incluye tu exportación**, enumera el contenido: tus chats, tus recuerdos, los archivos que Æven hizo para ti, las grabaciones y los ajustes, además de lo que los servidores de Æven guardan sobre tu cuenta: perfil, plan, pagos y uso. Nunca se incluyen contraseñas, tokens de acceso ni claves de cifrado.
 
-Elige **Exportar** y escoge dónde guardar el archivo (algunos navegadores lo dejan directamente en tus descargas); la descarga empieza al instante. La fila va contando mientras avanza y dice **Exportación guardada.** al terminar.
+Elige **Exportar** y escoge dónde guardar el archivo (algunos navegadores lo dejan directamente en tus descargas); la descarga empieza al instante. La fila va contando mientras avanza (*Exportando…* con el porcentaje y el tamaño hasta ahora) y dice **Exportación guardada.** al terminar.
 
 | Mensaje | Qué hacer |
 | --- | --- |
-| **Ya hay una exportación en curso.** | Espera unos minutos a que termine y vuelve a intentarlo |
-| **No se pudo completar la exportación.** | Elige **Exportar** otra vez |
+| **Ya hay una exportación en curso. Inténtalo en unos minutos.** | Espera a que termine y vuelve a intentarlo |
+| **No se pudo completar la exportación. Inténtalo de nuevo.** | Elige **Exportar** otra vez |
 
 ## Eliminar cosas
 
@@ -53,7 +53,14 @@ Eliminar un bot detiene sus ejecuciones futuras; los archivos que ya produjo se 
 
 ## Eliminar tu cuenta {#eliminar-tu-cuenta}
 
-**Ajustes → Cuenta → Tus datos → Eliminar cuenta** cierra tu cuenta. Antes, Æven enumera lo que se pierde y te pide que escribas el correo de tu cuenta y, si la verificación en dos pasos está activada, un código de tu aplicación de autenticación o un código de recuperación.
+**Ajustes → Cuenta → Tus datos → Eliminar cuenta** (*Se borra tras 30 días.*) cierra tu cuenta; el **?** de al lado, **Cómo funciona la eliminación**, resume lo que sigue. Antes de hacer nada, **¿Eliminar tu cuenta?** enumera lo que se pierde: chats, recuerdos, archivos y grabaciones en todos tus dispositivos, **Tu copia en Æven Cloud y tus archivos sincronizados**, la renovación de tu plan y el crédito que te quede, con la fecha en que se borra todo. Escribe tu dirección en **Escribe tu correo para confirmar** y, si la verificación en dos pasos está activada, un código en **Código de autenticación o de recuperación**; luego elige **Eliminar cuenta**.
+
+| Mensaje | Qué hacer |
+| --- | --- |
+| **Ese no es el correo de esta cuenta.** | Escribe el correo con el que inicias sesión |
+| **Ese código no funcionó. Inténtalo de nuevo.** | Escribe el código que muestra ahora tu aplicación de autenticación, o un código de recuperación sin usar |
+| **Demasiados intentos. Inténtalo más tarde.** | Espera un rato antes de volver a intentarlo |
+| **No pudimos eliminar tu cuenta. Inténtalo de nuevo.** | No se ha borrado nada. Vuelve a intentarlo |
 
 Al confirmar:
 
@@ -61,7 +68,7 @@ Al confirmar:
 - Tu plan no se renovará y pierdes el crédito que te quede.
 - **Tras 30 días se borra todo**: tu cuenta y tus chats, recuerdos, archivos y grabaciones en todos tus dispositivos y en Æven Cloud, junto con tus archivos sincronizados.
 
-¿Cambiaste de idea? Inicia sesión dentro de esos 30 días. Æven dice **Tu cuenta está programada para eliminarse** con la fecha; **Recuperar cuenta** lo devuelve todo como estaba, incluido el plan que terminó la eliminación.
+¿Cambiaste de idea? Inicia sesión dentro de esos 30 días. Æven dice **Tu cuenta está programada para eliminarse** con la fecha; **Recuperar cuenta** lo devuelve todo como estaba, incluido el plan que terminó la eliminación, y **Cerrar sesión** la deja programada. Si la recuperación falla, Æven dice *No pude recuperar tu cuenta. Inténtalo de nuevo*.
 
 ## Relacionado
 

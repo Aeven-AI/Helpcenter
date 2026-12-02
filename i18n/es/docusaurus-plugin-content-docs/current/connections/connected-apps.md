@@ -13,10 +13,10 @@ Los conectores están en **Ajustes → Conectores**, bajo los encabezados **Comu
 
 1. Abre **Ajustes → Conectores**.
 2. Activa el interruptor junto al servicio.
-3. Su página de inicio de sesión se abre en tu navegador. Aprueba el acceso que pide.
+3. Æven dice **Abriendo el inicio de sesión…** y la página de inicio de sesión del servicio se abre en tu navegador. Aprueba el acceso que pide.
 4. De vuelta en Æven, el interruptor sigue **Activado** y el conector está listo en tus conversaciones.
 
-Si el navegador no se abrió, elige **Continuar al inicio de sesión del proveedor** en la página que muestra Æven y vuelve cuando hayas iniciado sesión.
+Si el navegador no se abrió, elige **Continuar al inicio de sesión del proveedor** en la página que muestra Æven —*Completa el inicio de sesión en tu navegador y vuelve a Aeven para ver la conexión. Si el navegador no se abrió, usa el enlace de arriba.*— y vuelve cuando hayas iniciado sesión.
 
 El inicio de sesión con un clic funciona para:
 
@@ -39,28 +39,22 @@ Elige el nombre de un conector para abrir su página: qué le permite hacer a Æ
 
 Algunos servicios se vinculan con un formulario corto en su página en lugar de un inicio de sesión sin más. Activar su interruptor abre esa página.
 
+**Correo electrónico**, **WhatsApp**, **Telegram** y **Discord** añaden cuentas una a una —buzones, números de teléfono, cuentas de Telegram, servidores—, cada una con su propio interruptor. Sus formularios, códigos y mensajes están en su propia página: [Cuentas de correo y de chat](./email-and-chat-accounts.md)
+
 | Servicio | Cómo se vincula |
 | --- | --- |
-| Correo electrónico | **Agregar cuenta de correo**: tu **Dirección de correo** y **Contraseña**, y luego **Correo entrante**: **IMAP (recomendado)** para carpetas, marcas y borradores, o **POP3** solo para la bandeja de entrada. Æven rellena los servidores habituales de Gmail, Outlook, iCloud, Yahoo, Fastmail, GMX y web.de y los deduce para otras direcciones; ajusta **Servidor entrante** y **Servidor saliente (SMTP)** si tu proveedor indica otros. Desmarca **Enviar correo desde esta cuenta (SMTP)** para que sea **Solo recibir**. Usa una contraseña de aplicación donde tu proveedor la exija: Gmail, iCloud, Outlook y Yahoo lo hacen con la verificación en dos pasos. Æven prueba la conexión antes de guardarla |
-| WhatsApp | **Vincular un número de WhatsApp** y, en tu teléfono, abre WhatsApp → **Ajustes → Dispositivos vinculados → Vincular un dispositivo** y escanea el código. **Vincular con número de teléfono** te da un código para escribirlo en WhatsApp en vez de escanearlo |
-| Telegram | **Iniciar sesión en una cuenta de Telegram** y, en tu teléfono, abre Telegram → **Ajustes → Dispositivos → Vincular dispositivo de escritorio** y escanea el código. **Iniciar sesión con un número de teléfono** pide tu número, el código que te envía Telegram y tu contraseña de verificación en dos pasos si la tienes |
-| Discord | **Agregar servidor**: Discord se abre en tu navegador; elige el servidor al que añadir el bot de Æven y vuelve. Cada servidor muestra quién lo agregó |
-| Salesforce | Tu administrador de Salesforce configura primero una app para Æven y activa el servidor MCP de Salesforce; la página enumera exactamente lo que necesita. Después elige **Conectar una organización**, escribe el **Mi dominio** de tu organización y la **Clave de consumidor** de la app (y el **Secreto de consumidor** si la app lo requiere), y elige **Continuar al inicio de sesión del proveedor** |
+| Salesforce | Tu administrador de Salesforce configura primero una app para Æven y activa el servidor MCP de Salesforce; la página enumera exactamente lo que necesita. Después elige **Conectar una organización**, escribe el **Mi dominio** de tu organización y la **Clave de consumidor** de la app (y el **Secreto de consumidor (si la app lo requiere)**), y elige **Continuar al inicio de sesión del proveedor** |
 | Shopify | **Conectar una tienda**: escribe la dirección myshopify.com de tu tienda en **Tienda**; Shopify te pide entonces que instales la app de Æven en esa tienda. **Conectar otra tienda** añade la siguiente |
 | Azure DevOps | **Conectar una organización**: escribe su nombre o su dirección dev.azure.com en **Organización**; Microsoft te pide entonces que inicies sesión con una cuenta profesional o educativa |
 | Oracle Cloud | Tu administrador de OCI configura primero una aplicación para Æven en un Identity Domain; la página enumera exactamente lo que necesita. Después elige **Conectar una tenancy** y escribe la **URL del servidor MCP**, la **URL del Identity Domain** y el **ID de cliente** y el **Secreto de cliente** de la aplicación, y luego **Continuar al inicio de sesión del proveedor** |
 
-Las cuentas de correo, los números de WhatsApp, las cuentas de Telegram y los servidores de Discord pueden vincularse más de una vez; cada uno es su propia fila con su propio interruptor, así que puedes pausar uno y mantener los demás. El interruptor del conector en la lista los pausa o los reanuda todos a la vez sin desvincular ninguno. La fila de una cuenta de correo también tiene **Editar conexión**, para cambiar sus servidores o su contraseña. Las tiendas de Shopify aparecen por su dirección en la página de Shopify.
-
-WhatsApp y Telegram se vinculan como un dispositivo de tu propia cuenta: la sesión, y los mensajes y descargas que obtiene, se quedan en esta computadora. Si WhatsApp o Telegram no está disponible en el dispositivo que usas, su página lo dice.
-
-Cuando Æven lee mensajes de WhatsApp en una conversación, aparecen como una tarjeta de chat: fotos, stickers y documentos en su sitio, y notas de voz que puedes reproducir.
+Las tiendas de Shopify aparecen por su dirección en la página de Shopify.
 
 ## Tu propio servidor MCP
 
 **MCP personalizado**, en **Conectores personalizados** al final de la página, conecta cualquier cosa que hable el Model Context Protocol por la web. Elige **Agregar servidor** y rellena **Nombre de la conexión**, **URL del servidor MCP** y, si el servidor lo necesita, **Token de acceso**: el token se guarda de forma privada para tu cuenta y no se vuelve a mostrar. Después elige **Conectar**.
 
-Cada servidor aparece con su dirección y **Eliminar**. Un servidor al que Æven no puede llegar queda marcado **No se puede acceder**: elimínalo y agrégalo otra vez.
+Cada servidor aparece con su dirección y **Eliminar**. Un servidor al que Æven no puede llegar queda marcado **No se puede acceder. Elimínalo y agrégalo otra vez.**
 
 Esta es también la vía para un servicio sin conector propio, siempre que ese servicio publique un servidor MCP.
 
@@ -119,14 +113,15 @@ La fila del conector dice qué pasó:
 | Lo que ves | Qué hacer |
 | --- | --- |
 | La sesión expiró. Actívalo para iniciar sesión de nuevo. | Activa el interruptor e inicia sesión otra vez |
-| No se pudo completar el inicio de sesión | Activa el conector para intentarlo de nuevo |
+| **No se pudo completar el inicio de sesión. Activa este conector para intentarlo de nuevo.** | Activa el conector para intentarlo de nuevo |
 | Tu administrador debe aprobar esta aplicación | Tu organización tiene que aprobar Æven primero: envíale el enlace **Aprobación del administrador** y luego vuelve a iniciar sesión |
-| No se puede acceder | Un servidor MCP personalizado está caído o cambió de dirección. Elimínalo y agrégalo otra vez |
-| El servidor rechazó la contraseña | La contraseña de una cuenta de correo cambió. Elimina la cuenta y agrégala de nuevo |
-| Este número se quitó de Dispositivos vinculados en el teléfono | Desvincula WhatsApp aquí y vuelve a vincular el número |
-| Telegram cerró esta sesión | Vuelve a iniciar sesión en esa cuenta de Telegram |
-| El bot de Aeven ya no está en este servidor | Elimina el servidor de Discord aquí y agrégalo de nuevo |
-| Slack ya no acepta el inicio de sesión de este espacio de trabajo | Desconecta Slack y vuelve a conectar el espacio de trabajo |
+| **No se puede acceder. Elimínalo y agrégalo otra vez.** | Un servidor MCP personalizado está caído o cambió de dirección. Elimínalo y agrégalo otra vez |
+| **Slack ya no acepta el inicio de sesión de este espacio de trabajo. Desconéctalo aquí y vuelve a conectar el espacio de trabajo.** | Desactiva Slack y vuelve a activarlo para conectar el espacio de trabajo |
+| **Requiere una aplicación OAuth de Google configurada por el administrador de Aeven. No hace falta ningún servidor MCP.**, **Requiere una aplicación de Microsoft configurada por el administrador de Aeven.**, **El inicio de sesión requiere una aplicación OAuth registrada y un servidor MCP compatible en este despliegue.** o *… no está disponible en este despliegue.* | El Æven que usas no está configurado para ese servicio, así que su interruptor no puede conectar. Nada de tu lado lo cambia; GitHub y MCP personalizado pueden conectarse igualmente con un token de acceso |
+
+Un buzón, un número de WhatsApp, una cuenta de Telegram o un servidor de Discord que deja de funcionar lo dice en su propia fila. [Cuando una cuenta deja de funcionar](./email-and-chat-accounts.md#when-an-account-stops-working)
+
+Si un cambio no llega a aplicarse, la página dice **La operación falló. Revisa la conexión y los valores ingresados, y vuelve a intentarlo.** Revisa tu conexión a internet y lo que escribiste, y vuelve a intentarlo.
 
 [Solucionar un problema](../help/troubleshooting.md) cubre el resto.
 
@@ -134,15 +129,7 @@ La fila del conector dice qué pasó:
 
 Desactiva el interruptor de un conector para desconectarlo: Æven elimina la conexión y revoca lo que el proveedor le permite revocar, y la siguiente tarea que necesite ese servicio tendrá que pedirlo de nuevo. Revocar a Æven desde la página de seguridad del propio proveedor tiene el mismo efecto, y la fila te pide entonces que vuelvas a iniciar sesión.
 
-Las cuentas que se vinculan de otra forma se quitan una a una en la página del conector:
-
-| Servicio | Control | Qué hace |
-| --- | --- | --- |
-| Correo electrónico | **Eliminar** en la fila de la cuenta | Quita ese buzón |
-| WhatsApp | **Desvincular WhatsApp** | Quita Æven de los dispositivos vinculados del número y borra sus mensajes locales |
-| Telegram | **Desvincular Telegram** | Cierra esa sesión de Telegram y borra sus datos locales |
-| Discord | **Eliminar servidor** | Quita el bot de Æven del servidor y borra la conexión |
-| MCP personalizado | **Eliminar** | Quita ese servidor |
+Un servidor MCP personalizado se quita con **Eliminar** en su fila. Los buzones, los números de WhatsApp, las cuentas de Telegram y los servidores de Discord se quitan uno a uno en la página de su conector. [Pausar o quitar una cuenta](./email-and-chat-accounts.md#pause-or-remove-an-account)
 
 ## Qué sale de tu computadora
 
@@ -150,6 +137,7 @@ El contenido de los conectores son datos de otras personas: el texto de los mens
 
 ## Relacionado
 
+- [Cuentas de correo y de chat](./email-and-chat-accounts.md)
 - [Skills](../using/skills.md)
 - [Lo que Æven pregunta antes de actuar](../using/approvals.md)
 - [Bots](../automation/automations.md)

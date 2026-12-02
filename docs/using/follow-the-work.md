@@ -9,7 +9,7 @@ description: Read the steps behind an answer — commands, file changes, searche
 
 ## The working line
 
-While Æven works, a line above its steps reads **Ævening…**, then **Ævening for** and the time so far. When it is done, the line says how it ended:
+While Æven works, a line above its steps reads **Ævening...**, then **Ævening for** and the time so far. When it is done, the line says how it ended:
 
 | It reads | Meaning |
 | --- | --- |
@@ -27,11 +27,12 @@ Each step is one row. A row shows what was done in a few words; click it to see 
 | Row | What it shows when opened |
 | --- | --- |
 | **Thought for 12s** | Æven's reasoning before it acted, where the model shares it |
-| A command | The command and its output, with **Running**, **Done** or **Failed**. A long output is shortened; **… more lines** shows the rest |
+| A command | The command and its output, with **Running**, **Done** or **Failed**. A long output is shortened; **… more lines** shows the rest. **No output** means the command printed nothing; **(send input)** marks Æven typing into a program that was already running |
 | **Edit** or **Write** | The file it changed, with the lines added and removed. Click the file name to open the file |
 | **Read** | The part of a file it read: **Showing 40 of 300 lines** |
-| **Search** in your files | What it looked for and where it found it: **12 matches · 3 files** |
-| **Search** or **Fetch** on the web | The pages it searched or opened; **All 8 sources** lists every one |
+| **Search** in your files | What it looked for and where it found it: **12 matches · 3 files**, or **24 paths** when it looked for file names. A long list shows part of it, such as **Showing 50 of 312 paths**; **No results** means nothing matched |
+| **Search** or **Fetch** on the web | The pages it searched or opened; **All 8 sources** lists every one. **No results found** means the search came back empty; **Content truncated** means only the start of a long page was read |
+| **Context injection** and a skill's name | The instructions of a skill you started with `/`, as Æven received them. [Start a skill](/docs/using/commands#start-a-skill) |
 | **Skill** | A skill it followed, with its **Instructions**. [Skills](/docs/using/skills) |
 | **Ask question** | Questions it asked you and your answers: **2/3 answered**, or **Not answered** for one you skipped. [Answer Æven's questions](/docs/using/questions) |
 | **Update to-do list** | Its progress through a list of steps: **3/5 completed** |
@@ -47,7 +48,9 @@ For work with several parts, Æven writes itself a to-do list and ticks it off a
 
 | Message | What it means |
 | --- | --- |
-| **Connection hiccup — tried again automatically**, **Aeven was busy — tried again automatically**, **Hit a snag — tried again automatically** | A request to the model failed for a moment and Æven sent it again on its own. Nothing was lost |
+| **Connection dropped — trying again in 5s**, **Aeven is busy — trying again in 5s**, **Something went wrong — trying again in 5s** | A request to the model failed for a moment and Æven is about to send it again on its own. Click the line to see why and which try it is, such as **Attempt 2 of 5** |
+| **Connection hiccup — tried again automatically**, **Aeven was busy — tried again automatically**, **Hit a snag — tried again automatically** | The same, once the request went through. Nothing was lost |
+| **Stopped trying again** | Æven gave up sending the request again, for example because you stopped the answer |
 | **Compacting context…**, **Context compacted** | Æven condensed the older part of a long conversation. [Context and Compact](/docs/using/context) |
 
 ## When an answer stops {#when-an-answer-stops}
@@ -68,12 +71,14 @@ If an answer cannot be finished, a card says why and what to do:
 
 ## Find your way in a long conversation
 
-- The thin marks at the side of the conversation stand for your messages. Point at them to spread them out, and click one to jump to that message; earlier ones load if needed.
+- The thin marks at the side of the conversation stand for your messages. Point at them to spread them out, and click one to jump to that message; earlier ones load if needed. They are hidden when the conversation is too narrow to fit them beside it.
 - **Back to bottom** (the arrow above the message box) returns to the newest message. After a jump far back it reads **Back to live**.
 
 ## Files and pictures in the conversation
 
-Click a file name in a step or an answer to open it in its usual app. If the file is not on this computer, Æven says so — **It may have been made on another of your devices** — and offers **Open folder**.
+Click a file name in a step or an answer to open it in its usual app. If that does not work, a window titled **Couldn’t open file** (or **Couldn’t open folder**) says why. When the file is not on this computer, it reads, for example, **“report.pdf” isn’t in Documents on this computer. It may have been made on another of your devices.**, and **Open folder** opens the folder it should be in. For a folder, it reads **… isn’t on this computer.**
+
+If a conversation cannot be opened at all, it says **Failed to load history:** with the reason. Reopen it in a moment; if it keeps happening, see [Fix a problem](/docs/help/troubleshooting).
 
 Click a picture to see it full size. [Images and video](/docs/using/images-and-video#what-you-can-do-with-the-result) says what the view offers.
 

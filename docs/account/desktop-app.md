@@ -22,7 +22,7 @@ A link from Æven Web's **Open in Aeven Desktop** opens that conversation in the
 | **Aeven** (Mac only) | **About Aeven**, **Check for Updates…**, **Settings…**, and the usual Hide and Quit |
 | **File** | On a Mac, closing the window. On Windows and Linux, **Settings…** and Quit |
 | **Edit** | Undo, cut, copy, paste, **Paste as Text** (pastes without formatting), select all, and **Dictate with Aeven**, which starts Æven's own [dictation](/docs/using/dictation) in the message box. On a Mac, **Speech** reads selected text aloud |
-| **View** | Reload, **Actual Size**, **Zoom In**, **Zoom Out**, and full screen |
+| **View** | Reload, **Actual Size**, **Zoom In**, **Zoom Out**, and **Enter Full Screen** (**Exit Full Screen** while the window is full screen) |
 | **Window** | Minimize and the other window commands of your system |
 | **Help** | **Check for Updates…**, and on Windows and Linux **About Aeven** |
 
@@ -40,7 +40,7 @@ The menus follow your computer's language: Chinese on a computer set to Chinese,
 | Actual Size | ⌘0 | Ctrl+0 |
 | Zoom In | ⌘= or ⌘+ | Ctrl+= or Ctrl++ |
 | Zoom Out | ⌘− | Ctrl+− |
-| Full screen | ⌃⌘F | F11 |
+| Enter Full Screen | ⌃⌘F | F11 |
 
 ## Right-click
 
@@ -69,7 +69,7 @@ If Æven is in the middle of a task, it asks first: **Aeven is still working** �
 
 Æven looks for a new version about ten seconds after it starts and every 30 minutes after that, and downloads it in the background while you work. Nothing interrupts you while it downloads.
 
-When the new version is ready, the **Aeven update** window says **Update is ready to install.**
+When the new version is ready, the **Aeven update** window says **Update is ready to install.** and *Restart switches to the new version.*
 
 - **Restart and install** restarts Æven on the new version straight away.
 - **Later** keeps you on the current version. On a Mac, the update installs the next time you quit Æven. On Windows and Linux, choose **Check for Updates…** when it suits you and the window offers **Restart and install** again.
@@ -82,6 +82,7 @@ Each new version is offered once on its own. **Check for Updates…** always ope
 | **You already have the latest version.** | Nothing to install |
 | **Downloading update** | A new version is on its way; the percentage shows how far |
 | **Preparing update** | The download is being made ready to install |
+| **Installing update** | After **Restart and install**: Æven is installing the new version and restarts by itself |
 | **The update could not be checked** | Usually the network. **Try again** checks once more |
 
 If you installed Æven from the Microsoft Store, the Store keeps it up to date instead. [Install and sign in](/docs/getting-started/install-and-sign-in#microsoft-store)
@@ -95,11 +96,23 @@ Two messages can appear when something goes wrong while starting:
 - **Æven started without some features** lists the parts that did not start. They stay off until the next start, so quit and open Æven again.
 - **Aeven could not start** shows the error in a window. The same window looks for a newer version, and when one is downloaded asks whether to install it: **Restart and Update** installs it, which may fix the problem. Closing the window quits.
 
+The line above the error says how that search is going:
+
+| Line | What it means |
+| --- | --- |
+| **Checking for a newer version…** | Æven is asking for the latest version |
+| **Downloading version** … | A newer version is downloading; the percentage shows how far |
+| **No newer version is available yet.** | There is nothing newer to try. Send us the error text |
+| **Could not check for a newer version:** and a reason | Usually the network. Check your connection, then quit and open Æven again |
+| **Version** … **is downloaded and installs when Æven restarts.** | You chose **Not Now** when asked. Open Æven again to install it |
+
+The question itself says **Version** … **is ready to install**: *Æven could not start. Restarting installs the newer version, which may fix the problem.* **Restart and Update** installs it now; **Not Now** leaves it for the next start.
+
 If either keeps coming back, send the text it shows to [help@aeven.io](mailto:help@aeven.io). [Fix a problem](/docs/help/troubleshooting)
 
 ## About Aeven
 
-**About Aeven** shows the version you are running, with the versions of its parts underneath. Include it when you write to us.
+**About Aeven** shows the **Version** you are running, with the versions of its parts underneath, such as **Backend**. Include it when you write to us.
 
 ## Related
 

@@ -22,65 +22,76 @@ Tu avatar está en la esquina de la ventana. Elígelo para:
 
 ## Iniciar sesión {#iniciar-sesión}
 
-La pantalla de inicio de sesión ofrece:
+La pantalla de inicio de sesión, **Inicia sesión en tu cuenta**, ofrece:
 
 | Opción | Cómo funciona |
 | --- | --- |
-| **Iniciar sesión con correo** | Tu dirección de correo y tu contraseña |
-| **Iniciar sesión con llave de acceso** | Tu dirección de correo y luego Touch ID, Face ID, Windows Hello, tu teléfono o una llave de seguridad. **Usar contraseña** vuelve a la contraseña |
+| **Iniciar sesión con correo** | Tu **Correo** y tu **Contraseña**, y luego **Iniciar sesión**. El ojo del campo de contraseña muestra lo que escribiste |
+| **Iniciar sesión con llave de acceso** | Tu **Correo**, luego **Continuar con llave de acceso** y Touch ID, Face ID, Windows Hello, tu teléfono o una llave de seguridad. **Usar contraseña** vuelve a la contraseña |
 | **Iniciar sesión con X**, **Iniciar sesión con Apple**, **Iniciar sesión con Google** | La cuenta que ya tienes allí |
 
-En la aplicación de escritorio, el inicio de sesión con llave de acceso o con un proveedor se abre en tu navegador web. Cuando termina, la página del navegador dice **Sesión iniciada**; ciérrala y Æven sigue en su propia ventana.
+Debajo, **¿No tienes cuenta?** lleva a **Crear cuenta**. La línea **Al continuar, aceptas los** Términos del servicio y la Política de privacidad enlaza a ambos.
 
-Una llave de acceso sirve para iniciar sesión cuando ya has añadido una a tu cuenta, lo que ocurre al activar **Proteger con una llave de acceso**. Hasta entonces, Æven dice que ese correo aún no tiene una llave de acceso. [Cifrado de extremo a extremo](encryption.md)
+En la aplicación de escritorio, el inicio de sesión con llave de acceso o con un proveedor se abre en tu navegador web. Cuando termina, la página del navegador dice **Sesión iniciada** (*Æven continúa en la ventana desde la que empezaste. Puedes cerrar esta ventana.*); ciérrala y Æven sigue en su propia ventana. Si la página dice **¡Vaya!**, vuelve a Æven e inicia sesión otra vez.
 
-Si la verificación en dos pasos está activada, Æven te pide después **Confirma que eres tú** con un código de tu aplicación de autenticación. ¿Perdiste la aplicación? Elige **Usar un código de recuperación**.
+Una llave de acceso sirve para iniciar sesión cuando ya has añadido una a tu cuenta, lo que ocurre al activar **Proteger con una llave de acceso**. Hasta entonces, Æven dice **Este correo aún no tiene una llave de acceso. Inicia sesión con tu correo y añade una en Seguridad de la cuenta.** [Cifrado de extremo a extremo](encryption.md)
+
+Si la verificación en dos pasos está activada, Æven te pide después **Confirma que eres tú**: escribe el **Código de autenticación** de tu aplicación y elige **Continuar**. ¿Perdiste la aplicación? **Usar un código de recuperación** cambia el campo a **Código de recuperación**; **Usar un código de autenticación** vuelve atrás.
 
 Tu sesión sigue iniciada en ese dispositivo hasta que la cierres.
 
 ## Crear una cuenta
 
-Elige **Crear cuenta** en la pantalla de inicio de sesión y luego **Crear cuenta con correo** o uno de los proveedores.
+Elige **Crear cuenta** en la pantalla de inicio de sesión. **Crea tu cuenta** ofrece **Crear cuenta con correo**, **Crear cuenta con X**, **Crear cuenta con Apple** y **Crear cuenta con Google**; **¿Ya tienes cuenta?** vuelve al inicio de sesión.
 
-Con correo, das tu dirección de correo y una contraseña de al menos 8 caracteres, con al menos un número, un carácter especial, una minúscula y una mayúscula. Æven te envía por correo un código de verificación; introdúcelo en **Verifica tu cuenta**. Si no llega, revisa la carpeta de spam o elige **Reenviar el código**.
+Con correo, das tu **Correo**, una **Contraseña** y la misma contraseña otra vez en **Confirmar la contraseña**. La contraseña necesita al menos 8 caracteres, con al menos un número, un carácter especial, una minúscula y una mayúscula. Æven te envía por correo un código de verificación; introdúcelo en **Verifica tu cuenta** y elige **Verificar**. Si no llega, revisa la carpeta de spam o elige **Reenviar el código**, que responde **Código enviado**. **Cuenta creada** te deja entonces iniciar sesión con tu correo y tu contraseña.
 
-La primera vez que inicias sesión, Æven te pregunta cómo quieres que te llame. Ese nombre es el que usa en todas partes a partir de entonces.
+La primera vez que inicias sesión, **¡Hola!** pregunta *Antes de seguir chateando, ¿cómo quieres que te llame?* Escribe un nombre y elige **Continuar**; ese nombre es el que Æven usa en todas partes a partir de entonces. El nombre es obligatorio: no acepta el campo vacío. Si Æven dice *No pude guardar ese nombre. Inténtalo de nuevo*, vuelve a elegir **Continuar**.
 
 ## ¿Olvidaste tu contraseña?
 
-Elige **Iniciar sesión con correo** y luego **¿Olvidaste tu contraseña?**. Introduce tu correo y **Enviar el código**; Æven envía un código si existe una cuenta para esa dirección. Introduce el código y luego **Establece una contraseña nueva**.
+Elige **Iniciar sesión con correo** y luego **¿Olvidaste tu contraseña?**. En **Restablece tu contraseña**, introduce tu correo y elige **Enviar el código**; **Revisa tu correo** confirma que Æven envió un código si existe una cuenta para esa dirección. Escribe el código en **Introduce tu código** y elige **Continuar**; luego, en **Establece una contraseña nueva**, escribe una **Contraseña nueva**, repítela en **Confirmar la contraseña nueva** y elige **Establecer la contraseña**. **Contraseña cambiada** significa que ya puedes iniciar sesión con la nueva.
 
 ### Mensajes al iniciar sesión {#mensajes-al-iniciar-sesión}
 
 | Mensaje | Qué hacer |
 | --- | --- |
-| **La cuenta ya existe** | Ya hay una cuenta con ese correo. Inicia sesión con su contraseña o con el proveedor con el que se creó |
-| Parece que la dirección de correo o la contraseña no son correctas | Revisa ambas o restablece la contraseña |
+| **La cuenta ya existe** | Ya hay una cuenta con ese correo. Inicia sesión con su contraseña o con el proveedor con el que se creó. Si dice que la dirección ya está verificada, inicia sesión con tu correo y tu contraseña |
+| **Parece que la dirección de correo o la contraseña no son correctas** | Revisa ambas o restablece la contraseña |
+| **Escribe tu dirección de correo**, **Introduce una dirección de correo válida**, **Escribe tu contraseña** | Rellena el campo que indica |
+| **Introduce una contraseña válida.** | La contraseña no cumple las reglas de arriba |
+| **Las contraseñas no coinciden. Inténtalo de nuevo** | Escribe la misma contraseña en los dos campos |
 | **Verifica tu correo** | La dirección nunca se verificó. Va de camino un código nuevo; introdúcelo |
-| **Bloqueado**: intentaste iniciar sesión demasiadas veces | Espera 15 minutos y vuelve a intentarlo |
-| Introdujiste un código incorrecto demasiadas veces | Espera 15 minutos y pide un código nuevo |
-| El código ha caducado | Pide un código nuevo |
+| **Bloqueado**: *Intentaste iniciar sesión demasiadas veces. Has quedado bloqueado durante 15 minutos* | Espera 15 minutos y vuelve a intentarlo |
+| **Introduce el código de verificación del correo que acabas de recibir** | Escribe el código antes de continuar |
+| **Ese código no es correcto. Revisa el correo e inténtalo de nuevo** | Comprueba el código del último correo |
+| **Introdujiste un código incorrecto demasiadas veces. Inténtalo de nuevo en 15 minutos** | Espera 15 minutos y pide un código nuevo |
+| **Ese código ha caducado. Pide uno nuevo e inténtalo de nuevo** | Pide un código nuevo |
+| **Vaya**: *Lamentablemente algo no está funcionando como debería.* | Inténtalo de nuevo más tarde |
 
 ## Tu foto y tu nombre
 
-La parte superior de **Ajustes → Cuenta** muestra tu foto, tu nombre y tu dirección de correo. Elige la foto, o **Subir una foto**, para escoger una imagen PNG, JPEG o WebP; **Quitar la foto** vuelve a tu inicial. **Cerrar sesión** está al final de esa misma fila.
+La parte superior de **Ajustes → Cuenta** muestra tu foto, tu nombre (**Usuario de Aeven** mientras no hayas dado uno) y tu dirección de correo. Elige la foto, o **Subir una foto**, para escoger una imagen PNG, JPEG o WebP; **Quitar la foto** vuelve a tu inicial. **No pudimos guardar esa imagen. Prueba con otra.** significa que la imagen fue rechazada; elige otra. **Cerrar sesión** está al final de esa misma fila.
 
 ## Verificación en dos pasos
 
 Con la verificación en dos pasos activada, iniciar sesión con contraseña o con un proveedor también pide un código de una aplicación de autenticación como Google Authenticator o 1Password. Quien conozca tu contraseña sigue sin poder entrar.
 
 1. Abre **Ajustes → Cuenta** y busca **Seguridad de la cuenta**.
-2. Activa **Verificación en dos pasos**.
-3. Escanea el código QR con tu aplicación de autenticación (o elige **¿No puedes escanear? Introduce una clave de configuración**), escribe el código de seis dígitos que muestra y elige **Continuar**.
-4. Guarda los códigos de recuperación: **Copiar los códigos de recuperación**, guárdalos en un lugar seguro y confirma **He guardado mis códigos de recuperación**.
+2. Activa **Verificación en dos pasos** (*Un código de tu app al iniciar sesión.*). Æven muestra **Preparando tu aplicación de autenticación…** un momento.
+3. **Escanea este código QR con tu aplicación de autenticación y luego introduce el código de seis dígitos.** Si no puedes escanearlo, abre **¿No puedes escanear? Introduce una clave de configuración** y escribe la clave en la aplicación. Escribe el código de seis dígitos en **Código de autenticación** y elige **Continuar**.
+4. **Guarda tus códigos de recuperación**: elige **Copiar los códigos de recuperación**, guárdalos en un lugar seguro, marca **He guardado mis códigos de recuperación** y elige **Continuar**.
 
-Cada código de recuperación sirve una vez, en lugar de un código de la aplicación. Desactivar la verificación en dos pasos también pide un código, para que nadie que use tu computadora pueda quitarla en silencio.
+Cada código de recuperación sirve una vez, en lugar de un código de la aplicación. Para desactivar la verificación en dos pasos, apaga el interruptor, escribe un **Código de autenticación** (o elige **Usar un código de recuperación**) y elige **Desactivar la verificación en dos pasos**, para que nadie que use tu computadora pueda quitarla en silencio. **Cancelar** la deja como estaba.
 
 | Mensaje | Qué significa |
 | --- | --- |
-| **Este código ya se usó.** | Espera a que la aplicación muestre el siguiente código |
-| **Demasiados intentos. Inténtalo de nuevo en cinco minutos.** | Espera y vuelve a intentarlo |
-| **Esta configuración o este inicio de sesión ha caducado.** | Elige **Empezar de nuevo** |
+| **Revisa tu código e inténtalo de nuevo.** | El código no era correcto. Escribe el que muestra ahora la aplicación |
+| **Este código ya se usó. Espera un código nuevo en tu aplicación de autenticación.** | Espera a que la aplicación muestre el siguiente código |
+| **Demasiados intentos. Inténtalo de nuevo en cinco minutos.** | Espera y luego elige **Empezar de nuevo** |
+| **Esta configuración o este inicio de sesión ha caducado. Empieza de nuevo.** | Elige **Empezar de nuevo** |
+| **No pudimos completar esta solicitud. Inténtalo de nuevo.** | Algo falló por el camino. Vuelve a intentarlo |
+| **No pudimos comprobar el estado de tu verificación en dos pasos. Inténtalo de nuevo.** | Aparece en lugar del interruptor. Elige **Reintentar** |
 
 **Seguridad de la cuenta** también contiene tus llaves de acceso y la clave de recuperación que protegen tus datos sincronizados. [Cifrado de extremo a extremo](encryption.md)
 

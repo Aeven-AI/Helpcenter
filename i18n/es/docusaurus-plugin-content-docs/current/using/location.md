@@ -9,7 +9,7 @@ Algunas peticiones necesitan saber dónde estás: «¿qué tiempo hace aquí?»,
 
 ## Cuando Æven pregunta
 
-Una tarjeta ocupa el lugar del cuadro de mensaje: **¿Permitir que Aeven conozca tu ubicación exacta?**, con el motivo que dio Æven para necesitarla. Al mismo tiempo, tu computadora o tu navegador muestra su propia solicitud de ubicación; acéptala ahí.
+Una tarjeta ocupa el lugar del cuadro de mensaje: **¿Permitir que Aeven conozca tu ubicación exacta?**, con el motivo que dio Æven para necesitarla. Al mismo tiempo, tu computadora o tu navegador muestra su propia solicitud de ubicación; acéptala ahí. Mientras Æven espera, la tarjeta dice **Acepta la solicitud de ubicación y espera la posición.**
 
 | Opción | Qué hace |
 | --- | --- |
@@ -24,7 +24,7 @@ Una vez leída tu ubicación, Æven la usa para esa petición y la tarjeta desap
 | Mensaje | Qué hacer |
 | --- | --- |
 | **Los ajustes de tu sistema no permiten que Aeven use tu ubicación.** | Permite la ubicación para Æven, o para tu navegador, en los ajustes de tu computadora (**Abrir ajustes** te lleva allí) y luego pulsa **Aceptar** |
-| **La ubicación está bloqueada para este sitio.** | Permite la ubicación para el sitio en los ajustes del sitio de tu navegador y luego pulsa **Aceptar** |
+| **La ubicación está bloqueada para este sitio. Permítela en los ajustes del sitio de tu navegador y luego pulsa Aceptar.** | Permite la ubicación para el sitio en los ajustes del sitio de tu navegador y luego pulsa **Aceptar** |
 | **Tu ubicación no está disponible** | Tu computadora no pudo encontrar su posición. Vuelve a intentarlo con **Aceptar**, o responde **No** |
 
 ## Relacionado

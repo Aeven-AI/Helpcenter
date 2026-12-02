@@ -21,10 +21,10 @@ El modelo se elige en el cuadro de mensaje, no en una pantalla de ajustes: perte
 
 *El modelo, y cuánto debe esforzarse en pensar.*
 
-- **Modelo** muestra el modelo que responde ahora. Elígelo para abrir la lista de todos los modelos que puedes usar, con el proveedor bajo cada nombre y un campo de búsqueda arriba. Un proveedor cuya lista no se pudo leer aparece como una fila con el motivo, para que sepas que falta y no que está vacío.
+- **Modelo** muestra el modelo que responde ahora: **Elegir modelo** si aún no hay ninguno elegido, **Cargando modelos…** mientras carga la lista. Elígelo para abrir la lista de todos los modelos que puedes usar, con el proveedor bajo cada nombre y un campo de búsqueda arriba. Un proveedor cuya lista no se pudo leer aparece como una fila que dice **No se pudo cargar el catálogo:** y el motivo, para que sepas que falta y no que está vacío.
 - **Esfuerzo** es cuánto razonamiento dedica el modelo antes de responder. Los niveles son los que ofrece ese modelo, más **Predeterminado**, que lo deja en manos del proveedor. Más alto es más lento y mejor en preguntas difíciles; más bajo es más rápido en las pequeñas. Un modelo que no ofrece niveles no muestra la fila Esfuerzo.
 
-Escribir **/model** en el cuadro de mensaje abre la misma lista.
+Escribir **/model** en el cuadro de mensaje —que aparece como *Elige el modelo de esta conversación*— abre la misma lista.
 
 ## A qué se aplica un cambio
 
@@ -41,7 +41,7 @@ La lista reúne los modelos de imagen o de video de todos los proveedores y susc
 ## Añadir más modelos
 
 - **Tu propia clave de API**, una pasarela compatible con OpenAI o un modelo que se ejecuta en tu propia máquina: [Añadir un proveedor de modelos](./model-providers.md).
-- **Una suscripción a ChatGPT o Grok** que ya pagas: [Usar una suscripción de IA](./model-subscriptions.md).
+- **Una suscripción a ChatGPT, Grok o Claude** que ya pagas: [Usar una suscripción de IA](./model-subscriptions.md).
 
 Responda quien responda, las conversaciones, la memoria y las conexiones se quedan donde estaban: pertenecen a Æven, no al modelo.
 
@@ -49,7 +49,7 @@ Responda quien responda, las conversaciones, la memoria y las conexiones se qued
 
 Si ya no se puede llegar al modelo que usa una conversación —se eliminó su proveedor, se quitó su clave o se cerró la sesión de su suscripción—, el cuadro de mensaje dice **Este modelo no está disponible: elige uno para continuar**. Elige otro modelo en el mismo control y vuelve a enviar.
 
-Una elección que Æven no puede aplicar se rechaza en el acto, con el motivo. Un mensaje que falla más tarde también suele explicar por qué: una clave caducada, un límite del plan alcanzado o una caída del servicio. [Solucionar un problema](../help/troubleshooting.md) enumera los casos habituales y qué hacer.
+Una elección que Æven no puede aplicar se rechaza en el acto: un cuadro **La selección falló** da el motivo, y **Aceptar** lo cierra. Un mensaje que falla más tarde también suele explicar por qué: una clave caducada, un límite del plan alcanzado o una caída del servicio. [Solucionar un problema](../help/troubleshooting.md) enumera los casos habituales y qué hacer.
 
 ## Relacionado
 

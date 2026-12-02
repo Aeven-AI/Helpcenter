@@ -9,6 +9,24 @@ A skill is a procedure Æven follows the same way every time. The **Catalog** in
 
 You do not need the catalog for everyday work — Æven already writes, reads documents, searches and builds without it. A catalog skill adds a specialist's method on top: a checklist, a house style, a set of scripts that do one job very well.
 
+## Browse the catalog {#browse-the-catalog}
+
+Open **Settings → Skills** and choose the **Catalog** tab. Its line at the top sums it up: *Switch one on to add it to your skills.*
+
+| Control | What it does |
+| --- | --- |
+| **Search the catalog** | Narrows the catalog by name, description and keywords; the matches show as one list |
+| **Display** (the sliders button) | **By category**, the default, lists the categories with how many skills each holds; **All** lists every skill in one list, by name |
+| A category | Opens it, with its packs first and then its skills |
+| A skill's switch | On installs it into your library; off removes it again |
+| A skill's name | Opens its page before you install: its category and number of installs, its **Source**, what it **Needs**, and its full instructions |
+
+Each row shows the skill's description and how many people installed it (**installs**). A skill that loads others by name also says **Needs** and lists them, so you know what else to switch on.
+
+Some categories start with a pack, shown as *name* · **pack**: *Installs every skill in this pack at once, so the skills that load each other arrive together.* Its switch installs the whole set; turning it off removes every member from your library. If some members could not be installed, the category says **These skills could not be installed:** and names them.
+
+A spinner or a warning sign beside a switch means the skill is installing software it needs, or could not. [When a skill needs a program](/docs/using/skills#when-a-skill-needs-a-program) The arrow at the top, **All skills**, goes back.
+
 ## Writing
 
 | Skill | Use it to |

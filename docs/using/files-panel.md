@@ -15,9 +15,11 @@ Open the [right sidebar](/docs/using/right-sidebar) and choose **Files**. It als
 
 Click a folder to open it; folders load as you open them. Files and folders the project hides by default, such as `.git` or `node_modules`, are left out; right-click an empty part of the tree and choose **Show ignored files** to see them.
 
-**Search files** at the top finds files and folders by name anywhere in the folder. Choose a result to open it. A very broad search shows the first matches and asks you to refine it.
+**Search files** at the top finds files and folders by name anywhere in the folder. Choose a result to open it. **No files match** means nothing was found; a very broad search shows the first matches and ends with **Showing the first matches; refine the search for the rest**.
 
-The tree keeps itself up to date: files Æven or another app adds or removes appear and disappear on their own. **Refresh** reloads it when you want to be sure.
+An empty folder shows **This folder is empty**. A folder with a very large number of entries shows part of them and ends with **More entries than shown**; use **Search files** to reach the rest.
+
+The tree keeps itself up to date: files Æven or another app adds or removes appear and disappear on their own. **Refresh** reloads it when you want to be sure; it reads **Refreshing…** while it works.
 
 | Key | In the tree |
 | --- | --- |
@@ -41,8 +43,10 @@ The tree keeps itself up to date: files Æven or another app adds or removes app
 | **New file…**, **New folder…** | On a folder: creates one inside it; type the name and press Enter |
 | **Rename…** | Renames it in place |
 | **Duplicate** | Makes a copy next to it |
-| **Delete…** | Asks first. On a computer with a trash, the item goes to the trash, where you can restore it (**Move to Trash**); otherwise it is deleted for good (**Delete**) |
+| **Delete…** | Asks first: **Delete “…”?** On a computer with a trash, the item goes to the trash, where you can restore it (**Move to Trash**); otherwise it is deleted for good (**Delete**). See below |
 | **Copy path**, **Copy relative path** | Copies its full path, or its path inside the folder |
+
+Before you delete a folder, the window counts what is inside (**Counting what is inside…**) and then says what will happen, for example **“drafts” and the 12 items inside it move to the trash, where you can restore them.** Without a trash it reads **… are deleted permanently. This cannot be undone.**
 
 When the conversation may only read files, the choices that change something are greyed out and say **Read-only**. That follows the conversation's permission setting. [What Æven asks first](/docs/using/approvals)
 
@@ -56,13 +60,13 @@ A file opens in place of the tree, or beside it when the sidebar is wide enough.
 | Markdown | As formatted text |
 | Images, video, audio | As a picture or with a player |
 | Web pages (HTML) | As the running page, or as its source |
-| Motion films | As the film. [Motion films](/docs/using/motion-films) |
+| Motion films | As the film. A film that cannot be played here says **This film is not available on this device.** [Motion films](/docs/using/motion-films) |
 
 A web page has a path field instead of the folder path: type another page of the same site and press Enter to go there, or follow the page's own links. **Show the source** and **Show the rendered page** switch between the code and the page.
 
-PDFs, Word, Excel, PowerPoint and other documents need their own app: in the desktop app they open in it, and on Æven Web they download.
+PDFs, Word, Excel, PowerPoint and other documents need their own app: in the desktop app they open in it, and on Æven Web they download. A file that cannot be shown in the panel says why instead, for example **Not a text file, so it cannot be previewed**, **Outside this workspace**, or **Unavailable:** with a reason. A picture inside a Markdown file that cannot be shown reads **Image not shown**.
 
-**More options** (the ⋮ in the file's bar) holds **Reload file**, **Download file**, **Earlier versions**, and **Show file tree** or **Hide file tree**. In the desktop app, the button with the app's icon opens the file in its usual app, and the arrow beside it lists the other apps that can open it. **Close file** (×) returns to the tree.
+**More options** (the ⋮ in the file's bar) holds **Reload file**, **Download file**, **Earlier versions**, and **Show file tree** or **Hide file tree**. In the desktop app, the button with the app's icon opens the file in its usual app, and the arrow beside it, **Open with…**, lists the other apps that can open it, with the usual one marked **(default)**. The list reads **Looking up apps…** for a moment, **No apps can open this file** when there are none, and **Could not list apps** when your computer did not answer. **Close file** (×) returns to the tree.
 
 ## Edit a file
 
@@ -84,15 +88,28 @@ If the file changes while you have edits that are not saved yet, Æven asks whic
 | **“…” was deleted while you were editing** | **Keep editing** to copy what you need, or **Discard my edits** |
 | **Could not save “…”** | **Try again**, or **Close** and decide later |
 
+### When a name or change is refused
+
+When you create, rename, move or delete something, the panel says what stopped it:
+
+| Message | What it means |
+| --- | --- |
+| **Enter a name** | The name is empty |
+| **A name cannot be "." or ".."**, **A name cannot contain** `/ \ : * ? " < > \|`, **A name cannot end with a dot or a space**, **Windows reserves this name**, **This name is too long** | Choose another name. These rules keep the file usable on every computer |
+| **Something with that name already exists here** | Choose another name, or remove the other item first |
+| **File access for this chat is read-only** | The conversation may only read files. [What Æven asks first](/docs/using/approvals#permission-modes) |
+| **The system refused the change** | Your computer did not allow it, usually because you lack permission for that file or folder |
+| **These files cannot be changed from this device** | That change is not possible from where you are now |
+
 ## Earlier versions
 
 In the desktop app, Æven keeps the earlier versions of a file: the text just before each change Æven makes with its file tools, and just before your own edits in the panel. Changes made by commands or other apps leave no version.
 
-Choose **More options → Earlier versions**. The list names each version, such as **Before Æven’s edit · 14:32** or **Before your edit · 14:35**; choose one to see what has changed since. **Restore this version** puts it back in the editor, and it saves like any edit.
+Choose **More options → Earlier versions**. A window titled **Earlier versions of “…”** names each version, such as **Before Æven’s edit · 14:32** or **Before your edit · 14:35**; choose one to see what has changed since, or **This version is the same as the file now.** **Restore this version** puts it back in the editor, and it saves like any edit. A file with none says **No earlier versions yet**.
 
 To check what Æven just changed, right-click a file in a reply and choose **Review changes**: the same window opens on the version from before Æven's latest change. [Files Æven created or edited](/docs/using/produced-files)
 
-Æven Web keeps no earlier versions.
+Æven Web keeps no earlier versions: the window says **This Host keeps no earlier versions**.
 
 ## Æven and the Files panel
 
@@ -104,7 +121,9 @@ To check what Æven just changed, right-click a file in a reply and choose **Rev
 
 ## Files outside the folder
 
-When you or Æven open a file that is not in the conversation's folder, such as something Æven made in your Æven folder, the tree beside it shows that file's own folder, and it is read-only.
+When you or Æven open a file that is not in the conversation's folder, the tree beside it shows that file's own folder.
+
+A file in your Æven folder, such as an app or page Æven made there, can be edited and saved like one in the conversation's folder, as long as the conversation may change files. Any other file outside the folder is read-only.
 
 ## Related
 

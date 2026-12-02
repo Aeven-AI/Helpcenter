@@ -41,7 +41,7 @@ En Æven Web el asistente trabaja en nuestros servidores en lugar de en tu compu
 
 ### En tu teléfono {#en-tu-teléfono}
 
-Abre [chat.aeven.io](https://chat.aeven.io) en el navegador de tu teléfono y elige **Instalar app** en el menú del avatar, o en **Más opciones** en la página de inicio de sesión, para poner Æven en tu pantalla de inicio. En Android se abre el aviso de instalación del propio navegador cuando lo tiene; si no, y en un iPhone o iPad, Æven muestra los pasos: en un iPhone, el botón **Compartir** del navegador y luego **Añadir a pantalla de inicio**.
+Abre [chat.aeven.io](https://chat.aeven.io) en el navegador de tu teléfono y elige **Instalar app** en el menú del avatar, o en **Más opciones** en la página de inicio de sesión, para poner Æven en tu pantalla de inicio. En Android se abre el aviso de instalación del propio navegador cuando lo tiene; si no, y en un iPhone o iPad, Æven muestra los pasos en **Añade Æven a tu pantalla de inicio**: en un iPhone o iPad, *Toca el botón Compartir de tu navegador y elige “Añadir a pantalla de inicio”*; en Android, *Abre el menú del navegador (⋮) y elige “Instalar app” o “Añadir a pantalla de inicio”*. **Entendido** cierra los pasos.
 
 ## Añade la extensión del navegador {#añade-la-extensión-del-navegador}
 

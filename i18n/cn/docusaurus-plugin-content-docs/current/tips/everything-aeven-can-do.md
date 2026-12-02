@@ -21,7 +21,7 @@ description: 所有能力集中在一页——每项能做什么、怎么开口�
 | [你电脑上的应用](../using/computer-use.md) | “从我的记账软件导出本季度报表，存成 PDF” | 桌面 |
 | [手机与模拟器](../using/devices.md) | “在 iPhone 模拟器里打开应用，截一张注册页面的图”。设置一次之后，你可以在对话旁边自己点着用，也可以交给 Æven 操作 | 桌面 |
 | [设备工具](../using/device-tools.md) | 在模拟器上测试你的应用：深层链接、深色模式、字号、辅助功能设置、模拟位置、权限、推送通知 | 桌面 |
-| [录音机](../using/recorder.md) | 把会议从你的麦克风和电脑的声音转写成文字，并分清是谁在说话 | 桌面 |
+| [录音机](../using/recorder.md) | 把会议从你的麦克风和电脑的声音转写成文字，并分清是谁在说话，之后可以向 Æven 问起它 | 桌面 |
 | [你的位置](../using/location.md) | “找一家我附近还开着的药店”：当请求需要知道你在哪儿时，Æven 会向你要位置，并说明原因 | 桌面和 Web |
 
 **你电脑上的应用**就是电脑操作：Æven 读取应用的窗口，像你一样在里面点击、输入和滚动，能在后台做的就在后台做。没有连接器、也没有网站的事情都走这条路——原生对话框、只有桌面版的程序。不用安装任何东西；第一次使用时，你的电脑会请你允许它。
@@ -89,7 +89,7 @@ description: 所有能力集中在一页——每项能做什么、怎么开口�
 | [选一个模型](../using/models.md) | 在消息框里或用 `/model` 选择模型和推理等级；你的选择会成为新对话默认使用的模型 |
 | [图片和视频模型](../using/models.md#images-and-video) | 在消息框的 **设置** 按钮里，或用 `/image-model` 和 `/video-model`，选择由哪个模型生成图片和视频片段 |
 | [添加模型提供方](../using/model-providers.md) | 你自己的 API 密钥、兼容 OpenAI 的网关或本地模型，每个模型都有单独的开关 |
-| [使用 AI 订阅](../using/model-subscriptions.md) | 用 ChatGPT Plus 或 Pro、SuperGrok 或 X Premium 登录，使用它们的模型，并随时查看用量上限 |
+| [使用 AI 订阅](../using/model-subscriptions.md) | 用 ChatGPT Plus 或 Pro、SuperGrok 或 X Premium，或通过 Claude Code 用 Claude Pro 或 Max 登录，使用它们的模型，并随时查看用量上限 |
 
 ## 你的账号
 

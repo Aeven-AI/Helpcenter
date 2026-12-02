@@ -23,9 +23,9 @@ Sites you sign in to in this browser stay signed in, in every conversation. The 
 | --- | --- |
 | **Back**, **Forward** | Moves through the tab's history |
 | **Refresh** | Reloads the page; while a page loads, the same button is **Stop** |
-| Address bar | Type a web address, or words to search for. Suggestions come from the pages you visited here and from your search engine; use the arrow keys and Enter to pick one, Escape to close them |
-| **Open in Chrome** | Inside the address bar, named after the browser on your computer (Chrome, Edge, Brave…). Opens the page in a separate window of that browser that Æven keeps for its own work, with its own sign-ins rather than those of your everyday browser |
-| **Copy screenshot** | Copies the visible page to your clipboard as an image, ready to paste into a message or a document. **Screenshot copied** confirms it |
+| Address bar | Reads **Search Google or enter a URL** (or **Search DuckDuckGo or enter a URL**) until you type. Type a web address, or words to search for. Suggestions come from the pages you visited here and from your search engine; use the arrow keys and Enter to pick one, Escape to close them |
+| **Open in Chrome** | Inside the address bar, named after the browser on your computer (Chrome, Edge, Brave…), or **Open in browser** when Æven cannot tell which one it is. Opens the page in a separate window of that browser that Æven keeps for its own work, with its own sign-ins rather than those of your everyday browser |
+| **Copy screenshot** | Copies the visible page to your clipboard as an image, ready to paste into a message or a document. **Screenshot copied** confirms it. If it cannot, **Screenshot failed** says *The page could not be copied as an image. Try again.* |
 | **More** | The menu below |
 
 The search engine for words typed in the address bar is set in **Settings → General → Search engine**: **Google** or **DuckDuckGo**.

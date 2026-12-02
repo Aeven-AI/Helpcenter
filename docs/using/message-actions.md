@@ -45,6 +45,8 @@ Once an answer is rated, **Add a note** opens a small **Feedback** box: *What wa
 
 Ratings and notes are kept with the conversation. Æven does not read them, and they do not change its answers; to change an answer, say so in the conversation.
 
+If a rating or note cannot be saved, **Could not save feedback** appears beside the buttons; try again in a moment. **This feedback changed elsewhere; the latest state is shown** means it was changed at the same moment somewhere else, such as another of your devices, and what you see now is the newer version. **Could not load feedback** means the ratings could not be shown right now.
+
 ## Read aloud
 
 **Read this message aloud** speaks a message from the start; while it plays you can **Pause reading**, **Resume reading** or **Stop reading**. [Dictation and read-aloud](/docs/using/dictation#read-aloud)

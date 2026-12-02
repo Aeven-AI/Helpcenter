@@ -27,7 +27,7 @@ La sección se llama **Simulador** en iOS y **Emulador** en Android.
 | **Apariencia** | **Claro**, **Oscuro** | Ambos |
 | **Tamaño del texto** | **Pequeño**, **Predeterminado**, **Grande**, **Muy grande** | Ambos |
 | **Liquid Glass** | **Transparente**, **Tintado** | iOS, en las versiones que lo tienen |
-| **Filtro de color** | **Ninguno**, **Escala de grises** y tres filtros para daltonismo | iOS |
+| **Filtro de color** | **Ninguno**, **Escala de grises** y tres filtros para daltonismo: **Rojo / verde (protanopía)**, **Verde / rojo (deuteranopía)**, **Azul / amarillo (tritanopía)** | iOS |
 | **Orientación** | **Girar a…** **Vertical**, **Horizontal izquierda**, **Boca abajo**, **Horizontal derecha** | Android |
 | **Reducir movimiento** | Activado o desactivado | Ambos |
 | **Aumentar contraste**, **Reducir transparencia**, **Mostrar bordes**, **VoiceOver** | Activado o desactivado | iOS |
@@ -53,7 +53,7 @@ Escribe el **Texto de la alerta** y elige **Enviar**: la app que está delante l
 
 ## Registro de eventos (iOS)
 
-Abre **Registro de eventos** para seguir lo que informa el simulador mientras lo usas, con lo más reciente abajo, hasta los últimos cien eventos. Ciérralo para dejar de seguirlo.
+Abre **Registro de eventos** para seguir lo que informa el simulador mientras lo usas, con lo más reciente abajo, hasta los últimos cien eventos; **Todavía no hay eventos.** hasta que llega el primero. Ciérralo para dejar de seguirlo.
 
 ## Relacionado
 

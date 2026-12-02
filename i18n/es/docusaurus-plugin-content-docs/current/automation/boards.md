@@ -20,6 +20,7 @@ Un tablero agrupa bots que se pasan trabajo y comparten un presupuesto — un in
 - Un bot solo puede pasar una tarea a un bot con el que lo conectaste. La tarjeta del bot que recibe lo muestra, por ejemplo *Cuando Investigador le pasa una tarea*.
 - Cuando quien envía espera, el resultado le vuelve como una ejecución nueva, y la tarjeta añade *; Investigador recibe el resultado*.
 - Un bot puede recibir trabajo de hasta ocho bots. Puede empezar cuando todos le han pasado una tarea — *Cuando Investigador y Analista le han pasado todos una tarea* — o en cuanto lo hace el primero — *Cuando el primero de Investigador o Analista le pasa una tarea*.
+- Un remitente que ya se eliminó aparece como *un bot eliminado* en estas líneas y en la tarjeta del tablero.
 - Cuando espera a todos, un remitente que falla o termina sin pasar nada se nombra en la ejecución en lugar de bloquearla. Si un remitente sigue sin llegar una hora después del primero, el bot se ejecuta sin él.
 - Un bot en pausa rechaza las tareas nuevas. Eliminar un bot, o sacarlo de un tablero, libera las tareas que aún lo esperaban.
 

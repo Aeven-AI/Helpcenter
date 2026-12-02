@@ -10,7 +10,7 @@ Cualquier respuesta de Æven puede convertirse en un enlace público: envíalo e
 ## Crear un enlace
 
 1. En la fila de acciones debajo de la respuesta, elige **Compartir**.
-2. El diálogo **Compartir mensaje** se abre con una **vista previa del enlace**: la tarjeta que muestra el enlace en WhatsApp, iMessage, Slack y otras apps. Tarda un momento en aparecer.
+2. El diálogo **Compartir mensaje** se abre con una **vista previa del enlace**: la tarjeta que muestra el enlace en WhatsApp, iMessage, Slack y otras apps. Tarda un momento en aparecer. Debajo, el diálogo te recuerda: **Cualquiera con el enlace puede ver esta respuesta. Tu nombre y el resto del chat siguen siendo privados. Crearlo de nuevo actualiza el mismo enlace.**
 3. Elige **Crear enlace**. Un indicador gira en el botón mientras se crea el enlace; después se copia, listo para pegar. En un teléfono o una tableta se abre en su lugar el menú para compartir del dispositivo.
 
 Después el enlace aparece en el diálogo, y el botón pasa a ser **Copiar enlace** por si lo quieres otra vez.
@@ -32,11 +32,11 @@ Cuando un turno tiene varios pasos, el enlace lleva la respuesta final, el mismo
 
 ## Gestionar tus enlaces
 
-Elige **Gestionar** en el diálogo de compartir. **Enlaces creados** muestra cada enlace que creó tu cuenta, del más reciente al más antiguo; desplázate para cargar los anteriores.
+Elige **Gestionar** en el diálogo de compartir. **Enlaces creados** muestra cada enlace que creó tu cuenta, del más reciente al más antiguo; desplázate para cargar los anteriores. Antes de tu primer enlace dice **Todavía no has creado ningún enlace.**
 
 - **Abrir**: usa la flecha junto al enlace para ver la página como la ven los demás.
 - **Eliminar**: usa la papelera junto al enlace para borrar uno. Deja de funcionar al instante, y quien lo abra verá que ya no existe.
-- **Eliminar todos los enlaces** borra todos tras confirmar. No se puede deshacer.
+- **Eliminar todos los enlaces** pregunta **¿Eliminar todos los enlaces?**: **Todos los enlaces dejarán de funcionar y quien abra uno verá que ya no existe. No se puede deshacer.**
 
 Tus enlaces pertenecen a tu cuenta de Æven, no a un dispositivo: la lista es la misma en la aplicación de escritorio y en [chat.aeven.io](https://chat.aeven.io).
 
@@ -57,6 +57,9 @@ El diálogo explica por qué, debajo de la vista previa:
 | Esta respuesta es demasiado grande para compartirla. | Comparte una respuesta más corta, o pide a Æven una versión más breve |
 | Has alcanzado el límite de enlaces. Elimina algunos primero. | Elimina en **Gestionar** los enlaces que ya no necesites |
 | No se puede conectar con Aeven ahora mismo. Inténtalo de nuevo en un momento. | Comprueba tu conexión e inténtalo de nuevo en un momento |
+| Este mensaje aún no se puede compartir. | La respuesta no ha terminado o no tiene texto que compartir. Espera a que termine |
+| No se encontró esta conversación. | La conversación ya no está, por ejemplo porque se eliminó |
+| Este enlace ya no existe. | En **Gestionar**: el enlace ya se había eliminado, por ejemplo desde otro dispositivo |
 
 ## Relacionado
 

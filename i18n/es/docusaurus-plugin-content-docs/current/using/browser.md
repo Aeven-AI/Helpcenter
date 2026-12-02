@@ -23,9 +23,9 @@ Los sitios en los que inicias sesión en este navegador siguen con la sesión in
 | --- | --- |
 | **Atrás**, **Adelante** | Recorre el historial de la pestaña |
 | **Actualizar** | Recarga la página; mientras una página carga, el mismo botón es **Detener** |
-| Barra de direcciones | Escribe una dirección web, o palabras para buscar. Las sugerencias vienen de las páginas que visitaste aquí y de tu motor de búsqueda; usa las flechas y Enter para elegir una, y Escape para cerrarlas |
-| **Abrir en Chrome** | Dentro de la barra de direcciones, con el nombre del navegador de tu computadora (Chrome, Edge, Brave…). Abre la página en una ventana aparte de ese navegador que Æven reserva para su propio trabajo, con sus propias sesiones y no las de tu navegador de siempre |
-| **Copiar captura** | Copia la parte visible de la página al portapapeles como imagen, lista para pegarla en un mensaje o un documento. **Captura copiada** lo confirma |
+| Barra de direcciones | Dice **Busca en Google o escribe una URL** (o **Busca en DuckDuckGo o escribe una URL**) hasta que escribes. Escribe una dirección web, o palabras para buscar. Las sugerencias vienen de las páginas que visitaste aquí y de tu motor de búsqueda; usa las flechas y Enter para elegir una, y Escape para cerrarlas |
+| **Abrir en Chrome** | Dentro de la barra de direcciones, con el nombre del navegador de tu computadora (Chrome, Edge, Brave…), o **Abrir en el navegador** cuando Æven no sabe cuál es. Abre la página en una ventana aparte de ese navegador que Æven reserva para su propio trabajo, con sus propias sesiones y no las de tu navegador de siempre |
+| **Copiar captura** | Copia la parte visible de la página al portapapeles como imagen, lista para pegarla en un mensaje o un documento. **Captura copiada** lo confirma. Si no puede, **Falló la captura** dice *No se pudo copiar la página como imagen. Inténtalo de nuevo.* |
 | **Más** | El menú de abajo |
 
 El motor de búsqueda para las palabras escritas en la barra de direcciones se elige en **Ajustes → General → Motor de búsqueda**: **Google** o **DuckDuckGo**.

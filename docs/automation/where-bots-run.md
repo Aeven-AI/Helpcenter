@@ -21,12 +21,23 @@ What a bot needs from your computer is shown when you [create it](/docs/automati
 | A computer's name | You chose that one computer |
 | **Your computer (not set up)** | It needs a computer, and none of yours runs Æven yet. [Install the app and sign in](/docs/getting-started/install-and-sign-in) |
 
+Under **Runs on** in its **Advanced** card, the bot's page says why in one sentence:
+
+| The page says | When |
+| --- | --- |
+| *This bot runs in Aeven Cloud, so it keeps working while your computer is off.* | It runs in Æven Cloud |
+| *This bot runs on your computer because it uses your browser. It runs while Aeven is open there.* | It needs your files, your browser or your apps |
+| *This bot runs on your computer while Aeven is open there.* | It needs nothing from your computer, but your account has no Æven Cloud to run it |
+| *You keep this bot on your computer. It runs while Aeven is open there.* | You asked for it to run on your computer |
+| *This bot runs on Studio Mac while Aeven is open there.* | You chose one computer |
+| *None of your computers runs Aeven yet. Install the Aeven app and sign in to run this bot.* | It needs a computer, and none of yours runs Æven yet |
+
 If you have not chosen a place yourself and Æven Cloud misses a scheduled run, one of your computers with Æven open can run it instead. Æven Cloud runs up to 16 of your bots at once.
 
 ## Choose where it runs {#choose}
 
 1. Open the bot and scroll to **Advanced**. Under **Runs on**, choose **Choose where it runs**.
-2. **Where this bot runs** lists **Æven Cloud** first, then each of your computers. **Current** marks where it runs now.
+2. **Where this bot runs** lists **Æven Cloud** first, then each of your computers; one without a name shows as **Unnamed device**. **Current** marks where it runs now.
 3. Choose a place. The dialog closes and the bot's page names it, for example *This bot runs on Studio Mac while Æven is open there.*
 
 Each place says whether it can take the bot:

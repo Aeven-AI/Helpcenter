@@ -24,7 +24,7 @@ Un enlace **Abrir en Aeven para escritorio** de Æven Web abre esa conversación
 | **Aeven** (solo Mac) | **About Aeven**, **Check for Updates…**, **Settings…** y los habituales Ocultar y Salir |
 | **File** | En un Mac, cerrar la ventana. En Windows y Linux, **Settings…** y Salir |
 | **Edit** | Deshacer, cortar, copiar, pegar, **Paste as Text** (pega sin formato), seleccionar todo y **Dictate with Aeven**, que inicia el [dictado](../using/dictation.md) propio de Æven en el cuadro de mensaje. En un Mac, **Speech** lee en voz alta el texto seleccionado |
-| **View** | Recargar, **Actual Size**, **Zoom In**, **Zoom Out** y pantalla completa |
+| **View** | Recargar, **Actual Size**, **Zoom In**, **Zoom Out** y **Enter Full Screen** (**Exit Full Screen** mientras la ventana está a pantalla completa) |
 | **Window** | Minimizar y los demás comandos de ventana de tu sistema |
 | **Help** | **Check for Updates…** y, en Windows y Linux, **About Aeven** |
 
@@ -40,7 +40,7 @@ El zoom escala toda la ventana, a diferencia de **Tamaño de fuente** en los Aju
 | Actual Size | ⌘0 | Ctrl+0 |
 | Zoom In | ⌘= o ⌘+ | Ctrl+= o Ctrl++ |
 | Zoom Out | ⌘− | Ctrl+− |
-| Pantalla completa | ⌃⌘F | F11 |
+| Enter Full Screen | ⌃⌘F | F11 |
 
 ## Clic derecho
 
@@ -82,6 +82,7 @@ Cada versión nueva se ofrece una sola vez por sí sola. **Check for Updates…*
 | **Ya tienes la última versión.** | No hay nada que instalar |
 | **Descargando actualización** | Hay una versión nueva en camino; el porcentaje muestra cuánto lleva |
 | **Preparando actualización** | La descarga se está dejando lista para instalar |
+| **Instalando actualización** | Después de **Reiniciar e instalar**: Æven está instalando la versión nueva y se reinicia solo |
 | **No se pudo buscar la actualización** | Normalmente es la red. **Reintentar** vuelve a buscar |
 
 Si instalaste Æven desde Microsoft Store, es la Store la que lo mantiene al día. [Instalar e iniciar sesión](../getting-started/install-and-sign-in.md#microsoft-store)
@@ -95,11 +96,23 @@ Al arrancar pueden aparecer dos mensajes cuando algo sale mal:
 - **Æven started without some features** enumera las partes que no arrancaron. Siguen desactivadas hasta el próximo arranque, así que sal de Æven y vuelve a abrirlo.
 - **Aeven could not start** muestra el error en una ventana. Esa misma ventana busca una versión más reciente y, cuando hay una descargada, pregunta si quieres instalarla: **Restart and Update** la instala, y eso puede resolver el problema. Cerrar la ventana sale de la aplicación.
 
+La línea sobre el error dice cómo va esa búsqueda (en inglés, salvo en un equipo configurado en chino):
+
+| Línea | Qué significa |
+| --- | --- |
+| **Checking for a newer version…** | Æven está preguntando por la última versión |
+| **Downloading version** … | Se está descargando una versión más reciente; el porcentaje muestra cuánto lleva |
+| **No newer version is available yet.** | No hay nada más reciente que probar. Envíanos el texto del error |
+| **Could not check for a newer version:** y un motivo | Normalmente es la red. Revisa la conexión, sal de Æven y vuelve a abrirlo |
+| **Version** … **is downloaded and installs when Æven restarts.** | Elegiste **Not Now** cuando te lo preguntó. Vuelve a abrir Æven para instalarla |
+
+La pregunta dice **Version** … **is ready to install**: *Æven could not start. Restarting installs the newer version, which may fix the problem.* **Restart and Update** la instala ahora; **Not Now** la deja para el próximo arranque.
+
 Si alguno vuelve una y otra vez, envía el texto que muestra a [help@aeven.io](mailto:help@aeven.io). [Solucionar un problema](../help/troubleshooting.md)
 
 ## About Aeven
 
-**About Aeven** muestra la versión que estás usando, con las versiones de sus partes debajo. Inclúyela cuando nos escribas.
+**About Aeven** muestra la **Version** que estás usando, con las versiones de sus partes debajo, como **Backend**. Inclúyela cuando nos escribas.
 
 ## Relacionado
 

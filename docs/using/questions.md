@@ -17,7 +17,7 @@ Each question shows on its own, with its choices:
 
 Press **Next**, or **Enter**, to go to the next question (**Shift+Enter** starts a new line in your own answer). On the last question the button reads **Submit**. **Previous question** and **Next question** move back and forth before you submit.
 
-**Next** waits until the question has an answer; to move on without one, skip it.
+**Next** waits until the question has an answer: pressed too early, it says **Please select an option or enter a custom answer.** To move on without one, skip it. If you submit while an earlier question is still open, the card goes back to it with **Please complete this question first.**
 
 ## Skip, put aside or dismiss
 
@@ -30,6 +30,8 @@ Press **Next**, or **Enter**, to go to the next question (**Shift+Enter** starts
 ## Afterwards
 
 The questions and your answers stay in the conversation as an **Ask question** step: **2/3 answered**, with **Not answered** beside any you skipped. [Follow what Æven does](/docs/using/follow-the-work)
+
+A step marked **cancelled** is one you dismissed: opened, it says **This question set was cancelled before answers were submitted.** One marked **interrupted** was still waiting when the answer stopped: **This question set was interrupted before answers were submitted.**
 
 ## Other things Æven asks
 

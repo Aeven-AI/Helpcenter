@@ -24,11 +24,13 @@ Elegir una voz la guarda; no hay botón que pulsar. Automática es el ajuste que
 
 **Tus preferencias** es para el resto, con tus palabras: *«Mantén un tono informal fuera del trabajo. Respóndeme en neerlandés cuando te escriba en neerlandés. Nada de listas con viñetas para cosas personales.»* Di lo que quieres y lo que no; se leen las dos cosas.
 
-Hay un límite de longitud y el campo cuenta mientras escribes. Elige **Guardar** y Æven lo usa desde tu próximo mensaje: ni reiniciar ni abrir una conversación nueva.
+Hay un límite de longitud y el campo cuenta mientras escribes. Elige **Guardar** y Æven dice **Guardado. Æven lo usa desde tu próximo mensaje.** Ni reiniciar ni abrir una conversación nueva. Si dice **Esas notas son demasiado largas. Acórtalas y vuelve a guardar.**, recórtalas por debajo del límite indicado.
 
 ## El prompt maestro
 
-Debajo está el **Prompt maestro**: las instrucciones que definen quién es Æven. Edítalo y elige **Guardar**, y el tuyo sustituye al prompt integrado en tus propias sesiones; así obtienes un asistente con un carácter distinto en lugar de uno afinado de otra manera. Mientras el tuyo está en uso, el encabezado lleva la marca **Tuyo**; **Restaurar el original** vuelve al prompt integrado.
+Debajo está el **Prompt maestro**: las instrucciones que definen quién es Æven (**Sustituye las instrucciones integradas de Æven en tus chats.**; el **?** junto al encabezado abre **Sobre el prompt maestro**). Edítalo y elige **Guardar**, y el tuyo sustituye al prompt integrado en tus propias sesiones; así obtienes un asistente con un carácter distinto en lugar de uno afinado de otra manera. Mientras el tuyo está en uso, el encabezado lleva la marca **Tuyo**; **Restaurar el original** vuelve al prompt integrado y dice **Restaurado al prompt integrado.** También tiene un límite de longitud: **Ese prompt es demasiado largo. Acórtalo y vuelve a guardar.**
+
+Si la sección no puede cargar o guardar, dice **Algo salió mal. Inténtalo de nuevo.**; elige **Reintentar**.
 
 Los ayudantes delegados conservan el prompt integrado, así que el trabajo que Æven pasa a un subagente se comporta de forma predecible, escribas lo que escribas aquí.
 

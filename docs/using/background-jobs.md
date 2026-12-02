@@ -34,13 +34,13 @@ Click a job to unfold it:
 | **Result** | **Done**, **Stopped** or **Failed** |
 | **Progress** or **Details** | A line from the job about where it is, or why it ended |
 
-Below them, **Output** shows what the job has printed so far, updating as it runs (**Waiting for output…** until the first line arrives), and **Command** shows the command it runs. Each has **Copy** once open.
+Below them, **Output** shows what the job has printed so far, updating as it runs (**Waiting for output…** until the first line arrives, **No output** if a finished job printed nothing). **Earlier output hidden** at the top means only the latest part is shown; **Live output unavailable** means the output cannot be followed right now, with the reason. **Command** shows the command it runs. Each has **Copy** once open.
 
 While a job runs you can keep asking, open another conversation, or leave it alone. The job reports back into the conversation that started it, which is where its result belongs.
 
 ## Stopping one
 
-Press the stop button on a running job. Æven asks first, **Stop “…”?**, because the job ends right away and cannot be resumed; ask for the work again and it starts from the beginning. Choose **Stop job** to confirm or **Cancel** to keep it running.
+Press the stop button on a running job. Æven asks first, **Stop “…”?**: *The job ends right away and can’t be resumed. You can ask the agent to run it again.* A job run again starts from the beginning. Choose **Stop job** to confirm or **Cancel** to keep it running.
 
 The job then reads **Stopping** and moves to **Finished** as **Stopped**. If it could not be stopped, the button says **Couldn’t stop — try again**.
 

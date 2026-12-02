@@ -18,13 +18,13 @@ Open the **Settings** button (the sliders, beside **+** in the message box). Its
 Click the row for two choices:
 
 - **Compact** condenses the conversation now (see below).
-- **Details** shows the reading as a bar, split into what the space is taken by: **System prompt** (Æven's own standing instructions), **Tools** (what it can use), and **Messages** (the conversation itself).
+- **Details** shows the reading as a bar, headed for example **42% of context used**, split into what the space is taken by: **System prompt** (Æven's own standing instructions), **Tools** (what it can use), and **Messages** (the conversation itself).
 
 Models hold different amounts, so the same conversation can read differently after you [switch models](/docs/using/models).
 
 ## What Æven does on its own
 
-As a conversation approaches the limit, Æven condenses it automatically: the older part is replaced by a summary, and the recent part is kept word for word. The conversation shows **Compacting context…** while it happens, then **Context compacted** with how much history was condensed. **View compaction summary** shows exactly what Æven kept.
+As a conversation approaches the limit, Æven condenses it automatically: the older part is replaced by a summary, and the recent part is kept word for word. The conversation shows **Compacting context…** while it happens, then **Context compacted** with how much history was condensed, such as **Compacted 48 history items (~30,000 tokens)**. **View compaction summary** shows exactly what Æven kept; **Compaction summary unavailable** means there is no summary to show.
 
 You do not need to do anything. The conversation carries on, and what was condensed stays visible on screen; only Æven's working copy is shorter.
 

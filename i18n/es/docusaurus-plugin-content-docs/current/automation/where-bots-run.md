@@ -21,12 +21,23 @@ Lo que un bot necesita de tu computadora se muestra al [crearlo](./create-a-bot.
 | El nombre de una computadora | Elegiste esa computadora concreta |
 | **Tu ordenador (sin configurar)** | Necesita una computadora, y ninguna de las tuyas tiene Æven todavía. [Instala la app e inicia sesión](../getting-started/install-and-sign-in.md) |
 
+En **Se ejecuta en**, dentro de su tarjeta **Avanzado**, la página del bot explica el motivo en una frase:
+
+| La página dice | Cuándo |
+| --- | --- |
+| *Este bot se ejecuta en Aeven Cloud, así que sigue funcionando con tu ordenador apagado.* | Se ejecuta en Æven Cloud |
+| *Este bot se ejecuta en tu ordenador porque usa tu navegador. Se ejecuta mientras Aeven está abierto allí.* | Necesita tus archivos, tu navegador o tus apps |
+| *Este bot se ejecuta en tu ordenador mientras Aeven está abierto allí.* | No necesita nada de tu computadora, pero tu cuenta no tiene Æven Cloud para ejecutarlo |
+| *Mantienes este bot en tu ordenador. Se ejecuta mientras Aeven está abierto allí.* | Pediste que se ejecute en tu computadora |
+| *Este bot se ejecuta en Mac del estudio mientras Aeven está abierto allí.* | Elegiste una computadora concreta |
+| *Ninguno de tus ordenadores tiene Aeven todavía. Instala la app de Aeven e inicia sesión para ejecutar este bot.* | Necesita una computadora y ninguna de las tuyas tiene Æven todavía |
+
 Si no elegiste tú el sitio y Æven Cloud se salta una ejecución programada, una de tus computadoras con Æven abierto puede hacerla en su lugar. Æven Cloud ejecuta hasta 16 de tus bots a la vez.
 
 ## Elegir dónde se ejecuta {#choose}
 
 1. Abre el bot y baja hasta **Avanzado**. En **Se ejecuta en**, elige **Elegir dónde se ejecuta**.
-2. **Dónde se ejecuta este bot** muestra primero **Æven Cloud** y luego cada una de tus computadoras. **Actual** marca dónde se ejecuta ahora.
+2. **Dónde se ejecuta este bot** muestra primero **Æven Cloud** y luego cada una de tus computadoras; una sin nombre aparece como **Dispositivo sin nombre**. **Actual** marca dónde se ejecuta ahora.
 3. Elige un sitio. El cuadro se cierra y la página del bot lo nombra, por ejemplo *Este bot se ejecuta en Mac del estudio mientras Aeven está abierto allí.*
 
 Cada sitio dice si puede encargarse del bot:
