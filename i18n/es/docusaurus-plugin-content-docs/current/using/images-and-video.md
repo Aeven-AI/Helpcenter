@@ -37,7 +37,7 @@ Lo que envíes desde Inspiración empieza una conversación propia, no una en la
 
 ### Elige el encuadre y la foto
 
-Haz clic en una tarjeta para abrirla. Un retoque muestra el **Después** con el **Antes** encima; las demás ideas muestran su ejemplo. Al lado:
+Haz clic en una tarjeta para abrirla. Un retoque muestra el **Después** con el **Antes** encima; las demás ideas muestran su ejemplo. Una descripción larga se corta tras unas líneas: **Ver más** muestra el resto y **Ver menos** la vuelve a plegar. Al lado:
 
 - **Relación de aspecto** fija la forma, y el tamaño que pide aparece junto a la etiqueta:
 
@@ -56,7 +56,7 @@ Haz clic en una tarjeta para abrirla. Un retoque muestra el **Después** con el 
 
 ### Boceto
 
-**Boceto** abre una hoja en blanco. Dibuja con el lápiz, elige uno de los ocho **Colores de tinta** y corrige con **Deshacer** o **Borrar**. **Listo** adjunta el dibujo y escribe la petición: Æven lo convierte en una obra terminada que conserva tu idea, no tus trazos.
+**Boceto** abre una hoja en blanco. Dibuja con el lápiz, elige uno de los ocho **Colores de tinta** y corrige con **Deshacer** o **Borrar**. **Listo** adjunta el dibujo y escribe la petición: Æven lo convierte en una obra terminada que conserva tu idea, no tus trazos. Con la hoja vacía, **Listo** solo dice **Primero dibuja algo.**
 
 ## Editar una imagen que ya tienes
 
@@ -70,7 +70,7 @@ El vídeo funciona igual: describe el plano, el movimiento de cámara y cuánto 
 
 El marco de la imagen aparece enseguida con un indicador (**Generando imagen…** o **Generando video…**), ya con la forma que pediste. Si pides varias imágenes, hay un marco para cada una.
 
-Si una no se puede crear, el marco se queda con una marca de aviso en la esquina: **Falló la generación de la imagen** o **Falló la generación del video**. Haz clic en la marca para leer por qué.
+Si una no se puede crear, el marco se queda con una marca de aviso en la esquina: **Falló la generación de la imagen** o **Falló la generación del video**. Haz clic en la marca para leer por qué; dice **No se informó más detalle.** cuando el modelo no dio ningún motivo. Un marco cuya imagen no llegó a aparecer muestra **Imagen no disponible** o **Video no disponible**.
 
 ## Qué puedes hacer con el resultado
 

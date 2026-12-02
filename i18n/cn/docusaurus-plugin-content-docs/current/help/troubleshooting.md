@@ -77,6 +77,10 @@ description: Æven 起不来、不回答、断开连接，或者在一个任务�
 | **你的电脑（尚未设置）** | [机器人在哪里运行](../automation/where-bots-run.md#æven-云端还是你的电脑) |
 | *Wait for the active run to finish.* 或 *This run already has a linked retry. Inspect that retry first.* | [重试一次运行](../automation/bot-runs.md#retry) |
 
+## 听写用不了
+
+**麦克风权限未开启，请在浏览器和系统设置中允许访问。**、**语音模型下载失败。请重试。** 以及麦克风和 **设置 → 通用设置 → 语音** 的其他提示，都在 [听写和朗读](../using/dictation.md) 里有说明。
+
 ## Æven 拿不到你的位置
 
 **你的系统设置不允许 Aeven 使用你的位置信息。** 和 **此网站的位置权限已被浏览器阻止。** 在[分享你的位置](../using/location.md#不成功时)里有说明。

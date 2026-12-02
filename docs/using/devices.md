@@ -15,15 +15,23 @@ Open the right sidebar and choose **Device Emulator**. The first time, **Set up 
 
 | Step | What you decide |
 | --- | --- |
-| **Device hub** | Turn on **Enable device hub**. Æven installs and starts the part that streams simulator and emulator screens into the app. **Device hub is ready.** means you can go on |
-| **Simulators** | Æven checks for iOS and Android support and says what is missing, for example a simulator runtime in Xcode or a virtual device in Android Studio. One platform is enough. Fix what you need, then **Check again** |
-| **Agent access** | Turn on **Allow the model to control devices** if you want Æven to open, use and screenshot devices for you. Leave it off to use the devices only by hand |
+| **Device hub** | **Enable the device hub**: turn on **Enable device hub** and Æven installs and starts the part that streams simulator and emulator screens into the app (**Installing device hub…**, **Starting device hub…**). **Device hub is ready.** means you can go on |
+| **Simulators** | **Check simulator support** shows what Æven found for iOS and for Android: **Xcode and iOS Simulator are available.**, **The Android SDK and Emulator are available.**, or what is missing (below). One platform is enough: *You can use either platform. Fixing a missing platform does not block the other one.* Fix what you need, then **Check again** |
+| **Agent access** | **Allow agent control**: turn on **Allow the model to control devices** if you want Æven to open, use and screenshot devices for you. Æven sets up the tools it needs (**Installing agent tools…**, **Starting agent tools…**) until **Agent tools are ready.** *Leave this off to keep manual device controls without giving the model access.* |
+
+What the **Simulators** step can say is missing:
+
+| Message | What to do |
+| --- | --- |
+| **Xcode is installed, but no iOS Simulator is available. Install a runtime in Xcode Settings → Components.** | Install a simulator runtime in Xcode, then **Check again** |
+| **The Android SDK is installed, but no virtual device exists. Create one in Android Studio → Device Manager.** | Create a virtual device in Android Studio, then **Check again** |
+| **iOS support was not detected.** or **Android support was not detected.** | Install Xcode (Mac only) or Android Studio, then **Check again** |
 
 Choose **Done**. **Cancel** on the first step closes the setup without changing anything.
 
 ## Opening a device
 
-After setup, **Device Emulator** shows **Choose a device** with two lists, **iOS Simulators** and **Android Emulators**, each device with the version it runs. Devices already running come first, marked with a dot. Pick one: a device that is off starts (**Starting device…**), and its screen appears beside the conversation. The tab takes the device's name.
+After setup, **Device Emulator** shows **Choose a device** with two lists, **iOS Simulators** and **Android Emulators**, each device with the version it runs. While it looks, the panel reads **Finding devices…** (**Installing device support…** while Æven installs what the devices need). Devices already running come first, marked with a dot. Pick one: a device that is off starts (**Starting device…**), one already running opens (**Opening device…**), and its screen appears beside the conversation after **Connecting video…**. The tab takes the device's name.
 
 ## Using it
 
@@ -51,9 +59,10 @@ Ask for a screenshot and it arrives in the conversation as an image, ready to at
 ## When something goes wrong
 
 - **No simulators or emulators were found on this machine.** — none are installed. On a Mac, install a simulator runtime in Xcode Settings → Components; on any computer, create a virtual device in Android Studio's Device Manager. Then choose **Refresh devices** (the circular arrow above the list).
-- **No Android virtual devices found.** — the iOS Simulators are there, but Android has no virtual device yet. Create one in Android Studio's Device Manager, then refresh.
+- **No Android virtual devices found. Create one in Android Studio's Device Manager, then refresh.** — the iOS Simulators are there, but Android has no virtual device yet.
 - **The device hub failed to start.** — choose **Retry**. If it keeps failing, quit Æven completely and start it again.
 - **Stream failed.** or a black screen — choose **Reconnect**. The device keeps its state.
+- **Your sign-in ended. Reload the page to sign in again.** — the screen stopped because your Æven sign-in ended. Sign in again, then open the device.
 - **Input disconnected, reconnecting…** — the screen still shows, but taps and the buttons wait until the connection is back. It reconnects by itself.
 
 ## Related

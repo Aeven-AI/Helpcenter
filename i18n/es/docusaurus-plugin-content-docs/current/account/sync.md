@@ -16,6 +16,7 @@ Inicia sesión en un segundo dispositivo y tus conversaciones, tu memoria, tus a
 | **Al día** | Todo lo de este dispositivo está en tu cuenta, y al revés |
 | **Sincronizando…** | Se están enviando cambios; el contador muestra cuántos han salido |
 | **Descargando cambios…** | Están llegando cambios de tus otros dispositivos |
+| **Conectando con tu cuenta…** | La sincronización está empezando en este dispositivo, al iniciar sesión o al activarla |
 | **Conectando…** | Este dispositivo está llegando a tu cuenta |
 | **Sin conexión. Los cambios se guardan y se sincronizan cuando vuelvas a estar en línea.** | No se pierde nada; se pone al día cuando vuelve la conexión |
 | **Sincronización en pausa** | Una transferencia no terminó. La señal de aviso de al lado explica por qué y ofrece **Reintentar** |
@@ -31,10 +32,13 @@ Desactiva **Sincronizar este dispositivo** para que una computadora quede aparte
 | **Los cambios se guardan aquí. La subida no pudo terminar.** | Elige **Reintentar** junto a la señal de aviso. No se pierde nada |
 | **La descarga no pudo terminar. Tus datos locales se conservan.** | Elige **Reintentar**. Lo que hay en este dispositivo se queda como está |
 | **Vuelve a iniciar sesión para mantener este dispositivo sincronizado. Tus datos locales se conservan.** | Cierra la sesión desde el menú del avatar y vuelve a iniciarla |
+| **No funcionó. Inténtalo de nuevo.** | No se pudo activar o desactivar **Sincronizar este dispositivo**. Usa el interruptor otra vez |
 
 ## Dispositivos
 
-**Dispositivos** enumera todos los dispositivos de tu cuenta, con el nombre que se dio cada uno. El que lleva una marca es **este dispositivo**.
+**Dispositivos** enumera todos los dispositivos de tu cuenta, con el nombre que se dio cada uno (**Dispositivo sin nombre** si no se dio ninguno). El que lleva una marca es **este dispositivo**.
+
+Si la lista no se puede poner al día, una señal de aviso junto a **Dispositivos** dice **No se pudo actualizar la lista de dispositivos.** y ofrece **Reintentar**.
 
 ## Archivos {#files}
 

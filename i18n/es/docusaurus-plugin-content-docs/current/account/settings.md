@@ -41,7 +41,7 @@ General reúne los ajustes que no necesitan una página propia. De arriba abajo:
 | **Enter mientras trabaja** | Qué hace Enter mientras Æven sigue trabajando: **Enviar ahora** al trabajo en curso (lo predeterminado) o **Encolar** tu mensaje | [Enviar mientras Æven trabaja](../using/queue-and-steer.md) |
 | **Motor de búsqueda** | El buscador para lo que escribes en la barra de direcciones del navegador junto a la conversación | [El navegador](../using/browser.md) |
 | **Usar tu Chrome** | Permite que Æven abra y use pestañas en tu Chrome de siempre | [Æven en tu propio navegador](../using/browser-extension.md#your-everyday-chrome-without-the-extension) |
-| **Filtrar recuerdos** | Elige solo los recuerdos que encajan con tu mensaje antes de responder | [Memoria](../using/memory.md#filter-memories) |
+| **Filtrar recuerdos** | *Más selectivo, pero más lento.* Elige solo los recuerdos que encajan con tu mensaje antes de responder | [Memoria](../using/memory.md#filter-memories) |
 | **Modo de permisos** | Cuánto puede hacer Æven en una sesión nueva antes de preguntar | [Qué pregunta Æven primero](../using/approvals.md#permission-modes) |
 | **Apariencia** | El tema, el tamaño de fuente, la animación de texto y la visualización de la conversación | [Apariencia e idioma](appearance-and-language.md) |
 | **Voz** | El modelo de voz que convierte lo que dices en texto, y **Voces de lectura**, la voz que lee cada idioma | [Dictado y lectura en voz alta](../using/dictation.md) |

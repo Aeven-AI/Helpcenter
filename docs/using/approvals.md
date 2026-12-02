@@ -12,7 +12,7 @@ description: The approval card, what Reject, Allow once and Allow for this sessi
 A request for permission takes the place of the message box, headed **Waiting for approval**. Its first line names the action in plain words, for example:
 
 - **Send a Gmail message**, or another action in a [connected app](/docs/connections/connected-apps);
-- **Post this reply on** a website, **Send this email on** …, **Submit this form on** …, when Æven is using a website for you. [Browser](/docs/using/browser)
+- what Æven is about to do on a website for you, followed by the site's name: **Post this reply on**, **Post this comment on**, **Post this edit on**, **Publish this post on**, **Repost this on**, **Send this message on**, **Send this email on**, **Send this invitation on** or **Submit this form on**. [Browser](/docs/using/browser)
 - that a command **asks for more access than the current mode allows**;
 - **Allow Aeven to set up computer use?**, the first time Æven is to use the apps on a Mac. It asks even in **Full access**. [Computer use](/docs/using/computer-use)
 
@@ -26,7 +26,7 @@ Below it, the details show what exactly would happen: the command to be run, or 
 | **Allow once** | This action happens, this once. Your permission mode does not change |
 | **Allow for this session** | The action happens, and similar ones in this conversation do not ask again. Offered only for some actions |
 
-The line above the buttons says exactly what **Allow for this session** would cover:
+When only **Reject** and **Allow once** are offered, the line above the buttons reads **Allowing applies to this one call; your permission mode does not change.** When **Allow for this session** is offered, that line says exactly what it would cover:
 
 | Kind of action | Allowed for the rest of the conversation |
 | --- | --- |
@@ -58,7 +58,7 @@ Open the **Settings** button (the sliders, beside **+** in the message box). Its
 
 ### Choose the mode new conversations start with
 
-In the desktop app, **Settings → General → Permission mode** sets the mode every new conversation starts in. Conversations that already exist keep theirs.
+In the desktop app, **Settings → General → Permission mode** (**Choose the default permission mode for new sessions**) sets the mode every new conversation starts in. Conversations that already exist keep theirs.
 
 ### Turning on Full access
 

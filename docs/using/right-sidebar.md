@@ -15,15 +15,15 @@ Drag the sidebar's inner edge to make it wider or narrower. The width is remembe
 
 ## What it holds
 
-With nothing open, the sidebar lists what it can hold. Choose one to open it:
+With nothing open, the sidebar lists what it can hold; point at a row to see what it is for. Choose one to open it:
 
 | Panel | What it is for |
 | --- | --- |
-| **Files** | Browse, read and edit the files of the conversation's folder. [The Files panel](/docs/using/files-panel) |
-| **Browser** | A web page beside the conversation. [The browser](/docs/using/browser) |
-| **Terminal** | A command line in the conversation's folder. Desktop app only. [The terminal](/docs/using/terminal) |
-| **Recorder** | Transcribe a meeting. [The Recorder](/docs/using/recorder) |
-| **Device Emulator** | An iOS Simulator or Android Emulator. [Phones and simulators](/docs/using/devices) |
+| **Files** | **Browse the files this session works on**, and read and edit them. [The Files panel](/docs/using/files-panel) |
+| **Browser** | **Open a page beside this session**. [The browser](/docs/using/browser) |
+| **Terminal** | **Run a shell in this workspace**: a command line in the conversation's folder. Desktop app only. [The terminal](/docs/using/terminal) |
+| **Recorder** | **Record and transcribe a meeting from your microphone and computer audio**. [The Recorder](/docs/using/recorder) |
+| **Device Emulator** | **Run an iOS simulator or Android emulator**. [Phones and simulators](/docs/using/devices) |
 
 The list shows only what works where you are: Æven Web has no **Terminal**, for example. On Æven Web, **Recorder** and **Device Emulator** open **Available in Aeven Desktop**, which says why. [Your desktop from Æven Web](/docs/using/desktop-from-web#when-something-needs-the-desktop-app)
 
@@ -42,7 +42,7 @@ Every panel you open becomes a tab, a pill along the top of the sidebar. You can
 
 A tab often names what it shows: the Files tab takes the name of the open file, a terminal the name of its shell.
 
-The tabs are remembered per conversation, so returning to a conversation brings back the panels you left open in it.
+The tabs are remembered per conversation, so returning to a conversation brings back the panels you left open in it. A remembered tab whose panel cannot open where you are now says **Not available yet**; close it, or open the conversation where that panel works.
 
 ## Full screen
 

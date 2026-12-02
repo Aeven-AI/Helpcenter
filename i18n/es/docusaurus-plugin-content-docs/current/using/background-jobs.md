@@ -34,13 +34,13 @@ Haz clic en un trabajo para desplegarlo:
 | **Resultado** | **Listo**, **Detenido** o **Fallido** |
 | **Progreso** o **Detalles** | Una línea del trabajo sobre dónde está o por qué terminó |
 
-Debajo, **Salida** muestra lo que el trabajo ha escrito hasta ahora y se actualiza mientras se ejecuta (**Esperando la salida…** hasta que llega la primera línea), y **Comando** muestra el comando que ejecuta. Cada uno tiene **Copiar** una vez abierto.
+Debajo, **Salida** muestra lo que el trabajo ha escrito hasta ahora y se actualiza mientras se ejecuta (**Esperando la salida…** hasta que llega la primera línea, **Sin salida** si un trabajo terminado no escribió nada). **Salida anterior oculta** arriba significa que solo se muestra la parte más reciente; **La salida en vivo no está disponible** significa que ahora no se puede seguir la salida, con el motivo. **Comando** muestra el comando que ejecuta. Cada uno tiene **Copiar** una vez abierto.
 
 Mientras se ejecuta puedes seguir preguntando, abrir otra conversación o dejarlo tranquilo. El trabajo informa en la conversación que lo inició, que es donde corresponde su resultado.
 
 ## Detener uno
 
-Pulsa el botón de detener de un trabajo en ejecución. Æven te pregunta antes, **¿Detener «…»?**, porque el trabajo termina de inmediato y no se puede reanudar; vuelve a pedir el trabajo y empieza desde el principio. Elige **Detener el trabajo** para confirmar o **Cancelar** para que siga.
+Pulsa el botón de detener de un trabajo en ejecución. Æven te pregunta antes, **¿Detener «…»?**: *El trabajo termina de inmediato y no se puede reanudar. Puedes pedirle al agente que lo ejecute otra vez.* Si lo vuelve a ejecutar, empieza desde el principio. Elige **Detener el trabajo** para confirmar o **Cancelar** para que siga.
 
 El trabajo pasa entonces a **Deteniéndose** y se mueve a **Finalizados** como **Detenido**. Si no se pudo detener, el botón dice **No se pudo detener; inténtalo de nuevo**.
 

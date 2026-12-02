@@ -22,7 +22,7 @@ Open **Settings → Memory** to see what Æven has kept. The tabs divide it by k
 | Tab | What it holds |
 | --- | --- |
 | **About you** | Your preferences and facts about you |
-| **Projects** | What it knows about your projects, grouped by project folder |
+| **Projects** | What it knows about your projects, grouped by project folder; memories whose folder it cannot tell go under **Unknown project** |
 | **Knowledge** | General knowledge and experience it picked up while working, marked **Knowledge** or **Experience** |
 | **Capabilities** | Procedures it learned: ways of doing multi-step work faster next time |
 | **Standing facts** | Short statements you wrote, sent with every message |
@@ -35,7 +35,7 @@ Open a memory to see more of it:
 
 - **You said** — your own words, when the memory was summarised from them.
 - **Details** — its **Kind**, **When** it was kept, and the **Project** folder it belongs to.
-- **Show conversation** — opens the conversation it came from. If that conversation was deleted, the page says so.
+- **Show conversation** — opens the conversation it came from. If that conversation was deleted, the page says **That conversation is no longer in this app.**
 - **Edit** — rewrite it, then **Save**.
 - **Forget** — remove it, after **Forget this memory?**
 - **Always remember** — make it a standing fact, below.
@@ -46,25 +46,41 @@ Changes apply from your next message on; a reply already being written keeps wha
 
 A recalled memory is found by searching, and a search can miss. A standing fact is never missed: it goes into every message you send, so Æven knows it before it looks anything up. Use them for what is always true — "My timezone is Europe/Amsterdam", "I write in British English".
 
-Only you add them. Type one under **Add a standing fact** and choose **Add**, or open a memory and choose **Always remember** — it then says **Now in every request**. Each fact shows when it was confirmed, with **Edit** and **Remove** beside it.
+Only you add them. Type one under **Add a standing fact** and choose **Add**, or open a memory and choose **Always remember** — it then says **Now in every request.** Each fact shows when it was confirmed, with **Edit** and **Remove** beside it.
 
-There is room for a limited amount of text: the tab shows how many characters are used out of the total, and the limit for each fact. When it is full, remove one before adding another.
+**Remove** asks **Remove this standing fact?** before it goes.
+
+There is room for a limited amount of text: the tab shows how much is used (**… of … characters used**) and the limit for each fact (**Up to … characters each**). If a fact is refused, the tab says why:
+
+| What you see | What to do |
+| --- | --- |
+| **Too long: one standing fact holds at most … characters.** | Shorten it, or split it into two facts |
+| **No room left: … characters are used. Remove one first.** | Remove a fact you no longer need, then add the new one |
+| **That statement is empty.** | Type the fact before you choose **Add** |
+| **That standing fact is already gone.** | It was removed meanwhile, for example on another device; nothing to do |
 
 ## Learned procedures
 
 When Æven finishes multi-step work it could do faster next time, it learns how and lists it under **Capabilities**, with when it was learned. Open one to read **What Aeven recalls** — the summary it uses to recognise when the procedure fits — and, under **Procedure**, the steps themselves.
 
-**Edit** rewrites the summary, **Show conversation** opens the work it was learned from, and **Forget** removes it. A procedure is offered only when a request matches it.
+**Search procedures** at the top narrows the list. **Edit** rewrites the summary, **Show conversation** opens the work it was learned from, and **Forget** removes it after **Forget this procedure?** A procedure is offered only when a request matches it.
 
 ## Bring memory from another assistant
 
-**Import memory**, at the top of **Settings → Memory**, brings in what ChatGPT, Claude, Gemini or Grok knows about you.
+**Import memory**, at the top of **Settings → Memory** — *Bring in memories from another assistant.* — brings in what ChatGPT, Claude, Gemini or Grok knows about you. The info button beside it, **How importing works**, sums up the steps below.
 
 1. Download your data export from that assistant (a .zip file), or save one conversation as a file.
 2. Choose **Import** and pick the file.
 3. Æven opens a new conversation with the file attached and the message *Import my memory from this file.* It reads through it there and saves what it learns about you as memories.
 
-Only the text is used; images, audio and other files in the export are left out. Files Æven can take are .zip, .json, .jsonl, .md, .txt, .html and .csv. If the file has no conversations in it, or is too large to attach, the row says so.
+Only the text is used; images, audio and other files in the export are left out. Files Æven can take are .zip, .json, .jsonl, .md, .txt, .html and .csv. If the import cannot start, the row says why:
+
+| What you see | What to do |
+| --- | --- |
+| **No conversations were found in this file.** | Pick the export itself, or a file that holds a saved conversation |
+| **This file is too large to attach.** | Export a smaller part, or save just the conversations you need |
+| **This type of file cannot be imported.** | Use one of the file types above |
+| **The file could not be handed to Æven. Try again.** | A passing failure; choose **Import** again |
 
 ## Filter memories {#filter-memories}
 
@@ -82,7 +98,7 @@ The copy that keeps your devices in step is encrypted, and you can turn on [end-
 
 ## When memory does not load
 
-**Memory didn't start. Restart Aeven to bring it back; your saved memories are safe.** — quit Æven completely and open it again. **Could not load this right now** with **Retry** is a passing failure; try again.
+**Memory didn't start. Restart Aeven to bring it back; your saved memories are safe.** — quit Æven completely and open it again. **Could not load this right now** with **Retry** is a passing failure; try again. So is **That did not work. Try again.** under an edit, a forget or a standing fact that did not go through.
 
 ## Related
 

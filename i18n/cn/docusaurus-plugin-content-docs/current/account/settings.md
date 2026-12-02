@@ -41,7 +41,7 @@ description: 怎么打开设置、每个分区里有什么、通用设置里每�
 | **忙碌时按 Enter** | Æven 还在工作时按 Enter 做什么：**插话发送** 到正在进行的工作里（默认），或 **排队发送** 你的消息 | [Æven 工作时发消息](../using/queue-and-steer.md) |
 | **搜索引擎** | 在对话旁的浏览器地址栏里输入文字时使用的搜索引擎 | [浏览器](../using/browser.md) |
 | **使用你的 Chrome** | 允许 Æven 在你日常用的 Chrome 里打开并使用标签页 | [在你自己的浏览器里使用 Æven](../using/browser-extension.md#your-everyday-chrome-without-the-extension) |
-| **筛选记忆** | 回答前只挑出与你的消息相关的记忆 | [记忆](../using/memory.md#filter-memories) |
+| **筛选记忆** | *更精确，但更慢。* 回答前只挑出与你的消息相关的记忆 | [记忆](../using/memory.md#filter-memories) |
 | **权限模式** | 在新会话里 Æven 先问你之前可以做多少事 | [Æven 会先问什么](../using/approvals.md#permission-modes) |
 | **外观** | 主题、字号大小、文字渐显和对话显示 | [外观与语言](appearance-and-language.md) |
 | **语音** | 把你说的话转成文字的语音模型，以及 **朗读声音**：朗读每种语言所用的声音 | [听写与朗读](../using/dictation.md) |

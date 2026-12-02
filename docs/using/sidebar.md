@@ -32,7 +32,7 @@ Point at a workspace and choose **Options** (⋯) for its menu:
 
 | Choice | What it does |
 | --- | --- |
-| **Rename** | Changes the name shown in the list. Two workspaces cannot share a name |
+| **Rename** | Opens **Rename workspace** to change the name shown in the list. Two workspaces cannot share a name: **A workspace named “…” already exists.** |
 | **Link workspace** | Points the workspace at a folder on this computer: one that moved, or the right folder for a workspace that came from another computer |
 | **Delete workspace** | Removes it from the list. The folder and the session logs stay on disk, and its sessions are archived |
 
@@ -47,13 +47,13 @@ Each session row shows the conversation's name and a mark for where it stands:
 | Spinning | Æven is working on it, or helpers or [background jobs](/docs/using/background-jobs) it started are still running |
 | Speech bubble with a question mark | It is waiting for you: an approval, a plan to review, or a question |
 | Plain speech bubble | Nothing is running |
-| Alarm clock | It has a scheduled task |
+| Alarm clock | It has a scheduled task (**Has active scheduled task**) |
 
-A conversation still being named shows **New Session** until its name arrives. Conversations that helper agents run have no row of their own; you reach them from the conversation that started them. [Helper agents](/docs/using/helper-agents)
+With no conversations at all, the list says **No sessions yet**. A conversation still being named shows **New Session** until its name arrives. Conversations that helper agents run have no row of their own; you reach them from the conversation that started them. [Helper agents](/docs/using/helper-agents)
 
 Click a row to open it. In a browser, Cmd-click, Ctrl-click or middle-click opens it in a new tab or window instead.
 
-Point at a session and choose **Options** (⋮) for **Rename**, **Fork session** and **Archive session**, or **Unarchive session** on an archived one. The conversation's own **Options** menu has these too, along with **Export session** and **Move to workspace**. [Move, fork, export or archive a conversation](/docs/using/conversation-menu)
+Point at a session and choose **Options** (⋮) for **Rename** (which opens **Rename session**), **Fork session** and **Archive session**, or **Unarchive session** on an archived one. The conversation's own **Options** menu has these too, along with **Export session** and **Move to workspace**. [Move, fork, export or archive a conversation](/docs/using/conversation-menu)
 
 ## View options
 
@@ -86,11 +86,11 @@ With **By workspace**, **Order by** decides the order:
 
 ## Search
 
-The magnifying glass at the top opens the search. With nothing typed, it lists your **Recent sessions**.
+The magnifying glass at the top opens the search, with **Search sessions...** in its field. With nothing typed, it lists your **Recent sessions**.
 
-Type to search: conversation and workspace names match at once, and matches inside conversations follow a moment later, with the words that matched. Choosing a match inside a conversation opens it at that message. Press Esc to close the search.
+Type to search: conversation and workspace names match at once, and matches inside conversations follow a moment later (**Searching session history…**), with the words that matched. **No matching sessions** means nothing matched. Choosing a match inside a conversation opens it at that message. Press Esc to close the search.
 
-Searching inside conversations needs **Session search** switched on in **Settings → Plugin settings**. [Plugin settings](/docs/account/plugins) When it is off, or could not finish, the search says so and shows name matches only. A very broad search shows the first results and asks you to narrow it.
+Searching inside conversations needs **Session search** switched on in **Settings → Plugin settings**. [Plugin settings](/docs/account/plugins) When it is off, the search says **Content search is off in Settings. Showing name matches.**; when it could not finish, **Content search could not be completed. Showing name matches.** A very broad search shows the first results: **Showing the first 20 results. Narrow your search.**
 
 ## Hide and resize it
 

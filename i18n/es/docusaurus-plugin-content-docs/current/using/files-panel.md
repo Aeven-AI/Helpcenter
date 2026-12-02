@@ -15,9 +15,11 @@ Abre la [barra lateral derecha](./right-sidebar.md) y elige **Archivos**. Tambi�
 
 Haz clic en una carpeta para abrirla; las carpetas se cargan a medida que las abres. Los archivos y carpetas que el proyecto oculta de forma predeterminada, como `.git` o `node_modules`, no aparecen; haz clic derecho en una parte vacía del árbol y elige **Mostrar archivos ignorados** para verlos.
 
-**Buscar archivos**, arriba, encuentra archivos y carpetas por su nombre en cualquier lugar de la carpeta. Elige un resultado para abrirlo. Una búsqueda muy amplia muestra las primeras coincidencias y te pide que la afines.
+**Buscar archivos**, arriba, encuentra archivos y carpetas por su nombre en cualquier lugar de la carpeta. Elige un resultado para abrirlo. **Ningún archivo coincide** significa que no se encontró nada; una búsqueda muy amplia muestra las primeras coincidencias y termina con **Se muestran las primeras coincidencias; afina la búsqueda para el resto**.
 
-El árbol se mantiene al día solo: los archivos que Æven u otra aplicación añade o quita aparecen y desaparecen por su cuenta. **Actualizar** lo vuelve a cargar cuando quieras asegurarte.
+Una carpeta vacía muestra **Esta carpeta está vacía**. Una carpeta con muchísimas entradas muestra una parte y termina con **Hay más entradas de las que se muestran**; usa **Buscar archivos** para llegar al resto.
+
+El árbol se mantiene al día solo: los archivos que Æven u otra aplicación añade o quita aparecen y desaparecen por su cuenta. **Actualizar** lo vuelve a cargar cuando quieras asegurarte; mientras trabaja dice **Actualizando…**.
 
 | Tecla | En el árbol |
 | --- | --- |
@@ -41,8 +43,10 @@ El árbol se mantiene al día solo: los archivos que Æven u otra aplicación a�
 | **Nuevo archivo…**, **Nueva carpeta…** | En una carpeta: crea uno dentro; escribe el nombre y pulsa Intro |
 | **Cambiar nombre…** | Le cambia el nombre ahí mismo |
 | **Duplicar** | Hace una copia a su lado |
-| **Eliminar…** | Pregunta antes. En una computadora con papelera, el elemento va a la papelera, desde donde puedes restaurarlo (**Mover a la papelera**); si no, se elimina para siempre (**Eliminar**) |
+| **Eliminar…** | Pregunta antes: **¿Eliminar «…»?** En una computadora con papelera, el elemento va a la papelera, desde donde puedes restaurarlo (**Mover a la papelera**); si no, se elimina para siempre (**Eliminar**). Ver más abajo |
 | **Copiar ruta**, **Copiar ruta relativa** | Copia su ruta completa, o su ruta dentro de la carpeta |
+
+Antes de eliminar una carpeta, la ventana cuenta lo que contiene (**Contando lo que contiene…**) y luego dice qué pasará, por ejemplo **«borradores» y los 12 elementos que contiene se mueven a la papelera, desde donde puedes restaurarlos.** Sin papelera dice **… se eliminan de forma permanente. No se puede deshacer.**
 
 Cuando la conversación solo puede leer archivos, las opciones que cambian algo aparecen en gris y dicen **Solo lectura**. Eso depende del ajuste de permisos de la conversación. [Lo que Æven pregunta antes de actuar](./approvals.md)
 
@@ -56,13 +60,13 @@ Un archivo se abre en lugar del árbol, o a su lado cuando la barra es lo bastan
 | Markdown | Como texto con formato |
 | Imágenes, video, audio | Como imagen o con un reproductor |
 | Páginas web (HTML) | Como la página en funcionamiento, o como su código fuente |
-| Películas Motion | Como la película. [Películas Motion](./motion-films.md) |
+| Películas Motion | Como la película. Una película que no se puede reproducir aquí dice **Esta animación no está disponible en este dispositivo.** [Películas Motion](./motion-films.md) |
 
 Una página web tiene un campo de ruta en lugar de la ruta de la carpeta: escribe otra página del mismo sitio y pulsa Intro para ir a ella, o sigue los propios enlaces de la página. **Mostrar el código fuente** y **Mostrar la página renderizada** alternan entre el código y la página.
 
-Los PDF, Word, Excel, PowerPoint y otros documentos necesitan su propia aplicación: en la app de escritorio se abren en ella y en Æven Web se descargan.
+Los PDF, Word, Excel, PowerPoint y otros documentos necesitan su propia aplicación: en la app de escritorio se abren en ella y en Æven Web se descargan. Un archivo que no se puede mostrar en el panel dice por qué, por ejemplo **No es un archivo de texto, no se puede previsualizar**, **Fuera de este espacio de trabajo**, o **No disponible:** con un motivo. Una imagen dentro de un archivo Markdown que no se puede mostrar dice **Imagen no mostrada**.
 
-**Más opciones** (el ⋮ de la barra del archivo) reúne **Recargar archivo**, **Descargar archivo**, **Versiones anteriores** y **Mostrar árbol de archivos** u **Ocultar árbol de archivos**. En la app de escritorio, el botón con el icono de la aplicación abre el archivo en su aplicación habitual, y la flecha de al lado enumera las demás que pueden abrirlo. **Cerrar archivo** (×) vuelve al árbol.
+**Más opciones** (el ⋮ de la barra del archivo) reúne **Recargar archivo**, **Descargar archivo**, **Versiones anteriores** y **Mostrar árbol de archivos** u **Ocultar árbol de archivos**. En la app de escritorio, el botón con el icono de la aplicación abre el archivo en su aplicación habitual, y la flecha de al lado, **Abrir con…**, enumera las demás que pueden abrirlo, con la habitual marcada **(predeterminado)**. La lista dice **Buscando aplicaciones…** un momento, **Ninguna aplicación puede abrir este archivo** cuando no hay ninguna, y **No se pudieron listar las aplicaciones** cuando tu equipo no respondió. **Cerrar archivo** (×) vuelve al árbol.
 
 ## Editar un archivo
 
@@ -84,15 +88,28 @@ Si el archivo cambia mientras tienes cambios sin guardar, Æven pregunta cuál c
 | **“…” se eliminó mientras lo editabas** | **Seguir editando** para copiar lo que necesites, o **Descartar mis cambios** |
 | **No se pudo guardar “…”** | **Reintentar**, o **Cerrar** y decidir más tarde |
 
+### Cuando se rechaza un nombre o un cambio
+
+Al crear, renombrar, mover o eliminar algo, el panel dice qué lo impidió:
+
+| Mensaje | Qué significa |
+| --- | --- |
+| **Escribe un nombre** | El nombre está vacío |
+| **Un nombre no puede ser "." ni ".."**, **Un nombre no puede contener** `/ \ : * ? " < > \|`, **Un nombre no puede terminar en punto ni en espacio**, **Windows reserva este nombre**, **Este nombre es demasiado largo** | Elige otro nombre. Estas reglas mantienen el archivo utilizable en cualquier computadora |
+| **Ya existe algo con ese nombre aquí** | Elige otro nombre, o quita primero el otro elemento |
+| **El acceso a archivos de este chat es de solo lectura** | La conversación solo puede leer archivos. [Lo que Æven pregunta antes de actuar](./approvals.md#permission-modes) |
+| **El sistema rechazó el cambio** | Tu computadora no lo permitió, normalmente porque no tienes permiso sobre ese archivo o carpeta |
+| **Estos archivos no se pueden cambiar desde este dispositivo** | Ese cambio no es posible desde donde estás ahora |
+
 ## Versiones anteriores
 
 En la app de escritorio, Æven guarda las versiones anteriores de un archivo: el texto justo antes de cada cambio que Æven hace con sus herramientas de archivos, y justo antes de tus propias ediciones en el panel. Los cambios hechos por comandos u otras aplicaciones no dejan versión.
 
-Elige **Más opciones → Versiones anteriores**. La lista nombra cada versión, como **Antes de la edición de Æven · 14:32** o **Antes de tu edición · 14:35**; elige una para ver qué ha cambiado desde entonces. **Restaurar esta versión** la devuelve al editor y se guarda como cualquier edición.
+Elige **Más opciones → Versiones anteriores**. Una ventana titulada **Versiones anteriores de “…”** nombra cada versión, como **Antes de la edición de Æven · 14:32** o **Antes de tu edición · 14:35**; elige una para ver qué ha cambiado desde entonces, o **Esta versión es igual al archivo actual.** **Restaurar esta versión** la devuelve al editor y se guarda como cualquier edición. Un archivo sin versiones dice **Aún no hay versiones anteriores**.
 
 Para revisar lo que Æven acaba de cambiar, haz clic derecho en un archivo de una respuesta y elige **Revisar cambios**: se abre la misma ventana, en la versión de antes del último cambio de Æven. [Archivos que Æven creó o editó](./produced-files.md)
 
-Æven Web no guarda versiones anteriores.
+Æven Web no guarda versiones anteriores: la ventana dice **Este Host no guarda versiones anteriores**.
 
 ## Æven y el panel Archivos
 
@@ -104,7 +121,9 @@ Para revisar lo que Æven acaba de cambiar, haz clic derecho en un archivo de un
 
 ## Archivos fuera de la carpeta
 
-Cuando tú o Æven abrís un archivo que no está en la carpeta de la conversación, como algo que Æven creó en tu carpeta de Æven, el árbol de al lado muestra la carpeta de ese archivo, en solo lectura.
+Cuando tú o Æven abren un archivo que no está en la carpeta de la conversación, el árbol de al lado muestra la carpeta de ese archivo.
+
+Un archivo de tu carpeta de Æven, como una aplicación o una página que Æven creó allí, se puede editar y guardar como uno de la carpeta de la conversación, siempre que la conversación pueda cambiar archivos. Cualquier otro archivo fuera de la carpeta es de solo lectura.
 
 ## Relacionado
 

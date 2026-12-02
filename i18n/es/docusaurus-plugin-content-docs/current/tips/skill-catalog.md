@@ -1,13 +1,31 @@
 ---
 title: El catálogo de skills
-description: Qué hay en Ajustes → Skills → Catálogo —el humanizer, ingeniería inversa, skills de documentos, investigación, seguridad, diseño de animación y flujos para desarrolladores— y cuándo vale la pena activar cada una.
+description: Qué hay en Ajustes → Habilidades → Catálogo —el humanizer, ingeniería inversa, skills de documentos, investigación, seguridad, diseño de animación y flujos para desarrolladores— y cuándo vale la pena activar cada una.
 ---
 
 # El catálogo de skills
 
-Una skill es un procedimiento que Æven sigue siempre de la misma manera. El **Catálogo** en **Ajustes → Skills** reúne un centenar de skills listas que vienen con Æven. Activa una y se une a tu biblioteca; Æven la usa cuando la tarea lo pide, o la inicias tú escribiendo `/` y su nombre. [Skills](../using/skills.md)
+Una skill es un procedimiento que Æven sigue siempre de la misma manera. El **Catálogo** en **Ajustes → Habilidades** reúne un centenar de skills listas que vienen con Æven. Activa una y se une a tu biblioteca; Æven la usa cuando la tarea lo pide, o la inicias tú escribiendo `/` y su nombre. [Skills](../using/skills.md)
 
 No necesitas el catálogo para el trabajo diario: Æven ya escribe, lee documentos, busca y construye sin él. Una skill del catálogo añade el método de un especialista: una lista de comprobación, un estilo propio, un conjunto de scripts que hacen muy bien una cosa.
+
+## Explorar el catálogo {#browse-the-catalog}
+
+Abre **Ajustes → Habilidades** y elige la pestaña **Catálogo**. La línea de arriba lo resume: *Activa una para agregarla a tus habilidades.*
+
+| Control | Qué hace |
+| --- | --- |
+| **Buscar en el catálogo** | Acota el catálogo por nombre, descripción y palabras clave; los resultados aparecen en una sola lista |
+| **Mostrar** (el botón de los controles deslizantes) | **Por categoría**, lo predeterminado, enumera las categorías con cuántas skills tiene cada una; **Todas** muestra todas las skills en una lista, por nombre |
+| Una categoría | La abre: primero sus paquetes y después sus skills |
+| El interruptor de una skill | Activado, la instala en tu biblioteca; desactivado, la vuelve a quitar |
+| El nombre de una skill | Abre su página antes de instalarla: su categoría y su número de instalaciones, su **Origen**, lo que **Necesita** y sus instrucciones completas |
+
+Cada fila muestra la descripción de la skill y cuántas personas la instalaron (**instalaciones**). Una skill que carga otras por su nombre también dice **Necesita** y las enumera, para que sepas qué más activar.
+
+Algunas categorías empiezan con un paquete, mostrado como *nombre* · **paquete**: *Instala a la vez todas las habilidades de este paquete, para que las que se cargan entre sí lleguen juntas.* Su interruptor instala el conjunto entero; al desactivarlo se quitan de tu biblioteca todas las que lo forman. Si algunas no se pudieron instalar, la categoría dice **No se pudieron instalar estas habilidades:** y las nombra.
+
+Un indicador de carga o una señal de aviso junto a un interruptor significa que la skill está instalando software que necesita, o que no pudo. [Cuando una skill necesita un programa](../using/skills.md#when-a-skill-needs-a-program) La flecha de arriba, **Todas las habilidades**, vuelve atrás.
 
 ## Escritura
 

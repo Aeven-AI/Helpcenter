@@ -77,6 +77,10 @@ Algunos de estos mensajes aparecen en inglés sea cual sea tu idioma.
 | **Tu ordenador (sin configurar)** | [Dónde se ejecuta un bot](../automation/where-bots-run.md#æven-cloud-o-tu-computadora) |
 | *Wait for the active run to finish.* o *This run already has a linked retry. Inspect that retry first.* | [Reintentar una ejecución](../automation/bot-runs.md#retry) |
 
+## El dictado no funciona
+
+**El acceso al micrófono está desactivado. Actívalo en los ajustes del navegador y del sistema.**, **No se pudo descargar el modelo de voz. Inténtalo de nuevo.** y los demás mensajes del micrófono y de **Ajustes → General → Voz** se explican en [Dictado y lectura en voz alta](../using/dictation.md).
+
 ## Æven no puede obtener tu ubicación
 
 **Los ajustes de tu sistema no permiten que Aeven use tu ubicación.** y **La ubicación está bloqueada para este sitio.** se explican en [Compartir tu ubicación](../using/location.md#cuando-no-funciona).

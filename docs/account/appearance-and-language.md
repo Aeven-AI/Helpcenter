@@ -21,7 +21,7 @@ How Æven looks is set in **Settings → General**: the **Language** row at the 
 
 ## Font size
 
-**Font size** changes the size of the text across the whole interface, not just the conversation. The number is the size of ordinary text, from 12 to 24; 16 is the default. Point at the number and use the arrows beside it to go up or down one step.
+**Font size** (*Affects the whole interface*) changes the size of the text everywhere in Æven, not just the conversation. The number is the size of ordinary text, from 12 to 24; 16 is the default. Point at the number and use the arrows beside it to go up or down one step.
 
 In the desktop app, **View → Zoom In** and **Zoom Out** scale the whole window instead, pictures and all. [The desktop app](/docs/account/desktop-app#menus)
 

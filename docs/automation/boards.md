@@ -20,6 +20,7 @@ A board groups bots that hand each other work and share one budget — a researc
 - A bot can hand a task only to a bot you connected it to. The receiving bot's card shows it, for example *When Researcher hands it a task*.
 - When the sender waits, the result comes back to it as a new run, and the card adds *; Researcher gets the result*.
 - A bot can take work from up to eight bots. It can start once all of them have handed it a task — *Once Researcher and Analyst have all handed it a task* — or as soon as the first one does — *When the first of Researcher or Analyst hands it a task*.
+- A sender that has since been deleted is named *a deleted bot* in these lines, and on the board card.
 - When it waits for all of them, a sender that fails or finishes without handing anything over is named in the run instead of holding it up. If a sender is still missing an hour after the first one arrived, the bot runs without it.
 - A paused bot refuses new tasks. Deleting a bot, or taking it off a board, releases the tasks still waiting for it.
 

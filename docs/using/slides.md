@@ -9,7 +9,7 @@ description: Pick one of 36 slide templates, tell Æven what the presentation is
 
 ## Pick a template
 
-The **Slides** tab shows 36 slide templates: Dark Pills, Bauhaus Mono, Lush Lux, Startup Pitch, Magazine, Pixel Quest and more. Click one to open it: its slides fill the left side, with a strip of all of them underneath, and what the template suits is described beside them. Page through with the arrows on the slide, the arrow keys or the strip (**Slide 3 of 20**).
+The **Slides** tab shows 36 slide templates: Dark Pills, Bauhaus Mono, Lush Lux, Startup Pitch, Magazine, Pixel Quest and more. Click one to open it: its slides fill the left side, with a strip of all of them underneath, and beside them are what the template suits and four lines on what you get: how many layouts it has (**Your slides in exactly this design: 20 layouts, plus charts and anything else you need**), **Aeven asks a few questions, proposes an outline and builds the slides with you**, **A template, not a finished deck: change any slide by asking** and **Download as PDF, PowerPoint and Keynote**. Page through with the arrows on the slide, the arrow keys or the strip (**Slide 3 of 20**).
 
 Every template has the same kinds of slides (title, agenda, key points, numbers, timeline, quote, chart, comparison, team, thank you), so any presentation fits any template.
 

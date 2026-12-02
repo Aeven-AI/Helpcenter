@@ -9,23 +9,23 @@ description: What each plan includes, changing or cancelling a plan, adding cred
 
 ## Your plan
 
-The plan line says which plan you are on and whether it **Renews** or **Ends**, with the date. When a change is scheduled, it says which plan you move to and from when. Beside it, a bar shows how much of this period's allowance is used.
+The plan line says which plan you are on, such as **Pro plan**, and whether it **Renews** or **Ends**, with the date. When a change is scheduled, it says which plan you move to and from when. Beside it, a bar shows how much of this period's allowance is used, for example *42% used*.
 
 ## Plans
 
 | Plan | What it is for |
 | --- | --- |
-| Free | A preview allowance, enough to use Æven properly before paying for it |
-| Pro | A monthly allowance and the Æven Flash and Pro models — the plan most people want |
-| Heavy | Everything in Pro, with several times Pro's allowance, for work that runs all day |
+| Free | **Aeven Flash and Pro** with a **Preview allowance**, enough to use Æven properly before paying for it |
+| Pro | **Aeven Flash and Pro**, a monthly allowance, and **Add credits any time**: the plan most people want |
+| Heavy | **Everything in Pro**, with several times Pro's allowance (its card shows how many times Pro’s allowance), for work that runs all day |
 
-Each plan's card shows its monthly price and what it includes; a larger plan above Heavy, where one is offered, includes everything in Heavy. The card of your plan says **Current plan**, and one larger plan may be marked **Recommended**.
+Each plan's card shows its price **/ month** and what it includes; a larger plan above Heavy, where one is offered, includes **Everything in Heavy**. The card of your plan says **Current plan**, and one larger plan may be marked **Recommended**, with **Upgrade to** and its name on the button.
 
-A plan that is not open for subscription yet says so when you choose it; until it opens, credits carry you.
+A plan that is not open for subscription yet says so when you choose it (*subscriptions open soon. Until then, add credits to keep going.*), with **Got it**; until it opens, credits carry you.
 
 ## Changing plan
 
-Choose **Upgrade** or **Downgrade** on a plan's card. Æven says what will happen and asks you to confirm.
+Choose **Upgrade** or **Downgrade** on a plan's card. Æven says what will happen and asks you to confirm: an upgrade asks whether to upgrade now and pay the prorated difference today, a downgrade says from which date you switch, and cancelling says until when you keep your plan before you move to Free.
 
 | Action | What happens |
 | --- | --- |
@@ -33,22 +33,23 @@ Choose **Upgrade** or **Downgrade** on a plan's card. Æven says what will happe
 | **Switch at renewal** | A downgrade waits for the renewal date. You keep your current plan and allowance until then |
 | **Cancel subscription** | Chosen from the Free card. You keep your plan until the period ends, then move to Free |
 
-Changed your mind? A scheduled downgrade shows **Keep** on your current plan, and a cancelled subscription shows **Resume subscription**. **Not now** closes the question without changing anything.
+Changed your mind? A scheduled downgrade shows **Keep** and your plan's name on your current plan, and a cancelled subscription shows **Resume subscription**. **Not now** closes the question without changing anything.
 
-Your first subscription opens checkout in your browser. The page says **Finish subscribing in your browser** and updates itself when the payment is done, so there is nothing to reload.
+Your first subscription opens checkout in your browser: the page says **Opening checkout…**, then **Finish subscribing in your browser; your plan updates here when it’s done.** It updates itself when the payment is done, so there is nothing to reload, and says *You’re on* your new plan, with **Got it**.
 
-If a payment fails, **Your last payment didn't go through** asks you to update your payment method; the plan stays as it is while you do. If a change does not go through, **Couldn't change your plan** asks you to try again in a moment.
+If a payment fails, **Your last payment didn’t go through** asks you to update your payment method to keep your plan; the plan stays as it is while you do. If a change does not go through, **Couldn’t change your plan. Try again in a moment.**
 
 ## Credits
 
 Usage is metered: a request spends from your allowance in proportion to the model that answers and how much work it does.
 
 - **Your plan's allowance comes first.** Credits are spent once the allowance for the period is used up.
-- **Credits never expire.** The **Balance** stays on your account until it is spent.
-- **Add credits** any time: pick an amount, or **Other** to type your own within the range shown, then choose **Add**. You pay through Stripe in your browser, and the balance updates as soon as the payment clears — the page says **Credits added.**
-- Top-ups are not available on every deployment; where they are not, the page says so instead of offering a checkout.
+- **Credits never expire.** The **Balance** stays on your account until it is spent: *Spent once your plan allowance runs out. Credits never expire.*
+- **Add credits** any time: pick an amount, or **Other** to type your own within the range shown under **Paid securely through Stripe**, then choose **Add** (the button shows the amount). The page says **Opening checkout…**, then **Finish paying in your browser; your balance updates here when it’s done.** The balance updates as soon as the payment clears, and the page says **Credits added.**
+- **Checkout couldn’t start. Try again in a moment.** means the payment page did not open; nothing was charged.
+- Top-ups are not available on every deployment; where they are not, the page says **Top-ups aren’t available on this deployment.** instead of offering a checkout.
 
-When 80% of a period's allowance is used, the page says so and points at both ways forward: a bigger plan, or more credits.
+When 80% of a period's allowance is used, the page says so (*You’ve used 80% of this period’s allowance*) and points at both ways forward: **Upgrade for a bigger monthly allowance, or add credits to keep going.**
 
 ## Usage
 
@@ -63,11 +64,11 @@ To see what a single answer used, switch **Conversation display** to **Extended*
 
 ## Payment history
 
-**Payment history** lists your subscription payments, top-ups, refunds and adjustments. Choose one for its **Payment details**: what it bought, any processing fee and VAT, and the **Total paid**.
+**Payment history** lists your payments, each marked **Subscription**, **Top-up**, **Refund** or **Adjustment**, or says **No recent payments.** Choose one for its **Payment details**: what it bought, any **Processing fee** and **VAT**, and the **Total paid**.
 
 ## Billing and invoices
 
-Once you subscribe, **Billing** has **Manage billing**, which opens the billing portal: payment method, past invoices, receipts and VAT details all live there, and changing a card happens there rather than in Æven.
+Once you subscribe, **Billing** (*Payment method, invoices and receipts.*) has **Manage billing**, which opens the billing portal: payment method, past invoices, receipts and VAT details all live there, and changing a card happens there rather than in Æven.
 
 ## When you run out
 

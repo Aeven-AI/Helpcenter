@@ -12,7 +12,7 @@ description: La tarjeta de aprobación, qué hacen Rechazar, Permitir una vez y 
 Una petición de permiso ocupa el lugar del cuadro de mensaje, con el encabezado **Esperando aprobación**. Su primera línea nombra la acción con palabras sencillas, por ejemplo:
 
 - **Enviar un mensaje por Gmail**, u otra acción en una [aplicación conectada](../connections/connected-apps.md);
-- **Publicar esta respuesta en** un sitio web, **Enviar este correo en** …, **Enviar este formulario en** …, cuando Æven usa un sitio web por ti. [Navegador](./browser.md)
+- lo que Æven va a hacer en un sitio web por ti, seguido del nombre del sitio: **Publicar esta respuesta en**, **Publicar este comentario en**, **Publicar esta edición en**, **Publicar esta publicación en**, **Volver a publicar esto en**, **Enviar este mensaje en**, **Enviar este correo en**, **Enviar esta invitación en** o **Enviar este formulario en**. [Navegador](./browser.md)
 - que un comando **solicita más acceso del que permite el modo actual**;
 - **Allow Aeven to set up computer use?**, la primera vez que Æven va a usar las aplicaciones de un Mac. Lo pregunta incluso con **Acceso completo**. [Uso del equipo](./computer-use.md)
 
@@ -26,7 +26,7 @@ Debajo, los detalles muestran qué pasaría exactamente: el comando que se ejecu
 | **Permitir una vez** | La acción se hace, esta vez. Tu modo de permisos no cambia |
 | **Permitir en esta sesión** | La acción se hace y las parecidas no vuelven a preguntar en esta conversación. Solo aparece para algunas acciones |
 
-La línea sobre los botones dice exactamente qué cubriría **Permitir en esta sesión**:
+Cuando solo se ofrecen **Rechazar** y **Permitir una vez**, la línea sobre los botones dice **Permitir se aplica solo a esta llamada; tu modo de permisos no cambia.** Cuando se ofrece **Permitir en esta sesión**, esa línea dice exactamente qué cubriría:
 
 | Tipo de acción | Permitido el resto de la conversación |
 | --- | --- |
@@ -58,7 +58,7 @@ Abre el botón **Ajustes** (los controles deslizantes, junto a **+** en el cuadr
 
 ### Elegir el modo con el que empiezan las conversaciones nuevas
 
-En la aplicación de escritorio, **Ajustes → General → Modo de permisos** fija el modo con el que empieza cada conversación nueva. Las conversaciones que ya existen conservan el suyo.
+En la aplicación de escritorio, **Ajustes → General → Modo de permisos** (**Elige el modo de permisos predeterminado para las sesiones nuevas**) fija el modo con el que empieza cada conversación nueva. Las conversaciones que ya existen conservan el suyo.
 
 ### Activar el acceso completo
 

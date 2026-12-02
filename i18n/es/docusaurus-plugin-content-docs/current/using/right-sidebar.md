@@ -15,15 +15,15 @@ Arrastra el borde interior de la barra para ensancharla o estrecharla. El ancho 
 
 ## Qué contiene
 
-Cuando no hay nada abierto, la barra enumera lo que puede contener. Elige uno para abrirlo:
+Cuando no hay nada abierto, la barra enumera lo que puede contener; señala una fila para ver para qué sirve. Elige uno para abrirlo:
 
 | Panel | Para qué sirve |
 | --- | --- |
-| **Archivos** | Explorar, leer y editar los archivos de la carpeta de la conversación. [El panel Archivos](./files-panel.md) |
-| **Navegador** | Una página web junto a la conversación. [El navegador](./browser.md) |
-| **Terminal** | Una línea de comandos en la carpeta de la conversación. Solo en la app de escritorio. [La terminal](./terminal.md) |
-| **Grabadora** | Transcribir una reunión. [La grabadora](./recorder.md) |
-| **Emulador de dispositivos** | Un simulador de iOS o un emulador de Android. [Teléfonos y simuladores](./devices.md) |
+| **Archivos** | **Explora los archivos en los que trabaja esta sesión**, y léelos y edítalos. [El panel Archivos](./files-panel.md) |
+| **Navegador** | **Abre una página junto a esta sesión**. [El navegador](./browser.md) |
+| **Terminal** | **Ejecuta un shell en este espacio de trabajo**: una línea de comandos en la carpeta de la conversación. Solo en la app de escritorio. [La terminal](./terminal.md) |
+| **Grabadora** | **Graba y transcribe una reunión desde tu micrófono y el audio del ordenador**. [La grabadora](./recorder.md) |
+| **Emulador de dispositivos** | **Ejecuta un simulador de iOS o un emulador de Android**. [Teléfonos y simuladores](./devices.md) |
 
 La lista muestra solo lo que funciona donde estás: Æven Web no tiene **Terminal**, por ejemplo. En Æven Web, **Grabadora** y **Emulador de dispositivos** abren **Disponible en Aeven para escritorio**, que explica por qué. [Tu escritorio desde Æven Web](../using/desktop-from-web.md#when-something-needs-the-desktop-app)
 
@@ -42,7 +42,7 @@ Cada panel que abres se convierte en una pestaña, una píldora en la parte supe
 
 Una pestaña suele llevar el nombre de lo que muestra: la de Archivos toma el nombre del archivo abierto y la de una terminal, el de su shell.
 
-Las pestañas se recuerdan por conversación, así que al volver a una conversación reaparecen los paneles que dejaste abiertos en ella.
+Las pestañas se recuerdan por conversación, así que al volver a una conversación reaparecen los paneles que dejaste abiertos en ella. Una pestaña recordada cuyo panel no puede abrirse donde estás ahora dice **Aún no disponible**; ciérrala, o abre la conversación donde ese panel funciona.
 
 ## Pantalla completa
 

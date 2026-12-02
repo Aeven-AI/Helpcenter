@@ -51,7 +51,7 @@ En modo plan, Æven estudia primero la tarea (lee los archivos, comprueba cómo 
 
 ### Activarlo
 
-Elige **+ → Plan**, o escribe `/plan`, y describe la tarea detrás (**describe tu tarea para generar el plan**). Mientras el modo plan está activado, aparece una etiqueta **Plan** en el cuadro de mensaje. Para salir sin plan, haz clic en ella o escribe `/plan off`.
+Elige **+ → Plan**, o escribe `/plan`, y describe la tarea detrás (**describe tu tarea para generar el plan**). Mientras el modo plan está activado, aparece una etiqueta **Plan** en el cuadro de mensaje; al señalarla dice **Modo plan activado — haz clic para desactivarlo (/plan off)**. Para salir sin plan, haz clic en ella o escribe `/plan off`. Si no funciona, aparece **No se pudo salir del modo plan** junto a la etiqueta; señálalo para ver el motivo y vuelve a intentarlo.
 
 ### Revisar el plan {#review-the-plan}
 

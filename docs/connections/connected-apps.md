@@ -13,10 +13,10 @@ A connector is access to an account you already have: a mailbox, a calendar, a d
 
 1. Open **Settings → Connectors**.
 2. Turn on the switch beside the service.
-3. Its sign-in page opens in your browser. Approve the access it asks for.
+3. Æven says **Opening sign-in…**, and the service's sign-in page opens in your browser. Approve the access it asks for.
 4. Back in Æven, the switch stays **On** and the connector is ready in your conversations.
 
-If the browser did not open, choose **Continue to provider sign-in** on the page Æven shows, then come back once you have signed in.
+If the browser did not open, choose **Continue to provider sign-in** on the page Æven shows — *Complete sign-in in your browser, then return to Aeven to see the connection. If the browser did not open, use the link above.* — then come back once you have signed in.
 
 One-click sign-in works for:
 
@@ -39,28 +39,22 @@ Choose a connector's name to open its page: what it lets Æven do, its switch, a
 
 Some services link through a short form on their page instead of a plain sign-in. Turning on their switch opens that page.
 
+**Email**, **WhatsApp**, **Telegram** and **Discord** add accounts one by one — mailboxes, phone numbers, Telegram accounts, servers — each with its own switch. Their forms, codes and messages are on their own page: [Email and chat accounts](/docs/connections/email-and-chat-accounts)
+
 | Service | How it links |
 | --- | --- |
-| Email | **Add email account**: your **Email address** and **Password**, then **Incoming mail** — **IMAP (recommended)** for folders, flags and drafts, or **POP3** for the inbox only. Æven fills in the usual servers for Gmail, Outlook, iCloud, Yahoo, Fastmail, GMX and web.de and guesses them for other addresses; adjust **Incoming server** and **Outgoing server (SMTP)** if your provider says otherwise. Clear **Send mail from this account (SMTP)** to make it **Receive only**. Use an app password where your provider requires one — Gmail, iCloud, Outlook and Yahoo do with two-step verification. Æven tests the connection before it saves it |
-| WhatsApp | **Link a WhatsApp number**, then on your phone open WhatsApp → **Settings → Linked devices → Link a device** and scan the code. **Link with phone number instead** gives you a code to type into WhatsApp rather than scan |
-| Telegram | **Sign in a Telegram account**, then on your phone open Telegram → **Settings → Devices → Link Desktop Device** and scan the code. **Sign in with a phone number instead** asks for your number, the code Telegram sends you, and your two-step verification password if you set one |
-| Discord | **Add server**: Discord opens in your browser; choose the server to add Æven's bot to, then come back. Each server shows who added it |
-| Salesforce | Your Salesforce administrator first sets up an app for Æven and turns on Salesforce's MCP server; the page lists exactly what they need. Then choose **Connect an org**, enter your org's **My Domain** and the app's **Consumer key** (and **Consumer secret** if the app requires one), and choose **Continue to provider sign-in** |
+| Salesforce | Your Salesforce administrator first sets up an app for Æven and turns on Salesforce's MCP server; the page lists exactly what they need. Then choose **Connect an org**, enter your org's **My Domain** and the app's **Consumer key** (and **Consumer secret (if the app requires one)**), and choose **Continue to provider sign-in** |
 | Shopify | **Connect a store**: enter your store's myshopify.com address under **Store**; Shopify then asks you to install the Æven app into that store. **Connect another store** adds the next one |
 | Azure DevOps | **Connect an organization**: enter its name or its dev.azure.com address under **Organization**; Microsoft then asks you to sign in with a work or school account |
 | Oracle Cloud | Your OCI administrator first sets up an application for Æven in an Identity Domain; the page lists exactly what they need. Then choose **Connect a tenancy** and enter the **MCP server URL**, the **Identity Domain URL**, and the application's **Client ID** and **Client secret**, then **Continue to provider sign-in** |
 
-Email accounts, WhatsApp numbers, Telegram accounts and Discord servers can each be linked more than once; each is its own row with its own switch, so you can pause one and keep the others. The connector's own switch in the list pauses or resumes them all at once without unlinking any. An email account's row also has **Edit connection**, to change its servers or password. Shopify stores are listed by address on the Shopify page.
-
-WhatsApp and Telegram link as a device of your own account: the session, and the messages and downloads it fetches, stay on this computer. If WhatsApp or Telegram is not available on the device you are using, its page says so.
-
-When Æven reads WhatsApp messages in a conversation, they appear as a chat card — photos, stickers and documents in place, and voice notes you can play.
+Shopify stores are listed by address on the Shopify page.
 
 ## Your own MCP server
 
 **Custom MCP**, under **Custom connectors** at the bottom of the page, connects anything that speaks the Model Context Protocol over the web. Choose **Add server** and fill in **Connection name**, **MCP server URL** and, if the server needs one, **Access token** — a token is stored privately for your account and never shown again. Then choose **Connect**.
 
-Each server is listed with its address and **Remove**. A server Æven cannot reach is marked **Not reachable**: remove it and add it again.
+Each server is listed with its address and **Remove**. A server Æven cannot reach is marked **Not reachable. Remove it and add it again.**
 
 This is also the route to a service with no connector of its own, as long as that service publishes an MCP server.
 
@@ -119,14 +113,15 @@ The connector's row says what happened:
 | What you see | What to do |
 | --- | --- |
 | Sign-in expired. Turn it on to sign in again. | Turn the switch on and sign in again |
-| Sign-in could not be completed | Turn the connector on to try again |
+| **Sign-in could not be completed. Turn on this connector to try again.** | Turn the connector on to try again |
 | Your administrator must approve this application | Your organisation has to approve Æven first: send them the **Administrator approval** link, then sign in again |
-| Not reachable | A custom MCP server is down or its address changed. Remove it and add it again |
-| The server rejected the password | An email account's password changed. Remove the account and add it again |
-| This number was removed from Linked devices on the phone | Unlink WhatsApp here and link the number again |
-| Telegram ended this session | Sign in to that Telegram account again |
-| The Aeven bot is no longer in this server | Remove the Discord server here and add it again |
-| Slack no longer accepts this workspace's sign-in | Disconnect Slack and connect the workspace again |
+| **Not reachable. Remove it and add it again.** | A custom MCP server is down or its address changed. Remove it and add it again |
+| **Slack no longer accepts this workspace’s sign-in. Disconnect it here and connect the workspace again.** | Turn Slack off, then on again to connect the workspace |
+| **Requires a Google OAuth application configured by the Aeven administrator. No MCP server is needed.**, **Requires a Microsoft application configured by the Aeven administrator.**, **Sign-in requires a registered OAuth application and a compatible MCP server in this deployment.**, or *… is not available in this deployment.* | The Æven you use has not been set up for that service, so its switch cannot connect. Nothing on your side changes this; GitHub and Custom MCP can still connect with an access token |
+
+A mailbox, WhatsApp number, Telegram account or Discord server that stops working says so on its own row. [When an account stops working](/docs/connections/email-and-chat-accounts#when-an-account-stops-working)
+
+If a change does not go through at all, the page says **The operation failed. Check the connection and the supplied values, then try again.** Check your internet connection and what you typed, then try again.
 
 [Fix a problem](/docs/help/troubleshooting) covers the rest.
 
@@ -134,15 +129,7 @@ The connector's row says what happened:
 
 Turn a connector's switch off to disconnect it: Æven removes the connection and revokes what the provider lets it revoke, and the next task that needs that service has to ask again. Revoking Æven from the provider's own security page has the same effect, and the row then asks you to sign in again.
 
-Accounts that link another way are removed one by one on the connector's page:
-
-| Service | Control | What it does |
-| --- | --- | --- |
-| Email | **Remove** on the account's row | Removes that mailbox |
-| WhatsApp | **Unlink WhatsApp** | Removes Æven from the number's linked devices and deletes its local messages |
-| Telegram | **Unlink Telegram** | Ends that Telegram session and deletes its local data |
-| Discord | **Remove server** | Removes Æven's bot from the server and deletes the connection |
-| Custom MCP | **Remove** | Removes that server |
+A custom MCP server is removed with **Remove** on its row. Mailboxes, WhatsApp numbers, Telegram accounts and Discord servers are removed one by one on their connector's page. [Pause or remove an account](/docs/connections/email-and-chat-accounts#pause-or-remove-an-account)
 
 ## What leaves your computer
 
@@ -150,6 +137,7 @@ Connector content is other people's data: message text, file names, member lists
 
 ## Related
 
+- [Email and chat accounts](/docs/connections/email-and-chat-accounts)
 - [Skills](/docs/using/skills)
 - [What Æven asks first](/docs/using/approvals)
 - [Bots](/docs/automation/automations)

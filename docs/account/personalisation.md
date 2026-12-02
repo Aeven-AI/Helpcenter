@@ -24,11 +24,13 @@ Choosing a voice saves it; there is no button to press. Automatic is the setting
 
 **Your preferences** is for the rest, in your own words: *"Keep it casual outside work. Answer in Dutch when I write Dutch. No bullet lists for personal things."* Say what you want and what you do not; both are read.
 
-There is a length limit and the field counts as you type. Choose **Save**, and Æven uses it from your next message — no restart, no new conversation.
+There is a length limit and the field counts as you type. Choose **Save**, and Æven says **Saved. Æven uses this from your next message.** No restart, no new conversation. If it says **Those notes are too long. Shorten them and save again.**, cut them below the limit shown.
 
 ## The master prompt
 
-Below sits the **Master prompt**: the instructions that define who Æven is. Edit it and choose **Save**, and yours replaces the built-in prompt for your own sessions, which is how you get an assistant with a different character rather than a differently tuned one. While yours is in use, the heading is marked **Yours**; **Reset to default** returns to the built-in prompt.
+Below sits the **Master prompt**: the instructions that define who Æven is (**Replaces Æven’s built-in instructions in your chats.**; the **?** beside the heading opens **About the master prompt**). Edit it and choose **Save**, and yours replaces the built-in prompt for your own sessions, which is how you get an assistant with a different character rather than a differently tuned one. While yours is in use, the heading is marked **Yours**; **Reset to default** returns to the built-in prompt and says **Reset to the built-in prompt.** It has a length limit too: **That prompt is too long. Shorten it and save again.**
+
+If the section cannot load or save, it says **Something went wrong. Try again.**; choose **Try again**.
 
 Delegated helpers keep the built-in prompt, so work Æven hands to a subagent behaves predictably whatever you write here.
 

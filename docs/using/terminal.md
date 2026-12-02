@@ -12,7 +12,7 @@ The terminal is part of the desktop app. Æven Web does not offer one.
 ## Open one
 
 1. Open the [right sidebar](/docs/using/right-sidebar) and choose **Terminal**, or choose **+** and then **Terminal** when other tabs are open.
-2. Pick a shell from the list of those on your computer, such as zsh, bash or PowerShell.
+2. Pick a shell from the list of those on your computer, such as zsh, bash or PowerShell. The list reads **Loading shells…** for a moment while Æven looks them up.
 
 The shell starts in the conversation's folder. Its tab takes the shell's name.
 
@@ -22,7 +22,7 @@ Each **Terminal** tab is a shell of its own, so open as many as you need: one fo
 
 - Switching to another conversation leaves the shell running; come back and it is where you left it.
 - Closing the tab ends the shell and whatever runs in it.
-- When the program in it ends, the panel says **Process exited** with its exit code, and **New terminal** starts a fresh shell in the same tab.
+- When the program in it ends, the panel says **Process exited** with its exit code, and **New terminal** starts a fresh shell in the same tab. A shell that was ended while its tab stayed open says **Terminal closed.**, with **New terminal** too.
 - Quitting Æven ends all terminals, and their history is not kept.
 
 ## Æven in the terminal
@@ -41,7 +41,9 @@ When the same conversation is open in two windows, both show the terminal, but o
 | --- | --- |
 | **Disconnected.** | Choose **Reconnect**. The shell kept running. |
 | **This terminal no longer exists. Open a new terminal.** | The shell ended, for example because Æven restarted. Choose **New terminal**. |
-| **The terminal limit has been reached.** | A conversation can keep only so many terminals, finished ones included. Close tabs you no longer use. |
+| **The terminal limit has been reached. Close unused terminals and try again.** | A conversation can keep only so many terminals, finished ones included. Close tabs you no longer use. |
+| **The terminal connection ended. Reconnect to continue.**, **The terminal screen could not be received. Reconnect to recover it.**, **The input buffer is full. Reconnect and try again.** | Choose **Reconnect**. |
+| **Unavailable**, with **Terminal error:** and a reason | The shell could not start or stopped working. Close the tab and open a new terminal. |
 | **This conversation’s workspace has no folder on this computer yet.** | The workspace came from another computer. Choose its folder with **Link workspace** in the [sidebar](/docs/using/sidebar), or wait for its files to arrive. [Workspace files on all your computers](/docs/using/workspace-sync) |
 | **This conversation runs on another device.** | Open the terminal on the computer the conversation runs on, or move the conversation here with **Options → Choose desktop**. [Your desktop from Æven Web](/docs/using/desktop-from-web) |
 

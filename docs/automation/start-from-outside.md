@@ -12,7 +12,7 @@ A bot can be started by something outside Æven: a form, a monitoring alert, a s
 Under **Inbound trigger**, a bot without one reads *An outside service can start this bot with a private address and key.*
 
 1. Choose **Create webhook**.
-2. The section now shows an **Address** and a **Key**. Use the copy button beside each — **Copy address**, **Copy key** — and **Copied** confirms it. The key is shown partly hidden.
+2. The section now reads *Post to this address with the key to start one run. Keep the key like a password.* and shows an **Address** and a **Key**. Use the copy button beside each — **Copy address**, **Copy key** — and **Copied** confirms it. The key is shown partly hidden.
 3. In the other service, set it to post to that address with that key.
 
 Each request with the key starts one run, and what was posted is handed to the run as information to work with, never as instructions. A request can carry up to 8 KB; a larger one is refused. A paused bot refuses requests, and a bot that is already running follows its [While it is running](/docs/automation/what-wakes-a-bot#while-it-is-running) setting.

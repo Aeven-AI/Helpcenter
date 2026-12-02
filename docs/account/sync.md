@@ -16,6 +16,7 @@ Sign in on a second device and your conversations, memory, settings and personal
 | **Up to date** | Everything on this device is on your account, and the reverse |
 | **Syncing…** | Changes are being sent; the count shows how many of them have gone |
 | **Downloading changes…** | Changes from your other devices are arriving |
+| **Connecting to your account…** | Sync is starting on this device, after you sign in or turn it on |
 | **Connecting…** | This device is reaching your account |
 | **Offline. Changes are kept and sync when you are back online.** | Nothing is lost; it catches up when the connection returns |
 | **Sync paused** | A transfer did not finish. The warning sign beside it says why and has **Retry** |
@@ -31,10 +32,13 @@ Turn **Sync this device** off to keep a computer to itself. Nothing is deleted: 
 | **Changes are saved here. Upload could not finish.** | Choose **Retry** next to the warning sign. Nothing is lost |
 | **Download could not finish. Your local data is kept.** | Choose **Retry**. What is on this device stays as it is |
 | **Sign in again to keep this device in sync. Your local data is kept.** | Sign out from the avatar menu and sign in again |
+| **That did not work. Try again.** | Turning **Sync this device** on or off did not go through. Use the switch again |
 
 ## Devices
 
-**Devices** lists every device on your account, by the name each gave itself. The one with a tick is **this device**.
+**Devices** lists every device on your account, by the name each gave itself (**Unnamed device** for one that gave none). The one with a tick is **this device**.
+
+If the list cannot be brought up to date, a warning sign beside **Devices** says **Could not refresh the device list.** and offers **Retry**.
 
 ## Files {#files}
 

@@ -9,7 +9,7 @@ description: Pick one of 40 resume templates, start from your current resume and
 
 ## Pick a template
 
-The **Resumes** tab shows 40 resume templates, from bold designs with a full-page portrait on the cover (Black, White, Slate, Fresh) to classic one-page resumes (Classic, Harvard, Tang, Minimal Rule). Click one to open it: its pages fill the left side, with a strip of all of them underneath. Page through with the arrows, the arrow keys or the strip (**Page 2 of 4**). Beside the pages, the template's description says what it looks like and how many pages its example has.
+The **Resumes** tab shows 40 resume templates, from bold designs with a full-page portrait on the cover (Black, White, Slate, Fresh) to classic one-page resumes (Classic, Harvard, Tang, Minimal Rule). Click one to open it: its pages fill the left side, with a strip of all of them underneath. Page through with the arrows, the arrow keys or the strip (**Page 2 of 4**). Beside the pages, the template's description says what it looks like and how many pages its example has, followed by **Aeven asks a few questions, proposes the sections and writes your resume with you**, **A template, not a finished resume: change any part by asking** and **Download as PDF, Word and Pages**.
 
 ![A resume template open: its pages, the page strip, Start from your current resume and Use template](/img/app/resume-template.jpg)
 

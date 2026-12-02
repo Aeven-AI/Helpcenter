@@ -9,23 +9,23 @@ description: Qué incluye cada plan, cómo cambiar o cancelar un plan, añadir c
 
 ## Tu plan
 
-La línea del plan dice en qué plan estás y si **Se renueva** o **Termina**, con la fecha. Cuando hay un cambio programado, dice a qué plan pasas y desde cuándo. Al lado, una barra muestra cuánto de la asignación de este periodo está usado.
+La línea del plan dice en qué plan estás, como **Plan Pro**, y si **Se renueva** o **Termina**, con la fecha. Cuando hay un cambio programado, dice a qué plan pasas y desde cuándo. Al lado, una barra muestra cuánto de la asignación de este periodo está usado, por ejemplo *42 % usado*.
 
 ## Planes
 
 | Plan | Para qué sirve |
 | --- | --- |
-| Gratis | Una asignación de vista previa, suficiente para usar Æven de verdad antes de pagar por él |
-| Pro | Una asignación mensual y los modelos Æven Flash y Pro: el plan que quiere la mayoría de la gente |
-| Heavy | Todo lo de Pro, con varias veces la asignación de Pro, para trabajo que se pasa el día funcionando |
+| Gratis | **Aeven Flash y Pro** con una **Asignación de vista previa**, suficiente para usar Æven de verdad antes de pagar por él |
+| Pro | **Aeven Flash y Pro**, una asignación mensual y **Añade créditos cuando quieras**: el plan que quiere la mayoría de la gente |
+| Heavy | **Todo lo de Pro**, con varias veces la asignación de Pro (su tarjeta muestra cuántas), para trabajo que se pasa el día funcionando |
 
-La tarjeta de cada plan muestra su precio mensual y lo que incluye; un plan mayor que Heavy, donde se ofrezca, incluye todo lo de Heavy. La tarjeta de tu plan dice **Plan actual**, y un plan mayor puede llevar la marca **Recomendado**.
+La tarjeta de cada plan muestra su precio **/ mes** y lo que incluye; un plan mayor que Heavy, donde se ofrezca, incluye **Todo lo de Heavy**. La tarjeta de tu plan dice **Plan actual**, y un plan mayor puede llevar la marca **Recomendado**, con **Cambiar al plan** y su nombre en el botón.
 
-Un plan que todavía no está abierto a suscripción lo dice al elegirlo; hasta que se abra, los créditos te mantienen.
+Un plan que todavía no está abierto a suscripción lo dice al elegirlo (*abren pronto. Mientras tanto, añade créditos para seguir.*), con **Entendido**; hasta que se abra, los créditos te mantienen.
 
 ## Cambiar de plan
 
-Elige **Mejorar el plan** o **Bajar de plan** en la tarjeta de un plan. Æven dice qué va a pasar y te pide que confirmes.
+Elige **Mejorar el plan** o **Bajar de plan** en la tarjeta de un plan. Æven dice qué va a pasar y te pide que confirmes: una mejora pregunta si cambiar ahora y pagar hoy la diferencia prorrateada, una bajada dice desde qué fecha cambias, y cancelar dice hasta cuándo conservas tu plan antes de pasar a Gratis.
 
 | Acción | Qué ocurre |
 | --- | --- |
@@ -33,22 +33,23 @@ Elige **Mejorar el plan** o **Bajar de plan** en la tarjeta de un plan. Æven di
 | **Cambiar en la renovación** | Una bajada de plan espera a la fecha de renovación. Conservas tu plan y tu asignación actuales hasta entonces |
 | **Cancelar la suscripción** | Se elige desde la tarjeta Gratis. Conservas tu plan hasta que termina el periodo y después pasas a Gratis |
 
-¿Cambiaste de idea? Una bajada programada muestra **Mantener** en tu plan actual, y una suscripción cancelada muestra **Reanudar la suscripción**. **Ahora no** cierra la pregunta sin cambiar nada.
+¿Cambiaste de idea? Una bajada programada muestra **Mantener** y el nombre de tu plan en tu plan actual, y una suscripción cancelada muestra **Reanudar la suscripción**. **Ahora no** cierra la pregunta sin cambiar nada.
 
-Tu primera suscripción abre el pago en tu navegador. La página dice **Termina la suscripción en tu navegador** y se actualiza sola cuando el pago termina, así que no hay nada que recargar.
+Tu primera suscripción abre el pago en tu navegador: la página dice **Abriendo el pago…** y luego **Termina la suscripción en tu navegador; tu plan se actualiza aquí al terminar.** Se actualiza sola cuando el pago termina, así que no hay nada que recargar, y dice *Estás en* tu plan nuevo, con **Entendido**.
 
-Si un pago falla, **Tu último pago no se completó** te pide que actualices el método de pago; el plan se queda como está mientras lo haces. Si un cambio no sale adelante, **No se pudo cambiar tu plan** te pide que lo intentes de nuevo en un momento.
+Si un pago falla, **Tu último pago no se completó** te pide que actualices el método de pago para conservar tu plan; el plan se queda como está mientras lo haces. Si un cambio no sale adelante: **No se pudo cambiar tu plan. Inténtalo de nuevo en un momento.**
 
 ## Créditos
 
 El uso se mide: una solicitud gasta de tu asignación en proporción al modelo que responde y a la cantidad de trabajo que hace.
 
 - **Primero va la asignación de tu plan.** Los créditos se gastan una vez agotada la asignación del periodo.
-- **Los créditos no caducan.** El **Saldo** se queda en tu cuenta hasta que se gasta.
-- **Añadir créditos** cuando quieras: elige un importe, u **Otro** para escribir el tuyo dentro del rango indicado, y luego **Añadir**. Pagas con Stripe en tu navegador y el saldo se actualiza en cuanto se compensa el pago; la página dice **Créditos añadidos.**
-- Las recargas no están disponibles en todas las instalaciones; donde no lo están, la página lo dice en lugar de ofrecer un pago.
+- **Los créditos no caducan.** El **Saldo** se queda en tu cuenta hasta que se gasta: *Se gastan cuando se agota la asignación de tu plan. Los créditos no caducan.*
+- **Añadir créditos** cuando quieras: elige un importe, u **Otro** para escribir el tuyo dentro del rango indicado en **Pago seguro con Stripe**, y luego **Añadir** (el botón muestra el importe). La página dice **Abriendo el pago…** y luego **Termina el pago en tu navegador; tu saldo se actualiza aquí al terminar.** El saldo se actualiza en cuanto se compensa el pago y la página dice **Créditos añadidos.**
+- **No se pudo iniciar el pago. Inténtalo de nuevo en un momento.** significa que la página de pago no se abrió; no se cobró nada.
+- Las recargas no están disponibles en todas las instalaciones; donde no lo están, la página dice **Las recargas no están disponibles en este despliegue.** en lugar de ofrecer un pago.
 
-Cuando se ha usado el 80 % de la asignación de un periodo, la página lo dice y señala las dos salidas: un plan mayor o más créditos.
+Cuando se ha usado el 80 % de la asignación de un periodo, la página lo dice (*Has usado el 80 % de la asignación de este período*) y señala las dos salidas: **Cambia a un plan con más asignación mensual o añade créditos para seguir.**
 
 ## Uso
 
@@ -63,11 +64,11 @@ Para ver lo que usó una sola respuesta, cambia **Visualización de la conversac
 
 ## Historial de pagos
 
-**Historial de pagos** enumera tus pagos de suscripción, recargas, reembolsos y ajustes. Elige uno para ver sus **Detalles del pago**: qué compró, la tarifa de procesamiento y el IVA si los hubo, y el **Total pagado**.
+**Historial de pagos** enumera tus pagos, cada uno marcado **Suscripción**, **Recarga**, **Reembolso** o **Ajuste**, o dice **No hay pagos recientes.** Elige uno para ver sus **Detalles del pago**: qué compró, la **Tarifa de procesamiento** y el **IVA** si los hubo, y el **Total pagado**.
 
 ## Facturación y facturas
 
-Una vez suscrito, **Facturación** tiene **Gestionar la facturación**, que abre el portal de facturación: el método de pago, las facturas anteriores, los recibos y los datos de IVA están todos ahí, y el cambio de tarjeta se hace ahí y no en Æven.
+Una vez suscrito, **Facturación** (*Método de pago, facturas y recibos.*) tiene **Gestionar la facturación**, que abre el portal de facturación: el método de pago, las facturas anteriores, los recibos y los datos de IVA están todos ahí, y el cambio de tarjeta se hace ahí y no en Æven.
 
 ## Cuando te quedas sin saldo
 

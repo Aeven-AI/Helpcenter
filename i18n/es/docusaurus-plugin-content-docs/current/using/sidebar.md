@@ -32,7 +32,7 @@ Señala un espacio de trabajo y elige **Opciones** (⋯) para abrir su menú:
 
 | Opción | Qué hace |
 | --- | --- |
-| **Renombrar** | Cambia el nombre que aparece en la lista. Dos espacios de trabajo no pueden llamarse igual |
+| **Renombrar** | Abre **Renombrar espacio de trabajo** para cambiar el nombre que aparece en la lista. Dos espacios de trabajo no pueden llamarse igual: **Ya existe un espacio de trabajo llamado «…».** |
 | **Vincular espacio de trabajo** | Asocia el espacio de trabajo a una carpeta de esta computadora: una que se movió, o la carpeta correcta para un espacio de trabajo que vino de otra computadora |
 | **Eliminar espacio de trabajo** | Lo quita de la lista. La carpeta y los registros de sesiones siguen en el disco, y sus sesiones se archivan |
 
@@ -47,13 +47,13 @@ Cada fila de sesión muestra el nombre de la conversación y una marca de en qu�
 | Girando | Æven está trabajando en ella, o siguen en marcha ayudantes o [trabajos](./background-jobs.md) que inició |
 | Bocadillo con signo de interrogación | Te está esperando: una aprobación, un plan por revisar o una pregunta |
 | Bocadillo vacío | No hay nada en marcha |
-| Despertador | Tiene una tarea programada |
+| Despertador | Tiene una tarea programada (**Tiene una programación activa**) |
 
-Una conversación a la que todavía se le está poniendo nombre muestra **Sesión nueva** hasta que llega su nombre. Las conversaciones que llevan los agentes auxiliares no tienen fila propia; llegas a ellas desde la conversación que los inició. [Agentes auxiliares](./helper-agents.md)
+Sin ninguna conversación, la lista dice **Aún no hay sesiones**. Una conversación a la que todavía se le está poniendo nombre muestra **Sesión nueva** hasta que llega su nombre. Las conversaciones que llevan los agentes auxiliares no tienen fila propia; llegas a ellas desde la conversación que los inició. [Agentes auxiliares](./helper-agents.md)
 
 Haz clic en una fila para abrirla. En un navegador, Cmd-clic, Ctrl-clic o el clic central la abren en una pestaña o ventana nueva.
 
-Señala una sesión y elige **Opciones** (⋮) para **Renombrar**, **Bifurcar sesión** y **Archivar sesión**, o **Desarchivar sesión** en una archivada. El menú **Opciones** de la propia conversación también los tiene, junto con **Exportar sesión** y **Mover a espacio de trabajo**. [Mover, bifurcar, exportar o archivar una conversación](./conversation-menu.md)
+Señala una sesión y elige **Opciones** (⋮) para **Renombrar** (que abre **Renombrar sesión**), **Bifurcar sesión** y **Archivar sesión**, o **Desarchivar sesión** en una archivada. El menú **Opciones** de la propia conversación también los tiene, junto con **Exportar sesión** y **Mover a espacio de trabajo**. [Mover, bifurcar, exportar o archivar una conversación](./conversation-menu.md)
 
 ## Opciones de vista
 
@@ -86,11 +86,11 @@ Con **Por espacio de trabajo**, **Ordenar por** decide el orden:
 
 ## Búsqueda
 
-La lupa de arriba abre la búsqueda. Sin nada escrito, enumera tus **Sesiones recientes**.
+La lupa de arriba abre la búsqueda, con **Buscar sesiones…** en su campo. Sin nada escrito, enumera tus **Sesiones recientes**.
 
-Escribe para buscar: los nombres de conversaciones y de espacios de trabajo coinciden al momento, y las coincidencias dentro de las conversaciones llegan un instante después, con las palabras que coincidieron. Elegir una coincidencia dentro de una conversación la abre en ese mensaje. Pulsa Esc para cerrar la búsqueda.
+Escribe para buscar: los nombres de conversaciones y de espacios de trabajo coinciden al momento, y las coincidencias dentro de las conversaciones llegan un instante después (**Buscando en el historial de sesiones…**), con las palabras que coincidieron. **No hay sesiones coincidentes** significa que nada coincidió. Elegir una coincidencia dentro de una conversación la abre en ese mensaje. Pulsa Esc para cerrar la búsqueda.
 
-Buscar dentro de las conversaciones necesita **Búsqueda en sesiones** activada en **Ajustes → Ajustes de complementos**. [Ajustes de complementos](../account/plugins.md) Cuando está desactivada, o no pudo terminar, la búsqueda lo dice y muestra solo coincidencias por nombre. Una búsqueda muy amplia muestra los primeros resultados y te pide que la concretes.
+Buscar dentro de las conversaciones necesita **Búsqueda en sesiones** activada en **Ajustes → Ajustes de complementos**. [Ajustes de complementos](../account/plugins.md) Cuando está desactivada, la búsqueda dice **La búsqueda de contenido está desactivada en Ajustes. Se muestran solo las coincidencias por nombre.**; cuando no pudo terminar, **No se pudo completar la búsqueda de contenido. Se muestran solo las coincidencias por nombre.** Una búsqueda muy amplia muestra los primeros resultados: **Se muestran los primeros 20 resultados. Afina la búsqueda.**
 
 ## Ocultarla y cambiar su tamaño
 

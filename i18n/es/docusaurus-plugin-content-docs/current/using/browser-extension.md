@@ -43,11 +43,11 @@ El navegador también muestra su propia barra diciendo que Æven empezó a depur
 
 Si Æven necesita tu navegador y la extensión no está, se abre una ventana titulada **Deja que Æven use tu navegador**:
 
-- **Añadir a Chrome** (Edge, Brave y otros muestran su propio nombre) abre la Chrome Web Store. Añade la extensión y vuelve a la pestaña: Æven la detecta por sí solo y sigue, sin recargar la página.
-- **Abrir en Æven para escritorio** continúa la conversación en la aplicación de escritorio, que tiene su propio navegador junto a la conversación. Si no se abre nada, **Descargar Æven para escritorio**.
+- **Añadir a Chrome** (Edge, Brave y otros muestran su propio nombre) abre la Chrome Web Store. Añade la extensión y vuelve a la pestaña; mientras tanto la ventana dice **Esperando la extensión… Vuelve a esta pestaña cuando esté añadida.** Æven la detecta por sí solo y sigue, sin recargar la página.
+- **Abrir en Æven para escritorio** continúa la conversación en la aplicación de escritorio, que tiene su propio navegador junto a la conversación. Si no se abre nada, la ventana dice **¿No se abrió nada? Descarga primero Æven para escritorio.** y **Descargar Æven para escritorio** la descarga.
 - Cerrar la ventana deja que Æven termine sin tu navegador.
 
-Si añadir la extensión tardó más de lo que Æven esperó, la ventana dice **Æven dejó de esperar**; en cuanto la extensión está añadida, **Aeven ya puede usar tu navegador** ofrece **Continuar**, que le pide a Æven retomar la tarea.
+Si añadir la extensión tardó más de lo que Æven esperó, la ventana dice **Æven dejó de esperar**; en cuanto la extensión está añadida, **Aeven ya puede usar tu navegador** ofrece **Continuar**, que envía *Ya añadí la extensión de Aeven. Continúa, por favor.* para que Æven retome la tarea.
 
 Safari, Firefox y los navegadores de teléfono no pueden ejecutar la extensión y muestran **Este navegador no puede ejecutar la extensión de Aeven**. Abre Æven Web en Chrome, Edge o Brave en una computadora, o usa la aplicación de escritorio.
 

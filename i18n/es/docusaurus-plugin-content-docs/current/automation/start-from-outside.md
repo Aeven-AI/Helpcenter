@@ -12,7 +12,7 @@ Algo de fuera de Æven puede iniciar un bot: un formulario, una alerta de monito
 En **Disparador externo**, un bot que no tiene uno dice *Un servicio externo puede iniciar este bot con una dirección y una clave privadas.*
 
 1. Elige **Crear webhook**.
-2. La sección muestra ahora una **Dirección** y una **Clave**. Usa el botón de copiar de cada una — **Copiar dirección**, **Copiar clave** — y **Copiada** lo confirma. La clave se muestra en parte oculta.
+2. La sección dice ahora *Envía una petición a esta dirección con la clave para iniciar una ejecución. Trata la clave como una contraseña.* y muestra una **Dirección** y una **Clave**. Usa el botón de copiar de cada una — **Copiar dirección**, **Copiar clave** — y **Copiada** lo confirma. La clave se muestra en parte oculta.
 3. En el otro servicio, configúralo para que envíe sus peticiones a esa dirección con esa clave.
 
 Cada petición con la clave inicia una ejecución, y lo que se envió llega a la ejecución como información con la que trabajar, nunca como instrucciones. Una petición puede llevar hasta 8 KB; una más grande se rechaza. Un bot en pausa rechaza las peticiones, y un bot que ya se está ejecutando sigue su ajuste [Mientras se ejecuta](./what-wakes-a-bot.md#while-it-is-running).

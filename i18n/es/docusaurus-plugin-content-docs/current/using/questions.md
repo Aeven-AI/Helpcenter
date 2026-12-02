@@ -17,7 +17,7 @@ Cada pregunta aparece sola, con sus opciones:
 
 Pulsa **Siguiente**, o **Intro**, para pasar a la siguiente pregunta (**Mayús+Intro** empieza una línea nueva en tu propia respuesta). En la última pregunta el botón dice **Enviar**. **Pregunta anterior** y **Pregunta siguiente** te mueven adelante y atrás antes de enviar.
 
-**Siguiente** espera a que la pregunta tenga respuesta; para seguir sin responder, omítela.
+**Siguiente** espera a que la pregunta tenga respuesta: si lo pulsas antes, dice **Selecciona una opción o escribe una respuesta propia.** Para seguir sin responder, omítela. Si envías mientras una pregunta anterior sigue abierta, la tarjeta vuelve a ella con **Completa primero esta pregunta.**
 
 ## Omitir, dejar a un lado o descartar
 
@@ -30,6 +30,8 @@ Pulsa **Siguiente**, o **Intro**, para pasar a la siguiente pregunta (**Mayús+I
 ## Después
 
 Las preguntas y tus respuestas se quedan en la conversación como un paso **Pregunta**: **2/3 respondidas**, con **Sin responder** junto a las que omitiste. [Sigue lo que hace Æven](./follow-the-work.md)
+
+Un paso marcado **cancelada** es uno que descartaste: al abrirlo dice **Este conjunto de preguntas se canceló antes de enviar respuestas.** Uno marcado **interrumpida** seguía esperando cuando la respuesta se detuvo: **Este conjunto de preguntas se interrumpió antes de enviar respuestas.**
 
 ## Otras cosas que pregunta Æven
 

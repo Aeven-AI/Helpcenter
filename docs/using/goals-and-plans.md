@@ -51,7 +51,7 @@ In plan mode, Æven looks into the task first — reads the files, checks how th
 
 ### Turn it on
 
-Choose **+ → Plan**, or type `/plan`, and describe the task after it (**describe your task to generate plan**). A **Plan** chip appears in the message box while plan mode is on. To leave without a plan, click the chip or type `/plan off`.
+Choose **+ → Plan**, or type `/plan`, and describe the task after it (**describe your task to generate plan**). A **Plan** chip appears in the message box while plan mode is on; pointing at it shows **Plan mode on — click to turn off (/plan off)**. To leave without a plan, click the chip or type `/plan off`. If that does not work, **Failed to exit plan mode** appears beside the chip; point at it for the reason and try again.
 
 ### Review the plan {#review-the-plan}
 

@@ -13,7 +13,7 @@ Los bots pertenecen a tu cuenta: uno que creas en un dispositivo aparece en los 
 
 Abre **Bots** en la barra lateral. Arriba hay dos pestañas: **Bots** muestra tus bots, tus [tableros](./boards.md) y las **Ideas**; **Ejecuciones** muestra todas las ejecuciones de todos tus bots. El compositor de abajo dice **Describe un bot nuevo**: ahí es donde [creas uno](./create-a-bot.md).
 
-Si aún no tienes bots, la página dice **Crea tu primer bot** y muestra las ideas directamente.
+Si aún no tienes bots, la página dice **Crea tu primer bot**, *Elige una idea abajo o describe una rutina en el cuadro de texto.*, y muestra las ideas directamente.
 
 Cada bot tiene una tarjeta:
 

@@ -13,7 +13,7 @@ Bots belong to your account: one you create on one device appears on your others
 
 Open **Bots** in the sidebar. Two tabs sit at the top: **Bots** lists your bots, your [boards](/docs/automation/boards) and **Ideas**; **Runs** lists every run of every bot. The composer at the bottom reads **Describe a new bot**: that is where you [create one](/docs/automation/create-a-bot).
 
-With no bots yet, the page reads **Start your first bot** and shows the ideas straight away.
+With no bots yet, the page reads **Start your first bot**, *Pick an idea below, or describe a routine in the composer.*, and shows the ideas straight away.
 
 Each bot has a card:
 

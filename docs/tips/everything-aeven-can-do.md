@@ -21,7 +21,7 @@ Where it matters, a row says where a capability works. **Desktop** is the app on
 | [Apps on your computer](/docs/using/computer-use) | "Export the quarter's report from my accounting app as PDF" | Desktop |
 | [Phones and simulators](/docs/using/devices) | "Open the app in the iPhone simulator and screenshot the sign-up screen". Set them up once, then tap through them beside the conversation or let Æven drive | Desktop |
 | [Device tools](/docs/using/device-tools) | Test your app on a simulator: deep links, dark mode, text size, accessibility settings, fake locations, permissions, push notifications | Desktop |
-| [The Recorder](/docs/using/recorder) | Transcribe a meeting from your microphone and your computer's audio, with speakers told apart | Desktop |
+| [The Recorder](/docs/using/recorder) | Transcribe a meeting from your microphone and your computer's audio, with speakers told apart, then ask Æven about it | Desktop |
 | [Your location](/docs/using/location) | "Find a pharmacy open near me": when a request needs where you are, Æven asks for your location and says why | Desktop and Web |
 
 **Apps on your computer** is computer use: Æven reads an app's window and clicks, types and scrolls in it the way you would, in the background where it can. It is the route for anything with no connector and no website — a native dialog, a desktop-only program. There is nothing to install; the first time, your computer asks you to allow it.
@@ -89,7 +89,7 @@ It also searches the web and reads pages on its own when a task needs current in
 | [Choose a model](/docs/using/models) | Pick the model and effort in the message box, or with `/model`; the choice becomes the model new conversations start with |
 | [Image and video models](/docs/using/models#images-and-video) | Choose which model makes pictures and clips, from the message box's **Settings** button or with `/image-model` and `/video-model` |
 | [Add a model provider](/docs/using/model-providers) | Your own API key, an OpenAI-compatible gateway or a local model, with a switch for each of its models |
-| [Use an AI subscription](/docs/using/model-subscriptions) | Sign in with ChatGPT Plus or Pro, or SuperGrok or X Premium, use their models and watch their usage limits |
+| [Use an AI subscription](/docs/using/model-subscriptions) | Sign in with ChatGPT Plus or Pro, SuperGrok or X Premium, or Claude Pro or Max through Claude Code, use their models and watch their usage limits |
 
 ## Your accounts
 

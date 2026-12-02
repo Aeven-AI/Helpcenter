@@ -37,7 +37,7 @@ Whatever you send from Inspiration starts a conversation of its own, not one in 
 
 ### Choose the frame and the photo
 
-Click a card to open it. A retouch shows the **After** with the **Before** pinned over it; every other idea shows its example. Beside it:
+Click a card to open it. A retouch shows the **After** with the **Before** pinned over it; every other idea shows its example. A long description stops after a few lines: **See more** shows the rest and **See less** folds it again. Beside it:
 
 - **Aspect ratio** sets the shape, and the size it asks for shows beside the label:
 
@@ -56,7 +56,7 @@ Click a card to open it. A retouch shows the **After** with the **Before** pinne
 
 ### Sketch
 
-**Sketch** opens a blank sheet instead. Draw with the pen, pick one of eight **Ink colours**, and use **Undo** or **Clear** to correct. **Done** attaches the drawing and writes the request: Æven turns it into a finished artwork that keeps your idea, not your lines.
+**Sketch** opens a blank sheet instead. Draw with the pen, pick one of eight **Ink colours**, and use **Undo** or **Clear** to correct. **Done** attaches the drawing and writes the request: Æven turns it into a finished artwork that keeps your idea, not your lines. On an empty sheet, **Done** only says **Draw something first.**
 
 ## Editing an image you already have
 
@@ -70,7 +70,7 @@ Video works the same way: describe the shot, the camera movement and how long it
 
 The picture's frame appears straight away with a spinner (**Generating image…** or **Generating video…**), already in the shape you asked for. Ask for several images and there is one frame for each.
 
-If one cannot be made, the frame stays with a warning mark in its corner: **Image generation failed** or **Video generation failed**. Click the mark to read why.
+If one cannot be made, the frame stays with a warning mark in its corner: **Image generation failed** or **Video generation failed**. Click the mark to read why; it says **No further detail was reported.** when the model gave no reason. A frame whose picture never arrived reads **Image unavailable** or **Video unavailable**.
 
 ## What you can do with the result
 

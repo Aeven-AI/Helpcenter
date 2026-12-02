@@ -41,7 +41,7 @@ On Æven Web the assistant works on our servers instead of your computer: it kee
 
 ### On your phone {#on-your-phone}
 
-Open [chat.aeven.io](https://chat.aeven.io) in your phone's browser and choose **Install app** in the avatar menu, or under **More options** on the sign-in page, to put Æven on your home screen. On Android this opens the browser's own install prompt when it has one; otherwise, and on an iPhone or iPad, Æven shows the steps — on an iPhone, the browser's **Share** button, then **Add to Home Screen**.
+Open [chat.aeven.io](https://chat.aeven.io) in your phone's browser and choose **Install app** in the avatar menu, or under **More options** on the sign-in page, to put Æven on your home screen. On Android this opens the browser's own install prompt when it has one; otherwise, and on an iPhone or iPad, Æven shows the steps under **Add Æven to your Home Screen**: on an iPhone or iPad, *Tap your browser's Share button, then choose “Add to Home Screen”*; on Android, *Open your browser's menu (⋮), then choose “Install app” or “Add to Home screen”*. **Got it** closes the steps.
 
 ## Add the browser extension {#add-the-browser-extension}
 

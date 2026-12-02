@@ -9,7 +9,7 @@ description: Elige una de las 40 plantillas de currículum, empieza con tu CV ac
 
 ## Elige una plantilla
 
-La pestaña **Currículums** muestra 40 plantillas de currículum, desde diseños llamativos con un retrato a página completa en la portada (Black, White, Slate, Fresh) hasta currículums clásicos de una página (Classic, Harvard, Tang, Minimal Rule). Haz clic en una para abrirla: sus páginas ocupan la parte izquierda, con una tira de todas debajo. Recórrelas con las flechas, las teclas de flecha o la tira (**Página 2 de 4**). Junto a las páginas, la descripción de la plantilla dice cómo es y cuántas páginas tiene su ejemplo.
+La pestaña **Currículums** muestra 40 plantillas de currículum, desde diseños llamativos con un retrato a página completa en la portada (Black, White, Slate, Fresh) hasta currículums clásicos de una página (Classic, Harvard, Tang, Minimal Rule). Haz clic en una para abrirla: sus páginas ocupan la parte izquierda, con una tira de todas debajo. Recórrelas con las flechas, las teclas de flecha o la tira (**Página 2 de 4**). Junto a las páginas, la descripción de la plantilla dice cómo es y cuántas páginas tiene su ejemplo, seguida de **Aeven te hace unas preguntas, propone las secciones y escribe tu CV contigo**, **Una plantilla, no un CV terminado: cambia cualquier parte con solo pedirlo** y **Descarga en PDF, Word y Pages**.
 
 ![Una plantilla de currículum abierta: sus páginas, la tira de páginas, Empieza con tu CV actual y Usar plantilla](/img/app/resume-template.jpg)
 

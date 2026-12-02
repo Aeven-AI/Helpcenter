@@ -37,7 +37,7 @@ A helper marked **Takes follow-ups** has the usual message box: send it a messag
 
 A **One-time task** has no message box. In its place: **One-shot subagent record**. *One-shot tasks do not accept follow-ups; review the full execution record here.* Ask in the main conversation instead.
 
-If the conversation that started a helper is offline, the helper cannot take messages for the moment: **This subagent is read-only for now**. Reopen the main conversation to continue.
+If the conversation that started a helper is offline, the helper cannot take messages for the moment: **This subagent is read-only for now**, with *The parent session is offline; reopen it to continue sending messages.* Reopen the main conversation to continue.
 
 ## Stop a helper
 
@@ -47,7 +47,7 @@ Press the stop button on a working helper in the **Agents** list. Its row reads 
 
 For larger jobs, Æven can run a **workflow**: several helpers organised in phases. A workflow appears in the conversation as a panel with its name, how many members (helpers) it has, and its status: **Running**, **Completed**, **Failed**, **Cancelled** or **Interrupted**.
 
-Open the panel to see each phase, with its members and a count such as **Running 2 · Failed 1**, or **Completed 4** once all are done. While a member is running, click it to open its conversation.
+Open the panel to see each phase, with its members and a count such as **Running 2 · Failed 1**, or **Completed 4** once all are done. Members that belong to no phase are grouped under **Unphased**, and a workflow that has not started any member yet reads **No members started**. While a member is running, click it to open its conversation.
 
 The panel stays open while the workflow runs or when something went wrong, and folds itself once every member has finished cleanly. Click its header to open or fold it yourself.
 

@@ -20,11 +20,13 @@ Type `/` and a menu lists **Commands** and **Skills**. Keep typing to narrow it,
 | `/permission` | Switches this conversation's permission mode. [Permission modes](/docs/using/approvals#permission-modes) |
 | `/image-model`, `/video-model` | Choose the model that makes pictures or clips, where available. [Images and video](/docs/using/images-and-video) |
 
+Typed on its own, `/permission`, `/image-model` or `/video-model` opens a short list of its choices, with the current one marked. Type in **Search…** at the top to narrow it, then click a choice or press **Enter**.
+
 **Goal**, **Plan** and **Feedback** in the **+** menu insert the same commands. [The message box](/docs/using/chat-and-attachments#add-menu)
 
 A command is carried out by the app straight away; it is not a message to Æven and starts no answer, except where it hands Æven a task (`/plan` with a task, or a new goal). Its result appears in the conversation as a **Command** row that ends **Completed** or **Command failed**, with the reason.
 
-Commands do not take files: **Commands do not accept file attachments; remove them first**. Only `/goal` and `/plan` accept pictures, which go along with the objective or task.
+Commands do not take files: **Commands do not accept file attachments; remove them first**. Only `/goal` and `/plan` accept pictures, which go along with the objective or task; any other command says so, for example **/compact does not accept image attachments; remove them first**.
 
 ## Start a skill {#start-a-skill}
 
@@ -36,7 +38,7 @@ Type `@` and the menu shows **Files & folders** from the workspace and **Session
 
 - **A file** becomes a chip in your message. Æven knows exactly which file you mean and opens it when it needs to; nothing is attached, so it reads the file as it is on disk. To hand over a file from elsewhere, [attach it](/docs/using/chat-and-attachments#attach-files) instead.
 - **A folder**: pick it to mention the whole folder, or press **Tab** (**Browse folder**) to open it and choose something inside. A path at the top of the menu, starting at **Workspace**, takes you back up.
-- **A conversation** gives Æven a read-only copy of that conversation as background, so "do what we agreed in @Budget review" works. A very long one is shortened. Æven treats it as information, never as instructions to follow. Conversations from another workspace show that folder, and each shows how long ago it was updated.
+- **A conversation** gives Æven a read-only copy of that conversation as background, so "do what we agreed in @Budget review" works. A very long one is shortened. Æven treats it as information, never as instructions to follow. Conversations from another workspace show that folder, and each shows how long ago it was updated. Under your sent message, **Referenced session ·** and the conversation's name show what Æven was given.
 
 ## Related
 

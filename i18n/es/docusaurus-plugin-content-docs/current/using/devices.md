@@ -15,15 +15,23 @@ Abre la barra lateral derecha y elige **Emulador de dispositivos**. La primera v
 
 | Paso | Qué decides |
 | --- | --- |
-| **Centro de dispositivos** | Activa **Activar el centro de dispositivos**. Æven instala e inicia la parte que transmite las pantallas de simuladores y emuladores a la aplicación. **El centro de dispositivos está listo.** indica que puedes seguir |
-| **Simuladores** | Æven comprueba la compatibilidad con iOS y Android y dice qué falta, por ejemplo un runtime de simulador en Xcode o un dispositivo virtual en Android Studio. Con una plataforma basta. Corrige lo que necesites y pulsa **Comprobar de nuevo** |
-| **Acceso del agente** | Activa **Permitir que el modelo controle dispositivos** si quieres que Æven abra, use y capture dispositivos por ti. Déjalo desactivado para usarlos solo a mano |
+| **Centro de dispositivos** | **Activar el centro de dispositivos**: activa **Activar el centro de dispositivos** y Æven instala e inicia la parte que transmite las pantallas de simuladores y emuladores a la aplicación (**Instalando el centro de dispositivos…**, **Iniciando el centro de dispositivos…**). **El centro de dispositivos está listo.** indica que puedes seguir |
+| **Simuladores** | **Comprobar la compatibilidad de simuladores** muestra lo que Æven encontró para iOS y para Android: **Xcode y el simulador de iOS están disponibles.**, **El SDK de Android y el emulador están disponibles.**, o lo que falta (abajo). Con una plataforma basta: *Puedes usar cualquiera de las dos plataformas. Corregir una plataforma que falta no bloquea la otra.* Corrige lo que necesites y pulsa **Comprobar de nuevo** |
+| **Acceso del agente** | **Permitir el control del agente**: activa **Permitir que el modelo controle dispositivos** si quieres que Æven abra, use y capture dispositivos por ti. Æven prepara las herramientas que necesita (**Instalando las herramientas del agente…**, **Iniciando las herramientas del agente…**) hasta **Las herramientas del agente están listas.** *Deja esto desactivado para conservar los controles manuales de dispositivos sin dar acceso al modelo.* |
+
+Lo que el paso **Simuladores** puede decir que falta:
+
+| Mensaje | Qué hacer |
+| --- | --- |
+| **Xcode está instalado, pero no hay ningún simulador de iOS disponible. Instala un runtime en Ajustes de Xcode → Componentes.** | Instala un runtime de simulador en Xcode y pulsa **Comprobar de nuevo** |
+| **El SDK de Android está instalado, pero no existe ningún dispositivo virtual. Crea uno en Android Studio → Administrador de dispositivos.** | Crea un dispositivo virtual en Android Studio y pulsa **Comprobar de nuevo** |
+| **No se detectó la compatibilidad con iOS.** o **No se detectó la compatibilidad con Android.** | Instala Xcode (solo en Mac) o Android Studio y pulsa **Comprobar de nuevo** |
 
 Elige **Listo**. **Cancelar** en el primer paso cierra la configuración sin cambiar nada.
 
 ## Abrir un dispositivo
 
-Después de la configuración, **Emulador de dispositivos** muestra **Elegir un dispositivo** con dos listas, **Simuladores de iOS** y **Emuladores de Android**, cada dispositivo con la versión que ejecuta. Los que ya están en marcha aparecen primero, marcados con un punto. Elige uno: un dispositivo apagado se inicia (**Iniciando dispositivo…**) y su pantalla aparece junto a la conversación. La pestaña toma el nombre del dispositivo.
+Después de la configuración, **Emulador de dispositivos** muestra **Elegir un dispositivo** con dos listas, **Simuladores de iOS** y **Emuladores de Android**, cada dispositivo con la versión que ejecuta. Mientras busca, el panel dice **Buscando dispositivos…** (**Instalando compatibilidad de dispositivos…** mientras Æven instala lo que necesitan los dispositivos). Los que ya están en marcha aparecen primero, marcados con un punto. Elige uno: un dispositivo apagado se inicia (**Iniciando dispositivo…**), uno en marcha se abre (**Abriendo dispositivo…**) y su pantalla aparece junto a la conversación tras **Conectando video…**. La pestaña toma el nombre del dispositivo.
 
 ## Usarlo
 
@@ -51,9 +59,10 @@ Pide una captura de pantalla y llega a la conversación como imagen, lista para 
 ## Cuando algo falla
 
 - **No se encontraron simuladores ni emuladores en esta máquina.** — no hay ninguno instalado. En un Mac, instala un runtime de simulador en Ajustes de Xcode → Componentes; en cualquier computadora, crea un dispositivo virtual en el Administrador de dispositivos de Android Studio. Luego elige **Actualizar dispositivos** (la flecha circular sobre la lista).
-- **No se encontraron dispositivos virtuales de Android.** — los simuladores de iOS están, pero Android aún no tiene ningún dispositivo virtual. Crea uno en el Administrador de dispositivos de Android Studio y luego actualiza.
+- **No se encontraron dispositivos virtuales de Android. Crea uno en el Administrador de dispositivos de Android Studio y luego actualiza.** — los simuladores de iOS están, pero Android aún no tiene ningún dispositivo virtual.
 - **El centro de dispositivos no pudo iniciarse.** — elige **Reintentar**. Si sigue fallando, sal de Æven por completo y vuelve a iniciarlo.
 - **Falló la transmisión.** o una pantalla negra — elige **Reconectar**. El dispositivo conserva su estado.
+- **Tu sesión terminó. Recarga la página para iniciar sesión de nuevo.** — la pantalla se detuvo porque tu sesión de Æven terminó. Vuelve a iniciar sesión y abre el dispositivo.
 - **La entrada se desconectó, reconectando…** — la pantalla se sigue viendo, pero los toques y los botones esperan hasta que vuelve la conexión. Se reconecta sola.
 
 ## Relacionado

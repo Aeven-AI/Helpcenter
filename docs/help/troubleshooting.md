@@ -77,6 +77,10 @@ Some of these messages are in English whatever your language.
 | **Your computer (not set up)** | [Where a bot runs](/docs/automation/where-bots-run#æven-cloud-or-your-computer) |
 | *Wait for the active run to finish.* or *This run already has a linked retry. Inspect that retry first.* | [Retry a run](/docs/automation/bot-runs#retry) |
 
+## Dictation does not work
+
+**Microphone access is disabled. Allow it in browser and system settings.**, **Could not download the voice model. Please try again.** and the other messages of the microphone and of **Settings → General → Voice** are explained in [Dictation and read-aloud](/docs/using/dictation).
+
 ## Æven cannot get your location
 
 **Your system settings do not allow Aeven to use your location.** and **Location is blocked for this site.** are explained in [Sharing your location](/docs/using/location#when-it-does-not-work).

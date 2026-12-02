@@ -21,7 +21,7 @@ Donde importa, la fila indica dónde funciona cada capacidad. **Escritorio** es 
 | [Aplicaciones de tu computadora](../using/computer-use.md) | "Exporta en PDF el informe del trimestre desde mi programa de contabilidad" | Escritorio |
 | [Teléfonos y simuladores](../using/devices.md) | "Abre la app en el simulador de iPhone y haz una captura de la pantalla de registro". Configúralos una vez y luego manéjalos tú junto a la conversación o deja que lo haga Æven | Escritorio |
 | [Herramientas del dispositivo](../using/device-tools.md) | Prueba tu app en un simulador: enlaces profundos, modo oscuro, tamaño del texto, ajustes de accesibilidad, ubicaciones simuladas, permisos, notificaciones push | Escritorio |
-| [La grabadora](../using/recorder.md) | Transcribe una reunión desde tu micrófono y el audio de tu computadora, distinguiendo quién habla | Escritorio |
+| [La grabadora](../using/recorder.md) | Transcribe una reunión desde tu micrófono y el audio de tu computadora, distinguiendo quién habla, y luego pregúntale a Æven sobre ella | Escritorio |
 | [Tu ubicación](../using/location.md) | "Busca una farmacia abierta cerca de mí": cuando una petición necesita saber dónde estás, Æven te pide la ubicación y te dice por qué | Escritorio y Web |
 
 **Aplicaciones de tu computadora** es el uso del equipo: Æven lee la ventana de una aplicación y hace clic, escribe y se desplaza en ella como lo harías tú, en segundo plano siempre que puede. Es el camino para todo lo que no tiene conector ni sitio web: un diálogo nativo, un programa solo de escritorio. No hay nada que instalar; la primera vez, tu computadora te pide que lo permitas.
@@ -89,7 +89,7 @@ También busca en la web y lee páginas por su cuenta cuando una tarea necesita 
 | [Elegir un modelo](../using/models.md) | Elige el modelo y el esfuerzo en el cuadro de mensaje, o con `/model`; lo que elijas pasa a ser el modelo con el que empiezan las conversaciones nuevas |
 | [Modelos de imagen y vídeo](../using/models.md#images-and-video) | Elige qué modelo crea las imágenes y los clips, desde el botón **Ajustes** del cuadro de mensaje o con `/image-model` y `/video-model` |
 | [Añadir un proveedor de modelos](../using/model-providers.md) | Tu propia clave de API, una pasarela compatible con OpenAI o un modelo local, con un interruptor para cada uno de sus modelos |
-| [Usar una suscripción de IA](../using/model-subscriptions.md) | Inicia sesión con ChatGPT Plus o Pro, o con SuperGrok o X Premium, usa sus modelos y vigila sus límites de uso |
+| [Usar una suscripción de IA](../using/model-subscriptions.md) | Inicia sesión con ChatGPT Plus o Pro, con SuperGrok o X Premium, o con Claude Pro o Max a través de Claude Code, usa sus modelos y vigila sus límites de uso |
 
 ## Tus cuentas
 

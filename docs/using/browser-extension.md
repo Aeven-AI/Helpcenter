@@ -43,11 +43,11 @@ The browser also shows its own bar saying that Æven started debugging it. That 
 
 If Æven needs your browser and the extension is not there, a window titled **Let Æven use your browser** opens:
 
-- **Add to Chrome** (Edge, Brave and others show their own name) opens the Chrome Web Store. Add the extension and come back to the tab: Æven notices it by itself and carries on, without reloading the page.
-- **Open in Æven Desktop** continues the conversation in the desktop app, which has its own browser beside the conversation. If nothing opens, **Download Æven Desktop**.
+- **Add to Chrome** (Edge, Brave and others show their own name) opens the Chrome Web Store. Add the extension and come back to the tab; meanwhile the window says **Waiting for the extension… Come back to this tab once it is added.** Æven notices it by itself and carries on, without reloading the page.
+- **Open in Æven Desktop** continues the conversation in the desktop app, which has its own browser beside the conversation. If nothing opens, the window says **Nothing opened? Download Æven Desktop first.** and **Download Æven Desktop** gets it.
 - Closing the window lets Æven finish without your browser.
 
-If adding the extension took longer than Æven waited, the window says **Æven stopped waiting**; once the extension is added, **Aeven can use your browser** offers **Continue**, which tells Æven to pick the task up again.
+If adding the extension took longer than Æven waited, the window says **Æven stopped waiting**; once the extension is added, **Aeven can use your browser** offers **Continue**, which sends *I added the Aeven extension. Please continue.* so Æven picks the task up again.
 
 Safari, Firefox and phone browsers cannot run the extension and show **This browser can’t run the Aeven extension**. Open Æven Web in Chrome, Edge or Brave on a computer, or use the desktop app.
 

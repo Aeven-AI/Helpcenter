@@ -10,7 +10,7 @@ Any answer Æven gives can become a public link: send it in a chat, a mail, or a
 ## Create a link
 
 1. In the row of actions under the answer, choose **Share**.
-2. The **Share message** dialog opens with a **link preview**: the card the link shows in WhatsApp, iMessage, Slack, and other apps. It takes a moment to appear.
+2. The **Share message** dialog opens with a **link preview**: the card the link shows in WhatsApp, iMessage, Slack, and other apps. It takes a moment to appear. Below it the dialog reminds you: **Anyone with the link can view this response. Your name and the rest of the chat stay private. Creating it again updates the same link.**
 3. Choose **Create link**. A spinner turns in the button while the link is made, then the link is copied, ready to paste. On a phone or tablet, your device's share sheet opens instead.
 
 The link then appears in the dialog, and the button becomes **Copy link** if you want it again.
@@ -32,11 +32,11 @@ When a turn takes several steps, the link carries the final answer, the same tex
 
 ## Manage your links
 
-Choose **Manage** in the share dialog. **Created links** lists every link your account made, newest first; scroll to load older ones.
+Choose **Manage** in the share dialog. **Created links** lists every link your account made, newest first; scroll to load older ones. Before your first link it says **You haven’t created any links yet.**
 
 - **Open** a link with the arrow mark beside it, to see the page as others see it.
 - **Delete** one link with the bin beside it. It stops working at once, and anyone who opens it is told it no longer exists.
-- **Delete all links** removes every link after you confirm. This cannot be undone.
+- **Delete all links** asks **Delete all links?**: **Every link will stop working, and anyone who opens one will see that it no longer exists. This can’t be undone.**
 
 Your links belong to your Æven account, not to a device: the list is the same in the desktop app and on [chat.aeven.io](https://chat.aeven.io).
 
@@ -57,6 +57,9 @@ The dialog says why, under the preview:
 | This response is too large to share. | Share a shorter answer, or ask Æven for a shorter version |
 | You’ve reached the limit of links. Delete some first. | Delete links you no longer need in **Manage** |
 | Aeven can’t be reached right now. Try again shortly. | Check your connection and try again in a moment |
+| This message can’t be shared yet. | The answer is not finished, or has no text to share. Wait until it is done |
+| This conversation could not be found. | The conversation is no longer there, for example because it was deleted |
+| This link no longer exists. | In **Manage**: the link was already deleted, for example from another device |
 
 ## Related
 

@@ -21,7 +21,7 @@ El aspecto de Æven se elige en **Ajustes → General**: la fila **Idioma** arri
 
 ## Tamaño de fuente
 
-**Tamaño de fuente** cambia el tamaño del texto en toda la interfaz, no solo en la conversación. El número es el tamaño del texto normal, de 12 a 24; 16 es el predeterminado. Pasa el puntero por el número y usa las flechas que aparecen a su lado para subir o bajar un paso.
+**Tamaño de fuente** (*Afecta a toda la interfaz*) cambia el tamaño del texto en todo Æven, no solo en la conversación. El número es el tamaño del texto normal, de 12 a 24; 16 es el predeterminado. Pasa el puntero por el número y usa las flechas que aparecen a su lado para subir o bajar un paso.
 
 En la aplicación de escritorio, **View → Zoom In** y **Zoom Out** escalan toda la ventana, imágenes incluidas. [La aplicación de escritorio](desktop-app.md#menús)
 
