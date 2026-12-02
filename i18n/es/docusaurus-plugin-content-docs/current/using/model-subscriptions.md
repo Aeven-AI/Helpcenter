@@ -66,6 +66,10 @@ Abre la tarjeta y elige **Cerrar sesión**. Una ventana pregunta **¿Cerrar sesi
 
 La tarjeta **Claude** no llama a Claude directamente. Una conversación con uno de sus modelos ejecuta Claude Code, el agente de programación de Anthropic, en tu computadora, con la sesión de tu cuenta de Claude, así que lo que usas cuenta contra tu plan de Claude. Solo está en la aplicación de escritorio; Æven Web no tiene la tarjeta Claude.
 
+:::note
+La suscripción de Claude solo funciona en local, en la aplicación de escritorio de tu propia computadora. La versión alojada en chat.aeven.io no la ofrece.
+:::
+
 ### Iniciar sesión en Claude
 
 Abre la tarjeta **Claude** —*Suscripción Claude Pro o Max, a través de Claude Code*— y elige **Iniciar sesión**: *Inicia sesión con tu cuenta de Claude para chatear con los modelos de Claude Code. La página de inicio de sesión se abre en tu navegador.* Termina en la página de Claude (*Termina de iniciar sesión en la página de Claude que se abrió en tu navegador.*); **Cancelar el inicio de sesión** detiene el intento. Con la sesión iniciada, la tarjeta dice **Sesión iniciada como …** con tu correo de Claude.

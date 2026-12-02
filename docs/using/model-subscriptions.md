@@ -66,6 +66,10 @@ Open the card and choose **Sign out**. A window asks **Sign out of …?** with t
 
 The **Claude** card does not call Claude directly. A conversation on one of its models runs Claude Code, Anthropic's coding agent, on your computer, signed in with your Claude account, so what you use counts against your Claude plan. It is only in the desktop app; Æven Web has no Claude card.
 
+:::note
+The Claude subscription works only locally, in the desktop app on your own computer. The hosted version at chat.aeven.io does not offer it.
+:::
+
 ### Sign in to Claude
 
 Open the **Claude** card — *Claude Pro or Max subscription, through Claude Code* — and choose **Sign in**: *Sign in with your Claude account to chat with Claude Code models. The sign-in page opens in your browser.* Finish on the Claude page (*Finish signing in on the Claude page that opened in your browser.*); **Cancel sign-in** stops the attempt. Once signed in, the card says **Signed in as …** with your Claude email.
