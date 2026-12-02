@@ -8,12 +8,12 @@
 #
 #   ./scripts/deploy.sh
 #
-# The key defaults to the OCI console pair in the aeven checkout; override with
+# The key defaults to the AWS key for pink in the aeven checkout; override with
 # AEVEN_KEY=/path/to/key ./scripts/deploy.sh
 
 set -euo pipefail
 
-KEY="${AEVEN_KEY:-$HOME/Projects/Nodejs/Aeven/aeven/keys/oci/aeven_console_pair}"
+KEY="${AEVEN_KEY:-$HOME/Projects/Nodejs/Aeven/aeven/keys/aws/aeven-aws-pink.pem}"
 HOST="${AEVEN_HOST:-ubuntu@pink.aeven.io}"
 REMOTE="/datadrive/apps/helpcenter/build"
 
@@ -28,7 +28,9 @@ echo "Building"
 pnpm build
 
 echo "Copying build/ to ${HOST}:${REMOTE}"
-rsync -az --delete \
+# Old hashed bundles stay on the box: Cloudflare keeps page HTML for an hour, and a page
+# cached before this deploy still asks for the bundles it was built with.
+rsync -az --delete --filter='P /*/assets/**' \
   -e "ssh -i $KEY -o BatchMode=yes -o ConnectTimeout=15" \
   build/ "${HOST}:${REMOTE}/"
 
