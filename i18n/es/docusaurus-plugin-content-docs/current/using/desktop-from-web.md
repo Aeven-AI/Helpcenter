@@ -1,20 +1,23 @@
 ---
 title: Tu escritorio desde Æven Web
-description: Deja abierta la aplicación de escritorio y una conversación en chat.aeven.io se ejecuta en tu computadora —sus archivos, aplicaciones y control del equipo— y elige qué escritorio cuando tienes más de uno.
+description: Una conversación en chat.aeven.io se ejecuta en Æven Cloud. Envíala a tu escritorio para usar sus archivos, aplicaciones y control del equipo, y elige qué escritorio cuando tienes más de uno.
 ---
 
 # Tu escritorio desde Æven Web
 
-[chat.aeven.io](https://chat.aeven.io) trabaja en nuestros servidores, en un entorno aislado. Deja la aplicación de escritorio de Æven abierta y con la sesión iniciada, y una conversación que escribes en la web se ejecuta en tu computadora: Æven puede usar tus carpetas, tus aplicaciones y el uso del equipo, desde cualquier navegador, también el del teléfono. No hay nada que configurar. Es lo que también significa la Æ de Æven: **Almost Everywhere** (casi en todas partes).
+[chat.aeven.io](https://chat.aeven.io) trabaja en nuestros servidores, en Æven Cloud: un entorno aislado solo tuyo que guarda los archivos en la carpeta de tu cuenta y puede descargar de sitios web públicos. Cuando una conversación necesita tu propia computadora —tus carpetas, tus aplicaciones, el uso del equipo—, envíala a tu escritorio: deja la aplicación de escritorio de Æven abierta y con la sesión iniciada, y elige el escritorio en **Opciones → Elegir escritorio**. Funciona desde cualquier navegador, también el del teléfono. Es lo que también significa la Æ de Æven: **Almost Everywhere** (casi en todas partes).
 
 ## Dónde se ejecuta cada cosa
 
 | Situación | Dónde responde Æven |
 | --- | --- |
-| Una conversación nueva, con uno de tus escritorios encendido | El escritorio que usaste más recientemente |
-| Una conversación que se ejecutó por última vez en un escritorio encendido | Ese escritorio |
-| Ningún escritorio está encendido | Æven Cloud, el entorno aislado en nuestros servidores |
-| El escritorio no recoge el mensaje en unos diez segundos | Æven Cloud, para que nunca esperes en vano |
+| Una conversación que escribes en la web | Æven Cloud, también con tu escritorio encendido |
+| Elegiste un escritorio para ella en **Elegir escritorio** y ese escritorio está encendido | Ese escritorio |
+| Usa un modelo de Claude o GitHub Copilot, que solo ofrece tu escritorio | El escritorio que ofrece el modelo, mientras esté encendido |
+| El escritorio elegido no recoge el mensaje en unos diez segundos | Æven Cloud, para que nunca esperes en vano |
+| El escritorio elegido está apagado | Æven Cloud |
+
+Cambia una conversación de Claude o Copilot a un modelo que ofrece Æven Cloud, como Codex o DeepSeek, y sus siguientes mensajes vuelven a ejecutarse en Æven Cloud. Si el escritorio que ofrece un modelo de Claude o Copilot está apagado, al enviar se indica que ese escritorio está desconectado en lugar de esperar.
 
 La respuesta aparece en la página web mientras se escribe, igual que en el escritorio. Los archivos que hace Æven se quedan en la computadora que los hizo.
 
@@ -56,7 +59,7 @@ La ventana da un solo motivo:
 
 ## Apagar un escritorio
 
-Cierra la aplicación de escritorio y aparece como desconectada al instante, así que las conversaciones nuevas van directamente a Æven Cloud. Un escritorio que pierde la conexión, o un portátil que entra en reposo, aparece como desconectado en unos dos minutos y medio. Una versión antigua de la aplicación de escritorio no informa de que está encendida y siempre aparece como desconectada; actualízala para poder elegirla.
+Cierra la aplicación de escritorio y aparece como desconectada al instante, así que las conversaciones que le enviaste pasan a ejecutarse en Æven Cloud enseguida. Un escritorio que pierde la conexión, o un portátil que entra en reposo, aparece como desconectado en unos dos minutos y medio. Una versión antigua de la aplicación de escritorio no informa de que está encendida y siempre aparece como desconectada; actualízala para poder elegirla.
 
 ## Escritorios en la misma red
 

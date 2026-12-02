@@ -1,20 +1,23 @@
 ---
 title: Your desktop from Æven Web
-description: Keep the desktop app open and a conversation on chat.aeven.io runs on your computer — its files, apps and computer use — and choose which desktop when you have more than one.
+description: A conversation on chat.aeven.io runs in Æven Cloud. Send it to your desktop for its files, apps and computer use, and choose which desktop when you have more than one.
 ---
 
 # Your desktop from Æven Web
 
-[chat.aeven.io](https://chat.aeven.io) works on our servers, in a sandbox. Keep the Æven desktop app open and signed in, and a conversation you type on the web runs on your computer instead: Æven can use your folders, your apps and computer use, from any browser, a phone included. There is nothing to set up. It is what the Æ in Æven also stands for: **Almost Everywhere**.
+[chat.aeven.io](https://chat.aeven.io) works on our servers, in Æven Cloud: a sandbox of your own that keeps files in your account folder and can download from public websites. When a conversation needs your own computer — your folders, your apps, computer use — send it to your desktop: keep the Æven desktop app open and signed in, and choose the desktop under **Options → Choose desktop**. That works from any browser, a phone included. It is what the Æ in Æven also stands for: **Almost Everywhere**.
 
 ## What runs where
 
 | Situation | Where Æven answers |
 | --- | --- |
-| A new conversation, and a desktop of yours is on | The desktop you used most recently |
-| A conversation that last ran on a desktop that is on | That desktop |
-| No desktop is on | Æven Cloud, the sandbox on our servers |
-| The desktop does not take the message within about ten seconds | Æven Cloud, so you never wait for nothing |
+| A conversation you type on the web | Æven Cloud, also while your desktop is on |
+| You chose a desktop for it under **Choose desktop**, and that desktop is on | That desktop |
+| It uses a Claude or GitHub Copilot model, which only your desktop serves | The desktop that serves the model, while it is on |
+| The chosen desktop does not take the message within about ten seconds | Æven Cloud, so you never wait for nothing |
+| The chosen desktop is off | Æven Cloud |
+
+Switch a Claude or Copilot conversation to a model Æven Cloud serves, such as Codex or DeepSeek, and its next messages run in Æven Cloud again. If the desktop that serves a Claude or Copilot model is off, sending says that desktop is offline instead of waiting.
 
 The answer appears in the web page as it is written, the same as on the desktop. Files Æven makes stay on the computer that made them.
 
@@ -56,7 +59,7 @@ The window gives one reason:
 
 ## Turning a desktop off
 
-Quit the desktop app and it shows as offline at once, so new conversations go to Æven Cloud straight away. A desktop that loses its connection, or a laptop that goes to sleep, shows as offline within about two and a half minutes. An older version of the desktop app does not report that it is on and always shows as offline; update it to choose it.
+Quit the desktop app and it shows as offline at once, so conversations you sent to it run in Æven Cloud straight away. A desktop that loses its connection, or a laptop that goes to sleep, shows as offline within about two and a half minutes. An older version of the desktop app does not report that it is on and always shows as offline; update it to choose it.
 
 ## Desktops on the same network
 

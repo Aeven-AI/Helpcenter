@@ -25,7 +25,7 @@ The first launch takes a few seconds while Æven starts its local service. If th
 
 Æven also runs in a browser at [chat.aeven.io](https://chat.aeven.io), with nothing to install. Sign in with the same account and your conversations, memory and settings are there. It is the quick way in, but it does less than the desktop app; for serious work, install the app.
 
-On Æven Web the assistant works on our servers instead of your computer: it keeps files in your account folder (up to 5 GB), runs commands in an isolated sandbox that can reach the internet, and works in your own browser through the [Æven extension](/docs/using/browser-extension). It cannot open folders, terminals or programs on your computer; use the desktop app for that. While the desktop app is open, a conversation on the web [runs on your computer](/docs/using/desktop-from-web) and can use them. [Privacy Policy](/docs/privacy) says what Æven Web stores.
+On Æven Web the assistant works on our servers instead of your computer: it keeps files in your account folder (up to 5 GB), runs commands in an isolated sandbox that can download from public websites, and works in your own browser through the [Æven extension](/docs/using/browser-extension). It cannot open folders, terminals or programs on your computer; use the desktop app for that. While the desktop app is open, you can [send a conversation on the web to your computer](/docs/using/desktop-from-web) so it can use them. [Privacy Policy](/docs/privacy) says what Æven Web stores.
 
 | | Desktop app | Æven Web |
 | --- | --- | --- |

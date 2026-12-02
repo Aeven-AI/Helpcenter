@@ -130,7 +130,7 @@ Inicia sesión en otra computadora o en [chat.aeven.io](https://chat.aeven.io) y
 
 | Capacidad | Qué te da |
 | --- | --- |
-| [Elegir el escritorio](../using/desktop-from-web.md) | Una conversación se queda en el dispositivo que trabajó en ella por última vez, con sus archivos y tareas en marcha; **Opciones → Elegir escritorio** la mueve |
+| [Elegir el escritorio](../using/desktop-from-web.md) | Una conversación en la web se ejecuta en Æven Cloud; **Opciones → Elegir escritorio** la envía a tu escritorio, con sus archivos y aplicaciones |
 | [Continuar en la aplicación de escritorio](../using/desktop-from-web.md#when-something-needs-the-desktop-app) | Cuando Æven Web necesita tu computadora, un clic abre la misma conversación en la aplicación de escritorio |
 | [Los archivos del espacio de trabajo en todas tus computadoras](../using/workspace-sync.md) | Las carpetas y los proyectos Git te siguen a tus otras computadoras, con una comparación cuando un archivo cambió en dos de ellas |
 | [Control de la sincronización](../account/sync.md) | Mira cuánto ha avanzado la sincronización, consulta la lista de tus dispositivos o deja una computadora al margen |
@@ -156,7 +156,7 @@ Inicia sesión en otra computadora o en [chat.aeven.io](https://chat.aeven.io) y
 
 ## ¿Escritorio o Web? {#desktop-or-web}
 
-Æven Web es la entrada rápida: no hay nada que instalar y tus conversaciones y tu memoria ya están ahí. Trabaja en nuestros servidores, en un entorno aislado con sus propios archivos, y trabaja en tu propio navegador a través de la extensión. Por sí sola no puede tocar tu computadora: ni tus carpetas, ni terminal, ni aplicaciones, ni teléfonos o simuladores, ni navegador junto a la conversación. Pero si dejas abierta la aplicación de escritorio, una conversación en la web se ejecuta en tu computadora con todo eso. [Tu escritorio desde Æven Web](../using/desktop-from-web.md)
+Æven Web es la entrada rápida: no hay nada que instalar y tus conversaciones y tu memoria ya están ahí. Trabaja en nuestros servidores, en un entorno aislado con sus propios archivos, y trabaja en tu propio navegador a través de la extensión. Por sí sola no puede tocar tu computadora: ni tus carpetas, ni terminal, ni aplicaciones, ni teléfonos o simuladores, ni navegador junto a la conversación. Pero si dejas abierta la aplicación de escritorio, puedes enviar una conversación de la web a tu computadora, con todo eso. [Tu escritorio desde Æven Web](../using/desktop-from-web.md)
 
 Para el trabajo serio, usa la aplicación de escritorio. [Instala Æven](../getting-started/install-and-sign-in.md)
 
