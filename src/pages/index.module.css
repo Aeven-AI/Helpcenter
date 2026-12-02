@@ -49,42 +49,61 @@
   max-width: 30rem;
 }
 
+/* The hero's search: the plugin's own field, drawn as the page's 52px capsule. Its results
+   hang under it at the field's width rather than the header's. The plugin collapses any
+   unfocused field to 2rem below 576px, which the width here outranks. */
 .search {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+  position: relative;
   width: 100%;
   max-width: 440px;
-  height: 52px;
-  padding: 0 12px 0 18px;
-  border: none;
-  border-radius: 26px;
-  background: var(--aeven-surface);
-  color: var(--aeven-ink-faint);
-  font: var(--aeven-font-body);
-  cursor: text;
   text-align: left;
-  transition: background-color var(--aeven-duration-fast) var(--aeven-ease);
 }
 
-.search:hover {
-  background: var(--aeven-surface);
+.search :global(.navbar__search) {
+  margin: 0;
 }
 
-.search:focus-visible {
+.search :global(.navbar__search-input),
+.search :global(.navbar__search-input:not(:focus)) {
+  width: 100%;
+  height: 52px;
+  padding: 0 52px 0 48px;
+  border-radius: 26px;
+  font: var(--aeven-font-body);
+  font-size: 1rem;
+}
+
+.search :global(.navbar__search-input:focus-visible) {
   outline: 2px solid var(--aeven-ink);
   outline-offset: 2px;
 }
 
-.searchLabel {
-  flex: 1;
-  font: var(--aeven-font-body);
-  color: var(--aeven-ink-faint);
+.search [class*='searchBar_'] {
+  display: block !important;
+  width: 100%;
 }
 
-.searchHint {
-  font: var(--aeven-font-small);
+.search [class*='searchIcon'] {
   color: var(--aeven-ink-faint);
+  left: 18px;
+  width: 18px;
+  height: 18px;
+}
+
+.search [class*='searchHintContainer'] {
+  right: 18px;
+}
+
+.search [class*='searchBarLoadingRing'] {
+  left: 16px;
+  top: 14px;
+}
+
+.search [class*='dropdownMenu'] {
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
 }
 
 .sections {
@@ -122,6 +141,12 @@
   padding: 28px 24px 18px;
   display: flex;
   flex-direction: column;
+}
+
+@media (max-width: 576px) {
+  .card {
+    padding: 24px 16px 16px;
+  }
 }
 
 .cardTitle {

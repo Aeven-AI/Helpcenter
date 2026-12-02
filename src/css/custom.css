@@ -19,6 +19,10 @@ html {
   /* Infima draws the navigation/content divider from this token; the site
      separates by fill instead, so the token resolves to nothing. */
   --ifm-toc-border-color: transparent;
+  /* The window keeps the scrollbar's lane whether the page scrolls or not, so moving between
+     a short page and a long one, or opening the mobile drawer (which locks scrolling), never
+     shifts the layout sideways. */
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -86,6 +90,27 @@ a:hover {
 
 .navbar__inner {
   align-items: center;
+}
+
+/* Content scrolling up under the header fades into it rather than meeting a hard edge: a
+   short gradient in the header's own fill hangs under the bar. It never takes a click. */
+.navbar::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 24px;
+  background: linear-gradient(to bottom, var(--aeven-well), transparent);
+  pointer-events: none;
+}
+
+/* Beside the left rail the fade starts where the content column does, so the rail's first
+   row is never washed out. */
+@media (min-width: 997px) {
+  html.docs-wrapper .navbar::after {
+    left: var(--doc-sidebar-width);
+  }
 }
 
 .navbar__brand {
@@ -198,13 +223,242 @@ a:hover {
 
 .navbar__toggle,
 .navbar__items--right .clean-btn {
-  color: var(--aeven-ink-muted);
+  color: var(--aeven-ink);
   border-radius: var(--aeven-radius-compact);
 }
 
+/* Header icons are full ink at rest and on hover; their fill never changes. */
 .navbar__items--right .clean-btn:hover {
   color: var(--aeven-ink);
-  background: var(--aeven-hover);
+  background: transparent;
+}
+
+/* The drawer and its backdrop sit above everything the header draws: the search field is
+   positioned (and its icon raised), so without a stacking order of their own they paint
+   over the drawer they belong under. */
+.navbar-sidebar__backdrop {
+  z-index: 10;
+}
+
+.navbar-sidebar {
+  z-index: 11;
+}
+
+/* The drawer reads like the left rail: no rule under its header (the site separates by fill
+   alone), its edge at the page inset, and rows a thumb can hit — 44px capsules in body text. */
+.navbar-sidebar__brand {
+  height: 60px;
+  padding: 0 var(--aeven-page-inset);
+  box-shadow: none;
+}
+
+/* The drawer's close button is the header's icon button: 32px, in full ink with no fill on
+   hover. Its X is drawn at 14px — the width the menu toggle's lines span — with
+   the same stroke weight, and the 9px of air inside the button is taken back so the X ends on
+   the page inset. */
+.navbar-sidebar__close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-right: -9px;
+  color: var(--aeven-ink);
+  transition: color var(--aeven-duration-fast) var(--aeven-ease);
+}
+
+.navbar-sidebar__close:hover {
+  color: var(--aeven-ink);
+  background: transparent;
+}
+
+.navbar-sidebar__close svg {
+  width: 14px;
+  height: 14px;
+}
+
+.navbar-sidebar__close svg g {
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+
+.navbar-sidebar__items .menu {
+  padding: 8px calc(var(--aeven-page-inset) - 12px) 40px;
+}
+
+/* The drawer scrolls without a visible bar, like the left rail: touch, wheel and keyboard
+   all still scroll it; only the drawing is gone. */
+.navbar-sidebar,
+.navbar-sidebar__items,
+.navbar-sidebar__item {
+  scrollbar-width: none;
+}
+
+.navbar-sidebar::-webkit-scrollbar,
+.navbar-sidebar__items::-webkit-scrollbar,
+.navbar-sidebar__item::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.navbar-sidebar .menu__link {
+  height: 44px;
+  border-radius: 22px;
+  font: var(--aeven-font-body);
+}
+
+.navbar-sidebar__back {
+  width: 100%;
+  height: 44px;
+  margin: 0 0 8px;
+  padding: 0 12px;
+  border-radius: 22px;
+  font: var(--aeven-font-body);
+}
+
+.navbar-sidebar .menu__list-item + .menu__list-item {
+  margin-top: 2px;
+}
+
+/* ------------------------------------------------------- mobile header --- */
+
+/* Below 996px the header is the menu toggle, the mark, a search icon and the globe. The
+   text links live in the drawer: `.navbar__link` above sets a display of its own, which
+   would otherwise outrank Infima's mobile hide. */
+@media (max-width: 996px) {
+  .navbar__inner .navbar__items > .navbar__link {
+    display: none;
+  }
+
+  /* The bar opens with the menu toggle alone; the mark lives in the drawer's own header. The
+     toggle is the other icons' 32px button with a 20px mark, its left edge on the page inset
+     (the 6px of air inside the button is taken back so the lines align with the content). */
+  .navbar__inner .navbar__brand {
+    display: none;
+  }
+
+  .navbar__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    margin: 0 0 0 -6px;
+  }
+
+  .navbar__toggle svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .navbar__toggle:hover {
+    color: var(--aeven-ink);
+  }
+
+  /* Pulled out by the 6px of air inside its button, so the globe's mark ends on the page
+     inset the way the menu toggle's starts on it. */
+  .navbar__items--right > .navbar__item[data-language-switcher] {
+    display: flex;
+    margin: 0 -6px 0 4px;
+    padding: 0;
+  }
+
+  /* The theme pins the search to the bar's right edge on mobile, on top of the globe; here it
+     takes its place in the row, before the globe. */
+  .navbar__items--right > [class*='navbarSearchContainer'] {
+    position: static;
+    order: -1;
+  }
+
+  .navbar .navbar__search {
+    margin-left: 0;
+  }
+
+  /* At rest the search is a 32px icon button, the globe's size and shape exactly. The extra
+     class outranks the plugin's own 2rem width for an unfocused field. */
+  .navbar .navbar__search .navbar__search-input {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: transparent;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: none;
+  }
+
+  .navbar .navbar__search-input::placeholder {
+    color: transparent;
+  }
+
+  /* The icon is full ink at rest; the fill never changes. */
+  .navbar .navbar__search .navbar__search-input:hover {
+    background: transparent;
+  }
+
+  .navbar .navbar__search [class*='searchIcon'] {
+    left: 8px;
+    color: var(--aeven-ink);
+    transition: color var(--aeven-duration-fast) var(--aeven-ease);
+  }
+
+  .navbar .navbar__search:hover [class*='searchIcon'] {
+    color: var(--aeven-ink);
+  }
+
+  .navbar .navbar__search [class*='searchHintContainer'],
+  .navbar .navbar__search [class*='searchClearButton'] {
+    display: none;
+  }
+
+  /* Tapped, the field opens across the whole bar, over the mark and the toggle, and the
+     results hang under it at the same width. 16px text keeps iOS from zooming in. */
+  .navbar .navbar__search:focus-within {
+    position: absolute;
+    top: 11px;
+    left: var(--aeven-page-inset);
+    right: var(--aeven-page-inset);
+    z-index: 5;
+  }
+
+  .navbar .navbar__search:focus-within [class*='searchBar_'] {
+    display: block !important;
+    width: 100%;
+  }
+
+  .navbar .navbar__search:focus-within .navbar__search-input {
+    outline: none;
+    width: 100%;
+    height: 38px;
+    border-radius: 18px;
+    padding: 0 16px 0 38px;
+    background: var(--aeven-surface);
+    color: var(--aeven-ink);
+    cursor: text;
+  }
+
+  .navbar .navbar__search:focus-within .navbar__search-input::placeholder {
+    color: var(--aeven-ink-faint);
+  }
+
+  .navbar .navbar__search:focus-within [class*='searchIcon'] {
+    left: 13px;
+    color: var(--aeven-ink-faint);
+  }
+
+  .navbar .navbar__search [class*='dropdownMenu'] {
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
+
+/* On a wide screen the homepage's search is the hero field, so the header's goes there. A
+   phone keeps the header's search icon too, reachable without scrolling back up. */
+@media (min-width: 997px) {
+  html:has([data-hero-search]) .navbar .navbar__search {
+    display: none;
+  }
 }
 
 /* --------------------------------------------------------- app layout --- */
@@ -242,6 +496,13 @@ a:hover {
 }
 
 @media (max-width: 996px) {
+  /* Infima's row gutter pulls the pane back over the page inset; on a phone that leaves it
+     touching the window's edges. */
+  [class*='docMainContainer'] > .container > .row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
   [class*='docItemContainer'] {
     padding: 28px 24px;
     border-radius: var(--aeven-radius-content);
@@ -252,7 +513,7 @@ a:hover {
 
 @media (max-width: 576px) {
   [class*='docItemContainer'] {
-    padding: 24px 18px;
+    padding: 24px 16px;
     border-radius: var(--aeven-radius-content);
   }
 }
@@ -299,16 +560,23 @@ a:hover {
   color: var(--aeven-ink);
 }
 
+/* The page you are on reads in full ink at the same weight as its neighbours, so the row
+   never changes width or wraps when it becomes current. */
 .menu__link--active:not(.menu__link--sublist) {
   background: var(--aeven-surface);
   color: var(--aeven-ink);
-  font-weight: 500;
   border-radius: 18px;
   box-shadow: none;
 }
 
+/* Infima draws the chevron at 32px inside a 20px box; beside 12px section labels it reads
+   as a second heading. Here the drawing is scaled to 20px (its glyph about 8px) in a 16px box. */
 .menu__link--sublist-caret::after,
 .menu__caret::before {
+  width: 16px;
+  min-width: 16px;
+  height: 16px;
+  background-size: 20px 20px;
   opacity: 0.45;
 }
 
@@ -649,9 +917,72 @@ pre.prism-code {
   background: transparent;
 }
 
-[class*='tocCollapsible'] {
-  font: var(--aeven-font-small);
+/* The page's contents on a narrow screen: a pill that opens into one rounded card, the button
+   at its top and the headings under it on the same fill. The class is doubled to outrank the theme's own module rule, which
+   loads after this sheet. */
+.theme-doc-toc-mobile.theme-doc-toc-mobile {
+  margin: 0 0 24px;
   border: none;
+  border-radius: 22px;
+  background: var(--aeven-well);
+  font: var(--aeven-font-small);
+  overflow: hidden;
+  transition: border-radius var(--aeven-duration-fast) var(--aeven-ease);
+}
+
+.theme-doc-toc-mobile.theme-doc-toc-mobile[class*='tocCollapsibleExpanded'] {
+  border-radius: var(--aeven-radius-content);
+}
+
+.theme-doc-toc-mobile.theme-doc-toc-mobile > button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 22px;
+  color: var(--aeven-ink);
+  font: var(--aeven-font-small-strong);
+  outline: none;
+}
+
+.theme-doc-toc-mobile.theme-doc-toc-mobile > button:hover {
+  background: var(--aeven-hover);
+}
+
+.theme-doc-toc-mobile.theme-doc-toc-mobile > button:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--aeven-ink);
+}
+
+.theme-doc-toc-mobile.theme-doc-toc-mobile > button::after {
+  width: 16px;
+  height: 16px;
+  background-size: 16px;
+  opacity: 0.5;
+}
+
+/* The button already names the list, so the heading the desktop column draws is dropped. */
+.theme-doc-toc-mobile.theme-doc-toc-mobile .table-of-contents {
+  margin: 0;
+  padding: 0 18px 14px;
+  border: none;
+}
+
+.theme-doc-toc-mobile.theme-doc-toc-mobile .table-of-contents li {
+  margin: 0;
+}
+
+.theme-doc-toc-mobile.theme-doc-toc-mobile .table-of-contents ul {
+  padding-left: 12px;
+}
+
+.theme-doc-toc-mobile.theme-doc-toc-mobile .table-of-contents::before {
+  content: none;
+}
+
+.theme-doc-toc-mobile.theme-doc-toc-mobile .table-of-contents__link {
+  padding: 8px 0;
 }
 
 /* ----------------------------------------------------------- pagination --- */
@@ -704,6 +1035,13 @@ pre.prism-code {
   --search-local-hit-height: 48px;
   --search-local-highlight-color: var(--aeven-raised);
   --search-local-muted-color: var(--aeven-ink-faint);
+}
+
+/* A result is two lines (title and page); on a phone it gets room for a thumb too. */
+@media (max-width: 996px) {
+  :root {
+    --search-local-hit-height: 60px;
+  }
 }
 
 [data-theme='dark'] {
