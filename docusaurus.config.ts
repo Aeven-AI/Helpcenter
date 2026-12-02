@@ -4,10 +4,6 @@ import {themes as prismThemes} from 'prism-react-renderer'
 
 const baseUrl = '/'
 
-/* The header's language switch: Docusaurus draws the slot as an `html` navbar item, and
-   src/clientModules/languageSwitcher.ts mounts the control into it. */
-const languageSlot = '<div data-language-switcher></div>'
-
 const config: Config = {
   title: 'Help center',
   tagline: 'You bring the idea. Æven finds the way.',
@@ -20,10 +16,13 @@ const config: Config = {
   projectName: 'helpcenter',
 
   /* A visit that names no language lands in the visitor's own language
-     (languageDetection.ts), the header's switch is mounted by languageSwitcher.ts, and the
+     (languageDetection.ts), the header's switch is the `custom-language` navbar item, and the
      site root is written by plugins/root-redirect.js; the root's robots.txt, sitemap index
      and llms.txt by plugins/root-crawl.js. */
   plugins: [
+    /* The typefaces, declared and preloaded in the page head so a reload never flashes the
+       system font. */
+    require.resolve('./plugins/fonts.js'),
     require.resolve('./plugins/root-redirect.js'),
     require.resolve('./plugins/root-crawl.js'),
     /* Per locale: /<locale>/llms.txt (an index of every page), /<locale>/llms-full.txt (every
@@ -46,7 +45,6 @@ const config: Config = {
 
   clientModules: [
     require.resolve('./src/clientModules/languageDetection.ts'),
-    require.resolve('./src/clientModules/languageSwitcher.ts'),
   ],
 
   onBrokenLinks: 'throw',
@@ -153,9 +151,10 @@ const config: Config = {
           label: 'GitHub',
           position: 'right',
         },
+        /* The language switch, rendered with the page so it never pops in after load
+           (src/components/Language/NavbarItem.tsx). */
         {
-          type: 'html',
-          value: languageSlot,
+          type: 'custom-language',
           position: 'right',
         },
       ],

@@ -1,6 +1,7 @@
-import type {ReactNode} from 'react'
+import {useEffect, useRef, type ReactNode} from 'react'
 import Layout from '@theme/Layout'
 import Link from '@docusaurus/Link'
+import SearchBar from '@theme/SearchBar'
 import useBaseUrl from '@docusaurus/useBaseUrl'
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext'
 import {HOME_COPY} from '@site/src/components/HomeCopy'
@@ -33,13 +34,22 @@ function AevenMark({size = 24}: {size?: number}): ReactNode {
   )
 }
 
-function openSearch(): void {
-  const input = document.querySelector<HTMLInputElement>('input.navbar__search-input')
-  if (!input) {
-    return
-  }
-  input.focus()
-  input.click()
+/* The hero's field is the site's own search, not a button that sends focus up to the
+   header: it opens its results right here. The header's field hides on this page
+   (custom.css, `[data-hero-search]`). The plugin draws its placeholder from a theme label,
+   so the hero's own wording is set once it has mounted. */
+function HeroSearch({placeholder}: {placeholder: string}): ReactNode {
+  const container = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    container.current?.querySelector('input')?.setAttribute('placeholder', placeholder)
+  }, [placeholder])
+
+  return (
+    <div className={styles.search} ref={container} data-hero-search="">
+      <SearchBar />
+    </div>
+  )
 }
 
 export default function Home(): ReactNode {
@@ -62,22 +72,7 @@ export default function Home(): ReactNode {
             </div>
             <h1 className={styles.heroTitle}>{copy.heroTitle}</h1>
             <p className={styles.heroTagline}>{copy.heroTagline}</p>
-            <button type="button" className={styles.search} onClick={openSearch}>
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                aria-hidden="true">
-                <circle cx="11" cy="11" r="7" />
-                <path d="m20 20-3.5-3.5" />
-              </svg>
-              <span className={styles.searchLabel}>{copy.searchLabel}</span>
-              <span className={styles.searchHint}>⌘K</span>
-            </button>
+            <HeroSearch placeholder={copy.searchLabel} />
           </div>
         </section>
 

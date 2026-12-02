@@ -10,22 +10,8 @@
  * Change a value here only when the client changes it there.
  */
 
-@font-face {
-  font-family: 'Google Sans Flex';
-  src: url('/fonts/google-sans-flex-latin-wght-normal.woff2') format('woff2');
-  font-weight: 1 1000;
-  font-stretch: 100%;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Google Sans Code';
-  src: url('/fonts/google-sans-code-latin-wght-normal.woff2') format('woff2');
-  font-weight: 300 800;
-  font-style: normal;
-  font-display: swap;
-}
+/* The typefaces are declared in the page head by plugins/fonts.js, so they load with the
+   HTML rather than after this stylesheet. */
 
 :root {
   /* Type. The code stack deliberately has no bare `monospace` tail, matching
@@ -102,6 +88,13 @@
     0 12px 32px 0 rgba(0, 0, 0, 0.08);
   --aeven-elevation-panel: 0 0 0 0.5px var(--aeven-border-4), 0 3px 8px 0 rgba(0, 0, 0, 0.03),
     0 1px 2px 0 rgba(0, 0, 0, 0.02);
+}
+
+/* Small screens keep 16px between the edge of the window and everything on it. */
+@media (max-width: 576px) {
+  :root {
+    --aeven-page-inset: 16px;
+  }
 }
 
 [data-theme='dark'] {

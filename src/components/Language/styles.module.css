@@ -13,8 +13,8 @@
   align-items: center;
 }
 
-/* The globe is the colour-mode toggle's own shape — a 32px transparent disc in muted ink
-   that fills on hover — so the header's two icon controls read as one pair rather than a
+/* The globe is the colour-mode toggle's own shape — a 32px transparent disc in full ink
+   with no fill on hover — so the header's two icon controls read as one pair rather than a
    button beside a disc. The card it opens keeps the app's menu surface. */
 .button {
   display: flex;
@@ -33,7 +33,7 @@
   border-radius: var(--aeven-radius-compact);
 
   background: transparent;
-  color: var(--aeven-ink-muted);
+  color: var(--aeven-ink);
 
   outline: none;
   cursor: pointer;
@@ -50,11 +50,16 @@
   height: 20px;
 }
 
+/* Hover and the open state darken the mark; the fill never changes. Keyboard focus keeps a
+   ring so it can still be found. */
 .button:hover,
 .button:focus-visible,
 .button[aria-expanded='true'] {
   color: var(--aeven-ink);
-  background: var(--aeven-hover);
+}
+
+.button:focus-visible {
+  box-shadow: 0 0 0 2px var(--aeven-ink);
 }
 
 /* The card hangs 17px under the button — the site's 47px measured from its row top, minus

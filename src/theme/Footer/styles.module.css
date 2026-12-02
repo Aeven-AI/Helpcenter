@@ -168,14 +168,22 @@
     flex-wrap: wrap;
   }
 
+  /* Once the columns wrap under the legal block they read from the left, like every other
+     column on a narrow page, and each row of groups keeps its own air. */
   .second {
     width: 100%;
     flex: none;
 
-    grid-template-columns: max-content max-content;
+    grid-template-columns: repeat(3, max-content);
     grid-auto-flow: row;
+    row-gap: 44px;
 
     justify-content: start;
+  }
+
+  .block,
+  .links {
+    align-items: flex-start;
   }
 }
 
@@ -198,15 +206,22 @@
 
   .block {
     align-items: flex-start;
-
-    padding-bottom: 44px;
   }
 
+  /* A phone shows the groups two to a row, so the band stays short. */
   .second {
-    grid-template-columns: max-content;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-auto-flow: row;
+    row-gap: 44px;
+    column-gap: 16px;
+
+    padding-bottom: 44px;
 
     justify-content: start;
+  }
+
+  .title {
+    padding-bottom: 20px;
   }
 
   .links {
