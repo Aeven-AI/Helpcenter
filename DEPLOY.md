@@ -12,7 +12,8 @@
 | Served from | `/datadrive/apps/helpcenter/build` |
 | nginx vhost | `/etc/nginx/sites-available/helpcenter.aeven.io.conf`, copied from `deploy/nginx/` here |
 | Certificate | the `*.aeven.io` Let's Encrypt wildcard, `/etc/ssl/virtualmin/179268677992436/` |
-| Key | `~/Projects/Nodejs/Aeven/aeven/keys/oci/aeven_console_pair` |
+| Key | `~/Projects/Nodejs/Aeven/aeven/keys/aws/aeven-aws-pink.pem` |
+| Edge cache | Cloudflare Cache Rule "help center pages HTML (1 h edge)" on zone `aeven.io` keeps page HTML for an hour; requests that ask for `text/markdown` bypass it |
 
 The script connects by hostname, so a move to another server only needs the `pink.aeven.io` DNS record and the key to follow.
 
@@ -24,6 +25,8 @@ The script connects by hostname, so a move to another server only needs the `pin
 
 It builds locally, rsyncs `build/` over the old build, and checks that the site answers
 200. Override the target with `AEVEN_HOST=…` and the key with `AEVEN_KEY=…`.
+
+The rsync deletes pages the build no longer has but keeps every old file under `/<lang>/assets/`: Cloudflare serves page HTML from its cache for up to an hour after a release, and those pages still load the bundles they were built with. A changed page therefore reaches visitors within the hour; to show it at once, purge its URL in Cloudflare (Caching → Configuration → Custom purge).
 
 The script is the route that works: this Mac reaches `pink.aeven.io` on 22, and the box has
 no GitHub credentials of its own, so building locally and copying avoids handing it a token
@@ -84,8 +87,8 @@ curl -sH 'Accept: text/markdown' https://helpcenter.aeven.io/en/docs/using/memor
 
 ## Two things not to do
 
-- **Do not delete old files by hand.** `rsync --delete` already keeps the directory exactly
-  equal to the build, and hashed bundles under `/assets/` are the only thing a browser
-  mid-session still needs.
+- **Do not delete old files by hand.** `rsync --delete` already keeps the pages equal to the
+  build, and the old hashed bundles under `/<lang>/assets/` are what a browser mid-session or a
+  page from Cloudflare's cache still needs.
 - **Do not point `helpcenter.aeven.io` at a Node process.** The site is static; adding a
   proxy layer only creates something else to keep alive.
