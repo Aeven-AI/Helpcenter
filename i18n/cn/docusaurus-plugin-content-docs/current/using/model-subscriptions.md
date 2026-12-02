@@ -66,6 +66,10 @@ Claude 的 **用量额度** 显示额度是 **已开启** 还是 **已关闭**�
 
 **Claude** 卡片并不直接调用 Claude。用它的模型的对话，会在你的电脑上运行 Anthropic 的编程智能体 Claude Code，用你的 Claude 账号登录，所以用掉的部分算在你的 Claude 套餐里。它只在桌面应用里有；Æven 网页版没有 Claude 卡片。
 
+:::note
+Claude 订阅只能在本地使用，也就是你自己电脑上的桌面应用。chat.aeven.io 上的托管版不提供它。
+:::
+
 ### 登录 Claude
 
 打开 **Claude** 卡片（*Claude Pro 或 Max 订阅，通过 Claude Code 使用*），选 **登录**：*使用你的 Claude 账号登录，即可与 Claude Code 模型对话。登录页面会在浏览器中打开。* 在 Claude 的页面上完成登录（*请在浏览器中打开的 Claude 页面完成登录。*）；**取消登录** 会停止这次尝试。登录之后，卡片会写着 **已登录为 …**，后面是你的 Claude 邮箱。
