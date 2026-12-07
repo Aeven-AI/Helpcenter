@@ -36,7 +36,7 @@ El modelo que respondió aparece en la conversación, así puedes saber cuál pr
 
 Las imágenes y los clips los crean sus propios modelos, que se eligen aparte. En el cuadro de mensaje, abre **Ajustes** (el botón de los controles deslizantes) y elige **Modelo de imagen** o **Modelo de video**; cada uno abre una lista con búsqueda y la elección actual marcada. Escribir **/image-model** o **/video-model** abre las mismas listas.
 
-La lista reúne los modelos de imagen o de video de todos los proveedores y suscripciones que conectaste, menos los que desactivaste para ese proveedor. Tu elección se conserva para las próximas imágenes o clips en todas las conversaciones. [Imágenes y vídeo](./images-and-video.md)
+La lista reúne los modelos de imagen o de video de todos los proveedores y suscripciones que conectaste, menos los que desactivaste para ese proveedor. Tu elección se conserva para las próximas imágenes o clips en todas las conversaciones. Hasta que elijas, las imágenes se hacen con **Aeven Image Flash**. Æven se queda con tu elección y usa otro modelo para una sola imagen solo cuando lo nombras en tu mensaje, por ejemplo *"haz esta con Aeven Image Pro"*. [Imágenes y vídeo](./images-and-video.md)
 
 ## Añadir más modelos
 

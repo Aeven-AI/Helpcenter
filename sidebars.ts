@@ -57,6 +57,7 @@ const sidebars: SidebarsConfig = {
       'using/motion-films',
       'using/slides',
       'using/resumes',
+      'using/web-apps',
       'using/share-a-response',
     ]),
     group('Models, memory and skills', [
