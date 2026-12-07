@@ -62,7 +62,7 @@ Un archivo se abre en lugar del árbol, o a su lado cuando la barra es lo bastan
 | Páginas web (HTML) | Como la página en funcionamiento, o como su código fuente |
 | Películas Motion | Como la película. Una película que no se puede reproducir aquí dice **Esta animación no está disponible en este dispositivo.** [Películas Motion](./motion-films.md) |
 
-Una página web tiene un campo de ruta en lugar de la ruta de la carpeta: escribe otra página del mismo sitio y pulsa Intro para ir a ella, o sigue los propios enlaces de la página. **Mostrar el código fuente** y **Mostrar la página renderizada** alternan entre el código y la página.
+Una página web tiene un campo de ruta en lugar de la ruta de la carpeta: escribe otra página del mismo sitio y pulsa Intro para ir a ella, o sigue los propios enlaces de la página. **Mostrar el código fuente** y **Mostrar la página renderizada** alternan entre el código y la página. Un sitio o una aplicación que Æven construyó tiene **Publicar** arriba, para ponerlo en línea en una dirección propia. [Sitios web y aplicaciones web](./web-apps.md#publish-it)
 
 Los PDF, Word, Excel, PowerPoint y otros documentos necesitan su propia aplicación: en la app de escritorio se abren en ella y en Æven Web se descargan. Un archivo que no se puede mostrar en el panel dice por qué, por ejemplo **No es un archivo de texto, no se puede previsualizar**, **Fuera de este espacio de trabajo**, o **No disponible:** con un motivo. Una imagen dentro de un archivo Markdown que no se puede mostrar dice **Imagen no mostrada**.
 
@@ -128,5 +128,6 @@ Un archivo de tu carpeta de Æven, como una aplicación o una página que Æven 
 ## Relacionado
 
 - [La barra lateral derecha](./right-sidebar.md)
+- [Sitios web y aplicaciones web](./web-apps.md)
 - [Dónde queda tu trabajo](./where-your-work-lands.md)
 - [Elegir una carpeta](./choose-a-folder.md)

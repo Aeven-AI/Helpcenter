@@ -36,7 +36,7 @@ The model that answered is named in the conversation, so you can tell which one 
 
 Pictures and clips are made by their own models, chosen separately. In the message box, open **Settings** (the sliders button) and choose **Image model** or **Video model**; each opens a searchable list with the current choice marked. Typing **/image-model** or **/video-model** opens the same lists.
 
-The list holds the image or video models of every provider and subscription you have connected, minus the ones you switched off for that provider. Your choice is kept for the next images or clips in every conversation. [Images and video](/docs/using/images-and-video)
+The list holds the image or video models of every provider and subscription you have connected, minus the ones you switched off for that provider. Your choice is kept for the next images or clips in every conversation. Until you choose, pictures are made with **Aeven Image Flash**. Æven sticks to your choice and uses another model for one picture only when you name it in your message, such as *"make this one with Aeven Image Pro"*. [Images and video](/docs/using/images-and-video)
 
 ## Adding more models
 

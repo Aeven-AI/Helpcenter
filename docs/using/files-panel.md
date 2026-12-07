@@ -62,7 +62,7 @@ A file opens in place of the tree, or beside it when the sidebar is wide enough.
 | Web pages (HTML) | As the running page, or as its source |
 | Motion films | As the film. A film that cannot be played here says **This film is not available on this device.** [Motion films](/docs/using/motion-films) |
 
-A web page has a path field instead of the folder path: type another page of the same site and press Enter to go there, or follow the page's own links. **Show the source** and **Show the rendered page** switch between the code and the page.
+A web page has a path field instead of the folder path: type another page of the same site and press Enter to go there, or follow the page's own links. **Show the source** and **Show the rendered page** switch between the code and the page. A site or app Æven built has **Publish** at the top, to put it live on an address of its own. [Websites and web apps](/docs/using/web-apps#publish-it)
 
 PDFs, Word, Excel, PowerPoint and other documents need their own app: in the desktop app they open in it, and on Æven Web they download. A file that cannot be shown in the panel says why instead, for example **Not a text file, so it cannot be previewed**, **Outside this workspace**, or **Unavailable:** with a reason. A picture inside a Markdown file that cannot be shown reads **Image not shown**.
 
@@ -128,5 +128,6 @@ A file in your Æven folder, such as an app or page Æven made there, can be edi
 ## Related
 
 - [The right sidebar](/docs/using/right-sidebar)
+- [Websites and web apps](/docs/using/web-apps)
 - [Where your work lands](/docs/using/where-your-work-lands)
 - [Choose a folder](/docs/using/choose-a-folder)
