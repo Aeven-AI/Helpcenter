@@ -58,6 +58,6 @@ description: 工作区的文件怎样到达你的其他电脑，工作区菜单�
 ## 相关
 
 - [你的设备如何协同工作](./devices-together.md)
-- [在共享项目中工作](./shared-chats.md)
+- [和其他人一起聊天](./shared-chats.md)
 - [选一个文件夹](./choose-a-folder.md)
 - [侧边栏](./sidebar.md)

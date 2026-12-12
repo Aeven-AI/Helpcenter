@@ -10,7 +10,7 @@ A workspace's menu has three ways to bring someone else in. Point at the workspa
 | Choice | What the other person gets | What happens to yours |
 | --- | --- | --- |
 | **Send a copy** | Their own copy of the folder, to change as they like | Nothing. It stays as it is |
-| **Transfer** | The project itself, with its published apps, their addresses and their data | It moves to the [Trash](/docs/using/trash) once they accept |
+| **Transfer** | The project itself, with its published apps, their addresses and their data | It moves to the [Trash](/docs/using/trash) once they accept. A shared project stays with you, as an admin |
 | **Work together** | A place in the project: the same files, and chats you share | You keep it, and they work in it with you |
 
 These choices appear for a folder workspace whose folder is on this computer, while you are signed in to an Æven account. They are not offered for **Chats**, **Runs**, or a workspace that came from another computer and has no folder here yet.
@@ -46,12 +46,24 @@ When they accept:
 - They get the folder, and each published app keeps its address, its rows, its uploaded files and its visitors' sign-ins. The app's secret keys are cleared, so they enter their own. Cloud and database costs move to them from then on.
 - Your workspace, with its conversations, moves to your [Trash](/docs/using/trash). For 14 days you can restore it, but it no longer runs the apps. Your conversations do not go to them.
 
+### Transfer a shared project to a member {#transfer-to-a-member}
+
+A shared project can go to someone who already works in it, such as a client you built an app with. Only the owner sees **Transfer** there, and only once someone else has joined.
+
+1. Choose **Transfer**.
+2. Read **Transfer project**: once that member accepts, the project and its apps, with their addresses and data, are theirs, and you stay in the project as an admin.
+3. Pick the member and choose **Transfer**.
+
+When they accept, they become the owner. Each app keeps its address, its data and its secret keys, and its cloud and database costs move to them. The project, its files and its shared chats stay in your sidebar: you can keep working in it, or leave it from **Work together** when you are done. If you remove that member before they accept, the transfer is cancelled.
+
 ## Work together
 
 1. Choose **Work together**.
 2. Type their **Email address**, pick a role, and choose **Invite**.
 
-The first invitation turns the workspace into a shared project. The window lists the people in it with their role, then the invitations still waiting, marked **Invited**. To take an invitation back, choose the bin beside it (**Cancel invitation**).
+The first invitation turns the workspace into a shared project. Chats started in it from then on are shared with everyone in it. When the workspace already has chats, the window offers **Also share the chats already in this project**: switch it on to share them as well, or leave it off to keep them yours. A chat that is still running stays yours: **Some chats were running and are still only yours. Share each one from its menu once it finishes.**
+
+ The window lists the people in it with their role, then the invitations still waiting, marked **Invited**. To take an invitation back, choose the bin beside it (**Cancel invitation**).
 
 | Role | Can |
 | --- | --- |
@@ -59,7 +71,7 @@ The first invitation turns the workspace into a shared project. The window lists
 | **Admin** | Invite, change and remove members. Can leave |
 | **Member** | Work and talk in the project. Can leave |
 
-Everyone in a shared project can talk and work: there is no read-only role. [Work in a shared project](/docs/using/shared-chats)
+Everyone in a shared project can talk and work: there is no read-only role. [Chat together with other people](/docs/using/shared-chats)
 
 To remove someone, choose the bin beside their name (**Remove**): they lose access, and the messages they sent stay. On your own row the bin reads **Leave**.
 
@@ -89,6 +101,6 @@ When you accept, you may see **You can accept this copy once … opens Æven aga
 
 ## Related
 
-- [Work in a shared project](/docs/using/shared-chats)
+- [Chat together with other people](/docs/using/shared-chats)
 - [The sidebar](/docs/using/sidebar)
 - [Websites and web apps](/docs/using/web-apps)

@@ -73,7 +73,7 @@ Para quitar una conversación, usa en cambio **Eliminar sesión**. [¿Archivar o
 ## Relacionado
 
 - [Eliminar y restaurar conversaciones](./trash.md)
-- [Trabajar en un proyecto compartido](./shared-chats.md)
+- [Chatear con otras personas](./shared-chats.md)
 - [La barra lateral](./sidebar.md)
 - [Elegir una carpeta](./choose-a-folder.md)
 - [Dónde queda tu trabajo](./where-your-work-lands.md)

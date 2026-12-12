@@ -9,14 +9,14 @@ description: The Notifications list in your account menu, and the notifications 
 
 ## The Notifications list
 
-Open the menu under your picture and choose **Notifications**. A number beside it counts what you have not seen yet; opening the list marks everything as read.
+Open the menu under your picture and choose **Notifications**. A number beside it counts what you have not seen yet, and the same number sits on your picture, so you see it before you open the menu. Opening the list marks everything as read.
 
 What arrives here:
 
 | Notification | What you can do |
 | --- | --- |
 | Someone sent you a copy of a project, wants to transfer one to you, or invited you to work on a project or join a chat | **Accept** or **Decline**. [Send, transfer or share a project](/docs/using/share-a-project#accept-or-decline) |
-| Someone mentioned you in a shared chat | **Open** takes you to the chat. [Work in a shared project](/docs/using/shared-chats) |
+| Someone mentioned you in a shared chat | **Open** takes you to the chat. [Chat together with other people](/docs/using/shared-chats) |
 | Someone accepted or declined what you sent them | Nothing to do |
 
 With nothing in it, the list says **No notifications yet.**

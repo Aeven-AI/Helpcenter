@@ -73,7 +73,7 @@ To remove a conversation instead, use **Delete session**. [Archive or delete?](/
 ## Related
 
 - [Delete and restore conversations](/docs/using/trash)
-- [Work in a shared project](/docs/using/shared-chats)
+- [Chat together with other people](/docs/using/shared-chats)
 - [The sidebar](/docs/using/sidebar)
 - [Choose a folder](/docs/using/choose-a-folder)
 - [Where your work lands](/docs/using/where-your-work-lands)

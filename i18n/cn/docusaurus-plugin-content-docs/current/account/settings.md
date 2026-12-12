@@ -46,7 +46,7 @@ description: 怎么打开设置、每个分区里有什么、通用设置里每�
 | **搜索引擎** | 在对话旁的浏览器地址栏里输入文字时使用的搜索引擎 | [浏览器](../using/browser.md) |
 | **使用你的 Chrome** | 允许 Æven 在你日常用的 Chrome 里打开并使用标签页 | [在你自己的浏览器里使用 Æven](../using/browser-extension.md#your-everyday-chrome-without-the-extension) |
 | **筛选记忆** | *更精确，但更慢。* 回答前只挑出与你的消息相关的记忆 | [记忆](../using/memory.md#filter-memories) |
-| **在共享项目中使用我的记忆** | *默认关闭。其他成员会看到回想起的内容。* 让你的记忆参与你在共享项目中发起的回答 | [在共享项目中工作](../using/shared-chats.md#memory) |
+| **在共享项目中使用我的记忆** | *默认关闭。其他成员会看到回想起的内容。* 让你的记忆参与你在共享项目中发起的回答 | [和其他人一起聊天](../using/shared-chats.md#memory) |
 | **权限模式** | 在新会话里 Æven 先问你之前可以做多少事 | [Æven 会先问什么](../using/approvals.md#permission-modes) |
 | **外观** | 主题、字号大小、移动设备字号、文字渐显、对话显示和模型选择器位置 | [外观与语言](appearance-and-language.md) |
 | **语音** | 把你说的话转成文字的语音模型，以及 **朗读声音**：朗读每种语言所用的声音 | [听写与朗读](../using/dictation.md) |

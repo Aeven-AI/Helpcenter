@@ -46,7 +46,7 @@ General reúne los ajustes que no necesitan una página propia. De arriba abajo:
 | **Motor de búsqueda** | El buscador para lo que escribes en la barra de direcciones del navegador junto a la conversación | [El navegador](../using/browser.md) |
 | **Usar tu Chrome** | Permite que Æven abra y use pestañas en tu Chrome de siempre | [Æven en tu propio navegador](../using/browser-extension.md#your-everyday-chrome-without-the-extension) |
 | **Filtrar recuerdos** | *Más selectivo, pero más lento.* Elige solo los recuerdos que encajan con tu mensaje antes de responder | [Memoria](../using/memory.md#filter-memories) |
-| **Mi memoria en proyectos compartidos** | *Desactivado por defecto. Los demás miembros ven lo que recuerda.* Permite que tu memoria participe en las respuestas que inicias en un proyecto compartido | [Trabajar en un proyecto compartido](../using/shared-chats.md#memory) |
+| **Mi memoria en proyectos compartidos** | *Desactivado por defecto. Los demás miembros ven lo que recuerda.* Permite que tu memoria participe en las respuestas que inicias en un proyecto compartido | [Chatear con otras personas](../using/shared-chats.md#memory) |
 | **Modo de permisos** | Cuánto puede hacer Æven en una sesión nueva antes de preguntar | [Qué pregunta Æven primero](../using/approvals.md#permission-modes) |
 | **Apariencia** | El tema, el tamaño de fuente, el tamaño de fuente en móvil, la animación de texto, la visualización de la conversación y la ubicación del selector de modelo | [Apariencia e idioma](appearance-and-language.md) |
 | **Voz** | El modelo de voz que convierte lo que dices en texto, y **Voces de lectura**, la voz que lee cada idioma | [Dictado y lectura en voz alta](../using/dictation.md) |

@@ -46,7 +46,7 @@ General holds the settings that need no page of their own. From top to bottom:
 | **Search engine** | The search engine for words typed in the address bar of the browser beside the conversation | [The browser](/docs/using/browser) |
 | **Use your Chrome** | Lets Æven open and use tabs in your everyday Chrome | [Æven in your own browser](/docs/using/browser-extension#your-everyday-chrome-without-the-extension) |
 | **Filter memories** | *More selective, but slower.* Picks only the memories that fit your message before answering | [Memory](/docs/using/memory#filter-memories) |
-| **My memory in shared projects** | *Off by default. Other members see what it recalls.* Lets your memory join the answers you start in a shared project | [Work in a shared project](/docs/using/shared-chats#memory) |
+| **My memory in shared projects** | *Off by default. Other members see what it recalls.* Lets your memory join the answers you start in a shared project | [Chat together with other people](/docs/using/shared-chats#memory) |
 | **Permission mode** | How much Æven may do in a new session before it asks | [What Æven asks first](/docs/using/approvals#permission-modes) |
 | **Appearance** | Theme, font size, mobile font size, text animation, conversation display and model selector location | [Appearance and language](/docs/account/appearance-and-language) |
 | **Voice** | The voice model that turns your speech into text, and **Read-aloud voices**, the voice that reads each language | [Dictation and read-aloud](/docs/using/dictation) |

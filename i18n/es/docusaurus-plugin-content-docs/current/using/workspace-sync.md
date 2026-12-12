@@ -58,6 +58,6 @@ Cuando el mismo archivo cambió en dos computadoras antes de que pudieran interc
 ## Relacionado
 
 - [Cómo trabajan juntos tus dispositivos](./devices-together.md)
-- [Trabajar en un proyecto compartido](./shared-chats.md)
+- [Chatear con otras personas](./shared-chats.md)
 - [Elegir una carpeta](./choose-a-folder.md)
 - [La barra lateral](./sidebar.md)
