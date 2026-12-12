@@ -18,6 +18,7 @@ Tu avatar está en la esquina de la ventana. Elígelo para:
 | **Ajustes** | Abre los Ajustes. [Ajustes](settings.md) |
 | **Idioma** | Cambia la aplicación entre 中文, English y Español. [Apariencia e idioma](appearance-and-language.md#idioma) |
 | **Centro de ayuda** | Abre este centro de ayuda en tu idioma |
+| **Notificaciones** | Las copias, transferencias e invitaciones que te enviaron, y las menciones en chats compartidos, con el número de las que no has visto. [Notificaciones](notifications.md) |
 | **Cerrar sesión** | Cierra tu sesión en este dispositivo |
 
 ## Iniciar sesión {#iniciar-sesión}

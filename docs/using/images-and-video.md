@@ -92,6 +92,10 @@ Pictures and clips have their own models, separate from the one that answers: **
 
 Ask how something actually looks (a building, a place, an artwork, a product) and Æven may show real photographs from the web rather than make one. They appear as a row of pictures in the conversation. For news, each story comes as a card with its picture and headline; the headline opens the article.
 
+Ask where something is, or how to get there, and Æven draws a Google map in the conversation instead. [Maps](/docs/using/maps)
+
+When Æven makes a website, a deck or other visual work that needs photos and you have not said where they come from, it asks once: stock photos, or pictures it generates.
+
 ## What it costs
 
 Images and video are made by a model, and each one spends credits from your plan like any other request. Longer clips and bigger images cost more. [Plans and credits](/docs/account/plans-and-credits)

@@ -18,8 +18,7 @@ Each card shows a preview of the file, its title and its kind:
 | PDF | A PDF |
 | App | A web page Æven built |
 | Image | A picture Æven made or saved, titled with the description it was made from |
-| Video | A video clip |
-| Motion video | A [Motion film](/docs/using/motion-films) |
+| Video | A video clip, or a [Motion film](/docs/using/motion-films) |
 
 Source code and settings files are not listed: this page is for things you made to use, send or show.
 

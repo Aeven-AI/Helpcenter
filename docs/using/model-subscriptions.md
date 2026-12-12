@@ -1,11 +1,11 @@
 ---
 title: Use an AI subscription
-description: Sign in with a ChatGPT, Grok or Claude subscription you already pay for, use its models in Æven within its plan limits, and watch how much of those limits is left.
+description: Sign in with a ChatGPT, Grok, Claude or GitHub Copilot subscription you already pay for, use its models in Æven within its plan limits, and watch how much of those limits is left.
 ---
 
 # Use an AI subscription
 
-If you already pay for ChatGPT, Grok or Claude, you can use that subscription's models in Æven without an API key. You sign in once; its models join the model list, and what you use counts against that subscription's own limits.
+If you already pay for ChatGPT, Grok, Claude or GitHub Copilot, you can use that subscription's models in Æven without an API key. You sign in once; its models join the model list, and what you use counts against that subscription's own limits.
 
 The subscriptions are under **Subscriptions**, at the bottom of **Settings → Providers**:
 
@@ -14,6 +14,7 @@ The subscriptions are under **Subscriptions**, at the bottom of **Settings → P
 | **Grok** | A SuperGrok or X Premium subscription |
 | **Codex** | A ChatGPT Plus or Pro subscription |
 | **Claude** | A Claude Pro or Max subscription, through Claude Code — desktop app only, see [Claude through Claude Code](#claude-through-claude-code) |
+| **GitHub Copilot** | Copilot Free, Pro, Pro+, Business or Enterprise on github.com — desktop app only, see [GitHub Copilot](#github-copilot) |
 
 ## Sign in
 
@@ -64,10 +65,10 @@ Open the card and choose **Sign out**. A window asks **Sign out of …?** with t
 
 ## Claude through Claude Code
 
-The **Claude** card does not call Claude directly. A conversation on one of its models runs Claude Code, Anthropic's coding agent, on your computer, signed in with your Claude account, so what you use counts against your Claude plan. It is only in the desktop app; Æven Web has no Claude card.
+The **Claude** card does not call Claude directly. A conversation on one of its models runs Claude Code, Anthropic's coding agent, on your computer, signed in with your Claude account, so what you use counts against your Claude plan. It is only in the desktop app.
 
 :::note
-The Claude subscription works only locally, in the desktop app on your own computer. The hosted version at chat.aeven.io does not offer it.
+The Claude subscription works only locally, in the desktop app on your own computer. Æven Cloud cannot run it. [On Æven Web](#on-aeven-web)
 :::
 
 ### Sign in to Claude
@@ -86,8 +87,27 @@ Pick a Claude model in the message box, under **Claude Code**. From then on Clau
 - When Claude Code wants to do something its own settings do not already allow, Æven asks you in the usual approval prompt, beside the step it concerns. Allowing it lets that one step run; refusing tells Claude Code no. [What Æven asks first](/docs/using/approvals)
 - The conversation picks up where it left off, even after Æven restarts.
 - Claude Code's own settings, `CLAUDE.md` files and skills apply, as they do in a terminal.
+- Æven's [skills](/docs/using/skills) reach it too, and so do some of Æven's tools: the [browser beside the conversation](/docs/using/browser), to-dos, goals, questions and your [connected apps](/docs/connections/connected-apps).
+- **Effort** in the model menu offers the levels Claude Code has, and **Default**. A new level applies from the next message.
+- In a conversation with **Full access**, it acts without asking; in one that may change its workspace, it edits files there without asking. Each approval it does ask for can be allowed for the rest of the session.
+- You can switch a conversation that started on another model to Claude, for example when that model's limit runs out. Claude Code receives the conversation so far and carries on.
 
-It works as Claude Code, not as Æven's own assistant: Æven's memory, skills, tools and personalisation do not reach it, and Claude Code keeps the conversation's context and its length itself. When Claude Code hands part of the work to a helper of its own, you see one step with the helper's final report, not its separate steps. If Claude Code is not signed in, the answer stops with an error saying so; sign in on the **Claude** card.
+It works as Claude Code, not as Æven's own assistant: Æven's memory and personalisation do not reach it, and Claude Code keeps the conversation's context and its length itself. When Claude Code hands part of the work to a helper of its own, you see one step with the helper's final report, not its separate steps. If Claude Code is not signed in, the answer stops with an error saying so; sign in on the **Claude** card.
+
+## GitHub Copilot {#github-copilot}
+
+Open the **GitHub Copilot** card and choose **Sign in**. The card shows a code: choose **Copy code**, then **Open the sign-in page**, and enter the code on GitHub. The card finishes on its own.
+
+Every Copilot plan includes GPT-4.1; Copilot Free offers only that model, and paid plans add more under **Models**. **Usage** shows the month's allowance of premium requests, or of chat on Copilot Free.
+
+Copilot works in the desktop app only, like Claude.
+
+## On Æven Web {#on-aeven-web}
+
+Æven Web shows the **Claude** and **GitHub Copilot** cards too, but cannot sign in to them: they run on your own computer.
+
+- While one of your desktops is on and signed in to the subscription, its card reads **On** and that computer's name. Its models are in the model list, and a conversation on one of them runs on that computer while it is on. Sign-in, usage and models are managed in the desktop app there. [Your desktop from Æven Web](/docs/using/desktop-from-web)
+- Otherwise the card opens **Available in Aeven Desktop**, which explains that the subscription is used from the desktop app.
 
 ## Related
 

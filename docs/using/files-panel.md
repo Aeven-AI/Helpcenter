@@ -60,13 +60,13 @@ A file opens in place of the tree, or beside it when the sidebar is wide enough.
 | Markdown | As formatted text |
 | Images, video, audio | As a picture or with a player |
 | Web pages (HTML) | As the running page, or as its source |
-| Motion films | As the film. A film that cannot be played here says **This film is not available on this device.** [Motion films](/docs/using/motion-films) |
+| Motion films | As the film's video, in the video player. [Motion films](/docs/using/motion-films) |
 
-A web page has a path field instead of the folder path: type another page of the same site and press Enter to go there, or follow the page's own links. **Show the source** and **Show the rendered page** switch between the code and the page. A site or app Æven built has **Publish** at the top, to put it live on an address of its own. [Websites and web apps](/docs/using/web-apps#publish-it)
+A web page has a path field instead of the folder path: type another page of the same site and press Enter to go there, or follow the page's own links. **Show the source** and **Show the rendered page** switch between the code and the page. A site or app Æven built has **Publish** at the top, to put it live on an address of its own, and **Share** beside it, to let only the people you invite open it. Above the page, **Page path** lists the site's pages, with **Reload page**; on Æven Web, **Open in browser** opens the page in a tab of its own. [Websites and web apps](/docs/using/web-apps#publish-it)
 
 PDFs, Word, Excel, PowerPoint and other documents need their own app: in the desktop app they open in it, and on Æven Web they download. A file that cannot be shown in the panel says why instead, for example **Not a text file, so it cannot be previewed**, **Outside this workspace**, or **Unavailable:** with a reason. A picture inside a Markdown file that cannot be shown reads **Image not shown**.
 
-**More options** (the ⋮ in the file's bar) holds **Reload file**, **Download file**, **Earlier versions**, and **Show file tree** or **Hide file tree**. In the desktop app, the button with the app's icon opens the file in its usual app, and the arrow beside it, **Open with…**, lists the other apps that can open it, with the usual one marked **(default)**. The list reads **Looking up apps…** for a moment, **No apps can open this file** when there are none, and **Could not list apps** when your computer did not answer. **Close file** (×) returns to the tree.
+**More options** (the ⋮ in the file's bar) holds **Reload file**, **Download file** (**Download source** on an app, a zip of its folder), **Earlier versions**, and **Show file tree** or **Hide file tree**. In the desktop app, the button with the app's icon opens the file in its usual app, and the arrow beside it, **Open with…**, lists the other apps that can open it, with the usual one marked **(default)**. The list reads **Looking up apps…** for a moment, **No apps can open this file** when there are none, and **Could not list apps** when your computer did not answer. **Close file** (×) returns to the tree.
 
 ## Edit a file
 
@@ -103,13 +103,11 @@ When you create, rename, move or delete something, the panel says what stopped i
 
 ## Earlier versions
 
-In the desktop app, Æven keeps the earlier versions of a file: the text just before each change Æven makes with its file tools, and just before your own edits in the panel. Changes made by commands or other apps leave no version.
+Æven keeps the earlier versions of a file: the text just before each change Æven makes with its file tools, and just before your own edits in the panel. Before each answer it also keeps the files the conversation made, so a change made by a command leaves a version too. Changes made by other apps leave none. On an app's page, **Earlier versions** lists versions of the whole app, and restoring one puts the whole app back. [Websites and web apps](/docs/using/web-apps#go-back-to-an-earlier-version)
 
 Choose **More options → Earlier versions**. A window titled **Earlier versions of “…”** names each version, such as **Before Æven’s edit · 14:32** or **Before your edit · 14:35**; choose one to see what has changed since, or **This version is the same as the file now.** **Restore this version** puts it back in the editor, and it saves like any edit. A file with none says **No earlier versions yet**.
 
 To check what Æven just changed, right-click a file in a reply and choose **Review changes**: the same window opens on the version from before Æven's latest change. [Files Æven created or edited](/docs/using/produced-files)
-
-Æven Web keeps no earlier versions: the window says **This Host keeps no earlier versions**.
 
 ## Æven and the Files panel
 

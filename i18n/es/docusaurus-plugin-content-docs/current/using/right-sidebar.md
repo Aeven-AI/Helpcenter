@@ -21,11 +21,11 @@ Cuando no hay nada abierto, la barra enumera lo que puede contener; señala una 
 | --- | --- |
 | **Archivos** | **Explora los archivos en los que trabaja esta sesión**, y léelos y edítalos. [El panel Archivos](./files-panel.md) |
 | **Navegador** | **Abre una página junto a esta sesión**. [El navegador](./browser.md) |
-| **Terminal** | **Ejecuta un shell en este espacio de trabajo**: una línea de comandos en la carpeta de la conversación. Solo en la app de escritorio. [La terminal](./terminal.md) |
+| **Terminal** | **Ejecuta un shell en este espacio de trabajo**: una línea de comandos en la carpeta de la conversación: en tu computadora en la app de escritorio, en Æven Cloud en Æven Web. [La terminal](./terminal.md) |
 | **Grabadora** | **Graba y transcribe una reunión desde tu micrófono y el audio del ordenador**. [La grabadora](./recorder.md) |
 | **Emulador de dispositivos** | **Ejecuta un simulador de iOS o un emulador de Android**. [Teléfonos y simuladores](./devices.md) |
 
-La lista muestra solo lo que funciona donde estás: Æven Web no tiene **Terminal**, por ejemplo. En Æven Web, **Grabadora** y **Emulador de dispositivos** abren **Disponible en Aeven para escritorio**, que explica por qué. [Tu escritorio desde Æven Web](../using/desktop-from-web.md#when-something-needs-the-desktop-app)
+La lista muestra solo lo que funciona donde estás. En Æven Web, **Grabadora** y **Emulador de dispositivos** abren **Disponible en Aeven para escritorio**, que explica por qué. [Tu escritorio desde Æven Web](../using/desktop-from-web.md#when-something-needs-the-desktop-app)
 
 ## Pestañas
 

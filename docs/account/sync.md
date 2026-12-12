@@ -5,7 +5,7 @@ description: Settings → Sync — whether this device syncs, how far it has got
 
 # Sync
 
-Sign in on a second device and your conversations, memory, settings and personalisation are already there. **Settings → Account → Sync** is where you see that happening and decide what this device takes part in. [How your devices work together](/docs/using/devices-together) explains what follows you and where a conversation runs.
+Sign in on a second device and your conversations, memory and personalisation are already there. Settings stay with each device: language, appearance, the default model and the like are set on each one. **Settings → Account → Sync** is where you see that happening and decide what this device takes part in. [How your devices work together](/docs/using/devices-together) explains what follows you and where a conversation runs.
 
 ## Sync this device
 
@@ -44,6 +44,22 @@ If the list cannot be brought up to date, a warning sign beside **Devices** says
 
 Below the devices, **Files** is about the folders you work in: the folder of a workspace follows you to your other computers, so a conversation can carry on there with the same files. **Sync files** pauses that on this computer, each workspace shows how far it has synced, and **Files that never sync** lists what stays behind. [Workspace files on all your computers](/docs/using/workspace-sync) explains all of it, including what each status means and how to settle a file with two versions.
 
+## Manage storage {#manage-storage}
+
+On Æven Web, **Manage storage** (*Free up space in Æven Cloud.*) sits right below **Sync files**. Æven Cloud keeps your account folder and a copy of each of your workspaces, up to your [plan's storage](/docs/account/plans-and-credits#storage). Choose **Manage** to see what it holds that you no longer need, in three groups:
+
+| Group | What is in it |
+| --- | --- |
+| **Old file versions** | Earlier versions of files Æven kept |
+| **Packages and caches** | Installed packages and caches, which can be rebuilt |
+| **Unused project copies** | Copies of projects that no workspace uses any more, named after their workspace |
+
+Each group shows its size, and each folder in it can be ticked or unticked; everything starts ticked. **Move … to Trash** moves what is ticked out of the way. **Nothing to clean up.** means there is nothing to free.
+
+The **Trash** row below the groups shows how many items it holds and their size. Open it to **Restore** a folder, or **Delete** it at once; **Empty Trash** deletes them all straight away. Each folder shows the date it will be deleted on its own: 30 days after it went in. What is in this trash does not count towards your storage.
+
+This trash holds folders from Æven Cloud's storage only. Deleted conversations have their own. [Delete and restore conversations](/docs/using/trash)
+
 ## Who can read what syncs
 
 Everything is encrypted before it leaves a device. To keep the key on your own devices only, protect your account with a passkey. [End-to-end encryption](/docs/account/encryption)
@@ -52,4 +68,5 @@ Everything is encrypted before it leaves a device. To keep the key on your own d
 
 - [How your devices work together](/docs/using/devices-together)
 - [Your data](/docs/account/your-data)
+- [Plans and credits](/docs/account/plans-and-credits)
 - [End-to-end encryption](/docs/account/encryption)

@@ -5,7 +5,9 @@ description: How a workspace's files reach your other computers, what the status
 
 # Workspace files on all your computers
 
-When you use the desktop app on more than one computer with the same account, your workspaces follow you, and so do their files. Open a workspace on your second computer and its folder is there, ready for the conversation to carry on.
+When you use the desktop app on more than one computer with the same account, your workspaces follow you, and so do their files. Open a workspace on your second computer and its folder is there, ready for the conversation to carry on. Æven Cloud keeps a copy of every workspace too, so its files are there on Æven Web while your computers are off, up to your [plan's storage](/docs/account/plans-and-credits#storage).
+
+The folder of a [shared project](/docs/using/shared-chats) reaches its members' computers the same way, except a project with Git, which is not shared this way yet.
 
 ## What travels
 
@@ -51,9 +53,11 @@ When the same file was changed on two computers before they could exchange it, b
 - **Sync files** pauses file sync on this computer. Your files stay where they are.
 - Each workspace is listed with its folder on this computer, or **Not on this computer yet**, a bar showing how far it has synced, and **Show in Finder** or **Show in Explorer**.
 - **Files that never sync** → **Edit**: one pattern per line, such as `*.log`, then **Save**.
+- On Æven Web, **Manage storage** frees space in Æven Cloud. [Manage storage](/docs/account/sync#manage-storage)
 
 ## Related
 
 - [How your devices work together](/docs/using/devices-together)
+- [Work in a shared project](/docs/using/shared-chats)
 - [Choose a folder](/docs/using/choose-a-folder)
 - [The sidebar](/docs/using/sidebar)

@@ -5,14 +5,14 @@ description: Abre una línea de comandos en la carpeta de la conversación junto
 
 # La terminal
 
-El panel **Terminal** es una línea de comandos en tu computadora, abierta en la carpeta de la conversación. Úsala para ejecutar algo tú mientras Æven trabaja, o para ver cómo Æven ejecuta comandos en ella.
+El panel **Terminal** es una línea de comandos abierta en la carpeta de la conversación. Úsala para ejecutar algo tú mientras Æven trabaja, o para ver cómo Æven ejecuta comandos en ella.
 
-La terminal forma parte de la app de escritorio. Æven Web no la ofrece.
+En la app de escritorio se ejecuta en tu computadora. En Æven Web se ejecuta en el entorno aislado de tu cuenta en Æven Cloud. [En Æven Web](#on-aeven-web)
 
 ## Abrir una
 
 1. Abre la [barra lateral derecha](./right-sidebar.md) y elige **Terminal**, o elige **+** y luego **Terminal** cuando ya hay otras pestañas abiertas.
-2. Elige un shell de la lista de los que hay en tu computadora, como zsh, bash o PowerShell. La lista dice **Cargando shells…** un momento mientras Æven los busca.
+2. Elige un shell de la lista, como zsh, bash o PowerShell. Un indicador de carga aparece un momento mientras Æven los busca.
 
 El shell empieza en la carpeta de la conversación. Su pestaña toma el nombre del shell.
 
@@ -23,7 +23,16 @@ Cada pestaña **Terminal** es un shell propio, así que abre tantas como necesit
 - Cambiar a otra conversación deja el shell en marcha; al volver, está donde lo dejaste.
 - Cerrar la pestaña termina el shell y todo lo que se ejecuta en él.
 - Cuando el programa que contiene termina, el panel dice **El proceso terminó** con su código de salida, y **Nueva terminal** inicia un shell nuevo en la misma pestaña. Un shell que se terminó mientras su pestaña seguía abierta dice **Terminal cerrada.**, también con **Nueva terminal**.
-- Salir de Æven termina todas las terminales, y su historial no se conserva.
+- En la app de escritorio, salir de Æven termina todas las terminales, y su historial no se conserva.
+
+## En Æven Web {#on-aeven-web}
+
+En Æven Web la terminal es un shell de Linux en el entorno aislado de tu cuenta en Æven Cloud. Se abre en la carpeta de la conversación dentro de la carpeta de tu cuenta, en cualquier conversación.
+
+- Solo llega a la carpeta de tu cuenta, no a los archivos de tu computadora. Para esos, abre la terminal en la app de escritorio.
+- Llega a internet igual que los propios comandos de Æven allí.
+- Los programas que necesitan pedir una contraseña en la terminal, como iniciar sesión en otro servidor, no funcionan.
+- En una pantalla táctil, una fila de **Teclas de la terminal** debajo ofrece **Esc**, **Tab**, **Ctrl** (la siguiente tecla se envía con Ctrl) y las teclas de flecha.
 
 ## Æven en la terminal
 

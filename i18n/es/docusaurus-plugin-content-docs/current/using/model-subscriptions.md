@@ -1,11 +1,11 @@
 ---
 title: Usar una suscripción de IA
-description: Inicia sesión con una suscripción a ChatGPT, Grok o Claude que ya pagas, usa sus modelos en Æven dentro de los límites de su plan y mira cuánto te queda de esos límites.
+description: Inicia sesión con una suscripción a ChatGPT, Grok, Claude o GitHub Copilot que ya pagas, usa sus modelos en Æven dentro de los límites de su plan y mira cuánto te queda de esos límites.
 ---
 
 # Usar una suscripción de IA
 
-Si ya pagas ChatGPT, Grok o Claude, puedes usar los modelos de esa suscripción en Æven sin clave de API. Inicias sesión una vez; sus modelos se suman a la lista de modelos, y lo que usas cuenta contra los propios límites de esa suscripción.
+Si ya pagas ChatGPT, Grok, Claude o GitHub Copilot, puedes usar los modelos de esa suscripción en Æven sin clave de API. Inicias sesión una vez; sus modelos se suman a la lista de modelos, y lo que usas cuenta contra los propios límites de esa suscripción.
 
 Las suscripciones están en **Suscripciones**, al final de **Ajustes → Proveedores**:
 
@@ -14,6 +14,7 @@ Las suscripciones están en **Suscripciones**, al final de **Ajustes → Proveed
 | **Grok** | Una suscripción SuperGrok o X Premium |
 | **Codex** | Una suscripción ChatGPT Plus o Pro |
 | **Claude** | Una suscripción Claude Pro o Max, a través de Claude Code — solo en la aplicación de escritorio; consulta [Claude a través de Claude Code](#claude-a-traves-de-claude-code) |
+| **GitHub Copilot** | Copilot Free, Pro, Pro+, Business o Enterprise en github.com — solo en la aplicación de escritorio; consulta [GitHub Copilot](#github-copilot) |
 
 ## Iniciar sesión
 
@@ -64,10 +65,10 @@ Abre la tarjeta y elige **Cerrar sesión**. Una ventana pregunta **¿Cerrar sesi
 
 ## Claude a través de Claude Code {#claude-a-traves-de-claude-code}
 
-La tarjeta **Claude** no llama a Claude directamente. Una conversación con uno de sus modelos ejecuta Claude Code, el agente de programación de Anthropic, en tu computadora, con la sesión de tu cuenta de Claude, así que lo que usas cuenta contra tu plan de Claude. Solo está en la aplicación de escritorio; Æven Web no tiene la tarjeta Claude.
+La tarjeta **Claude** no llama a Claude directamente. Una conversación con uno de sus modelos ejecuta Claude Code, el agente de programación de Anthropic, en tu computadora, con la sesión de tu cuenta de Claude, así que lo que usas cuenta contra tu plan de Claude. Solo está en la aplicación de escritorio.
 
 :::note
-La suscripción de Claude solo funciona en local, en la aplicación de escritorio de tu propia computadora. La versión alojada en chat.aeven.io no la ofrece.
+La suscripción de Claude solo funciona en local, en la aplicación de escritorio de tu propia computadora. Æven Cloud no puede ejecutarla. [En Æven Web](#on-aeven-web)
 :::
 
 ### Iniciar sesión en Claude
@@ -86,8 +87,27 @@ Elige un modelo de Claude en el cuadro de mensaje, en **Claude Code**. A partir 
 - Cuando Claude Code quiere hacer algo que sus propios ajustes todavía no permiten, Æven te lo pregunta en el aviso de aprobación de siempre, junto al paso en cuestión. Permitirlo deja que se ejecute ese único paso; rechazarlo le dice a Claude Code que no. [Lo que Æven pregunta antes de actuar](./approvals.md)
 - La conversación sigue donde la dejaste, incluso después de reiniciar Æven.
 - Los ajustes, los archivos `CLAUDE.md` y las habilidades del propio Claude Code se aplican, como en una terminal.
+- Las [habilidades](./skills.md) de Æven también le llegan, igual que algunas de las herramientas de Æven: el [navegador junto a la conversación](./browser.md), las tareas pendientes, los objetivos, las preguntas y tus [aplicaciones conectadas](../connections/connected-apps.md).
+- **Esfuerzo**, en el menú del modelo, ofrece los niveles que tiene Claude Code, y **Predeterminado**. Un nivel nuevo se aplica desde el siguiente mensaje.
+- En una conversación con **Acceso completo** actúa sin preguntar; en una que puede cambiar su espacio de trabajo, edita allí los archivos sin preguntar. Cada aprobación que sí pide se puede permitir para el resto de la sesión.
+- Puedes cambiar a Claude una conversación que empezó con otro modelo, por ejemplo cuando se agota el límite de ese modelo. Claude Code recibe la conversación hasta ese momento y continúa.
 
-Funciona como Claude Code, no como el asistente propio de Æven: la memoria, las habilidades, las herramientas y la personalización de Æven no le llegan, y Claude Code gestiona por sí mismo el contexto de la conversación y su extensión. Cuando Claude Code pasa parte del trabajo a un ayudante suyo, ves un solo paso con el informe final del ayudante, no sus pasos por separado. Si Claude Code no tiene la sesión iniciada, la respuesta se detiene con un error que lo dice; inicia sesión en la tarjeta **Claude**.
+Funciona como Claude Code, no como el asistente propio de Æven: la memoria y la personalización de Æven no le llegan, y Claude Code gestiona por sí mismo el contexto de la conversación y su extensión. Cuando Claude Code pasa parte del trabajo a un ayudante suyo, ves un solo paso con el informe final del ayudante, no sus pasos por separado. Si Claude Code no tiene la sesión iniciada, la respuesta se detiene con un error que lo dice; inicia sesión en la tarjeta **Claude**.
+
+## GitHub Copilot {#github-copilot}
+
+Abre la tarjeta **GitHub Copilot** y elige **Iniciar sesión**. La tarjeta muestra un código: elige **Copiar código**, luego **Abrir la página de inicio de sesión**, y escribe el código en GitHub. La tarjeta termina sola.
+
+Todos los planes de Copilot incluyen GPT-4.1; Copilot Free solo ofrece ese modelo, y los planes de pago añaden más en **Modelos**. **Uso** muestra la asignación del mes de solicitudes premium, o de chat en Copilot Free.
+
+Copilot solo funciona en la aplicación de escritorio, como Claude.
+
+## En Æven Web {#on-aeven-web}
+
+Æven Web también muestra las tarjetas **Claude** y **GitHub Copilot**, pero no puede iniciar sesión en ellas: se ejecutan en tu propia computadora.
+
+- Mientras uno de tus escritorios está encendido y tiene la sesión iniciada en la suscripción, su tarjeta dice **En** y el nombre de esa computadora. Sus modelos están en la lista de modelos, y una conversación con uno de ellos se ejecuta en esa computadora mientras está encendida. El inicio de sesión, el uso y los modelos se gestionan allí, en la aplicación de escritorio. [Tu escritorio desde Æven Web](./desktop-from-web.md)
+- Si no, la tarjeta abre **Disponible en Aeven para escritorio**, que explica que la suscripción se usa desde la aplicación de escritorio.
 
 ## Relacionado
 

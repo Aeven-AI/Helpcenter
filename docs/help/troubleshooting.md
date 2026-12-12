@@ -63,7 +63,19 @@ Check the folder in the folder control — a task writes into the folder it was 
 | What it says | Where to look |
 | --- | --- |
 | **Image generation failed** or **Video generation failed** on the frame | Click the warning mark to read why. [Images and video](/docs/using/images-and-video#while-it-is-being-made) |
-| **Export failed** on a Motion film | [Motion films](/docs/using/motion-films#export-it) |
+| **The motion film could not be shown** | Click the warning mark to read why. [Motion films](/docs/using/motion-films#if-the-film-does-not-show) |
+
+## Sending or sharing a project did not work
+
+**This project is too large to send.**, **Turn on Sync in Settings on this device, then try again.**, **Your role doesn’t allow this change.** and the other messages of copies, transfers and invitations each have their fix in [Send, transfer or share a project](/docs/using/share-a-project#when-it-does-not-work).
+
+## A conversation is gone
+
+A deleted conversation waits 14 days in **Deleted conversations**: tick **View options → Show deleted** in the sidebar to see it, then open it and restore it. [Delete and restore conversations](/docs/using/trash)
+
+## No notifications arrive
+
+Check **Settings → General → Notifications** on that device. **Turned off in this device's settings.** means your system or browser blocks them. On iPhone, add Æven to your Home Screen first; in Brave, turn on push messaging. [Notifications](/docs/account/notifications)
 
 ## A bot will not run
 

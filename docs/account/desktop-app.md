@@ -48,7 +48,7 @@ Right-click anywhere for cut, copy, paste and select all. In a text field you al
 
 ## Running in the background {#running-in-the-background}
 
-**Settings → General → Run in the background** is on by default. Closing the window then leaves Æven running, so work in progress and [bots](/docs/automation/automations) keep going, and an Æven icon stays in the menu bar on a Mac or the system tray on Windows and Linux. On a Mac the Dock icon goes away until you open the window again.
+**Settings → General → Run in the background** is on by default. Closing the window then leaves Æven running, so work in progress and [bots](/docs/automation/automations) keep going, and an Æven icon stays in the menu bar on a Mac or the system tray on Windows and Linux. On a Mac the Dock icon goes away until you open the window again. While the window is closed, Æven shows no [notifications](/docs/account/notifications); open it again to get them.
 
 | On the icon | What it does |
 | --- | --- |
@@ -74,7 +74,7 @@ When the new version is ready, the **Aeven update** window says **Update is read
 - **Restart and install** restarts Æven on the new version straight away.
 - **Later** keeps you on the current version. On a Mac, the update installs the next time you quit Æven. On Windows and Linux, choose **Check for Updates…** when it suits you and the window offers **Restart and install** again.
 
-Each new version is offered once on its own. **Check for Updates…** always opens the window and says what it found:
+Each new version is offered once on its own. **Check for Updates…** always opens the window and says what it found, with a progress bar while it works. It works while Æven is still starting, and from the sign-in screen too:
 
 | Message | What it means |
 | --- | --- |
@@ -89,7 +89,7 @@ If you installed Æven from the Microsoft Store, the Store keeps it up to date i
 
 ## Starting up
 
-The first start takes a little longer, and the window says what it is doing: **Starting for the first time**, **Unpacking packages**, **Installing packages**. After an update you see **Checking the new version** once.
+The first start takes a little longer, and the window says what it is doing, with a progress bar: **Starting for the first time**, **Unpacking packages**, **Installing packages**. After an update you see **Checking the new version** once.
 
 Two messages can appear when something goes wrong while starting:
 

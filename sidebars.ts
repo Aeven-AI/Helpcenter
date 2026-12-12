@@ -44,6 +44,7 @@ const sidebars: SidebarsConfig = {
     group('Workspaces and files', [
       'using/sidebar',
       'using/conversation-menu',
+      'using/trash',
       'using/choose-a-folder',
       'using/where-your-work-lands',
       'using/produced-files',
@@ -58,6 +59,11 @@ const sidebars: SidebarsConfig = {
       'using/slides',
       'using/resumes',
       'using/web-apps',
+      'using/maps',
+    ]),
+    group('Working together', [
+      'using/share-a-project',
+      'using/shared-chats',
       'using/share-a-response',
     ]),
     group('Models, memory and skills', [
@@ -99,9 +105,11 @@ const sidebars: SidebarsConfig = {
     ]),
     group('Connections', [
       'connections/connected-apps',
+      'connections/email-and-chat-accounts',
     ]),
     group('Account and app', [
       'account/your-account',
+      'account/notifications',
       'account/plans-and-credits',
       'account/settings',
       'account/appearance-and-language',

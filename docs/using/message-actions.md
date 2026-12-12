@@ -35,7 +35,7 @@ To keep the original line of conversation as well, branch from an earlier answer
 
 **Branch into a new conversation** under an answer opens a new conversation that contains everything up to that answer. Continue there in a different direction; the original conversation is not touched.
 
-It is available on the last answer of a finished exchange. Elsewhere it says **Available only on the last message of a completed turn**. To copy a whole conversation, use **Fork session**. [Move, fork, export or archive a conversation](/docs/using/conversation-menu#fork-session)
+It is available on the last answer of a finished exchange. Elsewhere it says **Available only on the last message of a completed turn**. To copy a whole conversation, use **Options → Fork session**. [The conversation's Options menu](/docs/using/conversation-menu#fork-session)
 
 ## Rate an answer
 

@@ -7,7 +7,7 @@ description: Give Æven access to your mail, calendar, files, repositories, chat
 
 A connector is access to an account you already have: a mailbox, a calendar, a drive, a repository, a team chat, a workspace, a store, a cloud account. Connected, it becomes something Æven can use inside a task — "summarise today's mail", "what is on my calendar tomorrow", "open a pull request for this", "add these notes to the Q3 page in Notion".
 
-**Settings → Connectors** is where they live, under the headings **Communication**, **Productivity**, **Development tools**, **Sales and marketing**, **Commerce and shopping**, **Financial services** and, last, **Custom connectors**. **Search connectors** at the top narrows the list. The page beside it, [Skills](/docs/using/skills), holds the procedures that use them.
+**Settings → Connectors** is where they live, under the headings **Mail and messages**, **Calendar and meetings**, **Files and docs**, **Tasks and projects**, **Design and publishing**, **Sales and marketing**, **Payments and finance**, **Travel**, **Reference**, **Development tools**, **Data and analytics** and, last, **Custom connectors**. Each heading shows its first few connectors, the ones you connected first; **View all** opens the whole group. **All connectors** lists every connector from A to Z. **Search connectors** at the top narrows the list, or says **No connectors match your search.** The page beside it, [Skills](/docs/using/skills), holds the procedures that use them.
 
 ## Connecting an account
 
@@ -24,6 +24,15 @@ One-click sign-in works for:
 - **Microsoft** — Microsoft 365, Outlook, Outlook Calendar, OneDrive, SharePoint, Teams
 - **Work tools** — Slack, Notion, Calendly, Jira & Confluence (Atlassian), Monday, Stripe
 - **Developer tools** — GitHub, Vercel, Cloudflare, AWS, Supabase
+- **Meetings and files** — Granola, Fireflies, Circleback, Dropbox, Box, Airtable
+- **Tasks** — Linear, Asana, ClickUp, Todoist
+- **Design and publishing** — Figma, Canva, Miro, Gamma, Webflow, WordPress.com, Cloudinary, Higgsfield, Comfy Cloud, Memelord
+- **Sales, marketing and hiring** — Attio, Apollo, Close, Intercom, Pylon, Plain, Klaviyo, Customer.io, Semrush, Ahrefs, Ashby, Indeed
+- **Payments and finance** — PayPal, Square, Cashfree Payments, Ramp, Twelve Data
+- **More developer tools** — GitLab, Neon, Netlify, Railway, Prisma Postgres, Sentry, Datadog, Grafana, Better Stack, Globalping, CircleCI, Buildkite, Postman, Semgrep, Mintlify, Resend
+- **Data and analytics** — PostHog, Amplitude, Mixpanel, Statsig, ClickHouse, MotherDuck, Algolia
+
+Some need no sign-in at all, and say *No sign-in needed.*: switch them on and they work. They are **Google Maps**, under **Travel** ([Maps](/docs/using/maps)), and, under **Reference**, documentation that Æven can look up: **Context7**, **DeepWiki**, **Microsoft Learn**, **AWS Knowledge**, **Twilio Docs** and **Hugging Face**.
 
 **Microsoft 365** is one sign-in for mail, calendar, OneDrive, SharePoint and Teams together. It, SharePoint, Teams and Azure DevOps need a work or school account: a personal Microsoft account will not link them. If your organisation has to approve Æven first, the connector says so and offers **Administrator approval**, a link to send to your administrator.
 
@@ -46,6 +55,7 @@ Some services link through a short form on their page instead of a plain sign-in
 | Salesforce | Your Salesforce administrator first sets up an app for Æven and turns on Salesforce's MCP server; the page lists exactly what they need. Then choose **Connect an org**, enter your org's **My Domain** and the app's **Consumer key** (and **Consumer secret (if the app requires one)**), and choose **Continue to provider sign-in** |
 | Shopify | **Connect a store**: enter your store's myshopify.com address under **Store**; Shopify then asks you to install the Æven app into that store. **Connect another store** adds the next one |
 | Azure DevOps | **Connect an organization**: enter its name or its dev.azure.com address under **Organization**; Microsoft then asks you to sign in with a work or school account |
+| Ghost | **Connect a site**: enter the **Site address** and an **Admin API key**. In Ghost Admin, open **Settings → Integrations**, add a custom integration, and copy its API URL and Admin API key. **Connect another site** adds the next one |
 | Oracle Cloud | Your OCI administrator first sets up an application for Æven in an Identity Domain; the page lists exactly what they need. Then choose **Connect a tenancy** and enter the **MCP server URL**, the **Identity Domain URL**, and the application's **Client ID** and **Client secret**, then **Continue to provider sign-in** |
 
 Shopify stores are listed by address on the Shopify page.
@@ -90,8 +100,10 @@ This is also the route to a service with no connector of its own, as long as tha
 | Stripe | Look up customers, payments, invoices and subscriptions, and create or change them |
 | Salesforce | Search, read, create and update records in your org |
 | Shopify | Manage products, inventory, orders, customers and discounts |
+| Ghost | Write and publish posts and pages, send newsletters, upload images, and manage tags and members on the sites you connect |
+| Google Maps | Find places, plan routes with travel times, check the weather and read Maps links. [Maps](/docs/using/maps) |
 | Discord | Read servers and channels; post, reply, react, upload, open threads |
-| Telegram | Read, search and send messages, media, polls and group changes |
+| Telegram | Read, search and send messages, media, polls and group changes, and look up your contacts |
 | WhatsApp | Read, search and send messages, media and group changes |
 | Email | Read, search, organise and send the mail in the accounts you add |
 | Custom MCP | Whatever that server's tools do |

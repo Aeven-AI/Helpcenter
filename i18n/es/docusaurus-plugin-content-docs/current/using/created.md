@@ -18,8 +18,7 @@ Cada tarjeta muestra una vista previa del archivo, su título y su tipo:
 | PDF | Un PDF |
 | App | Una página web que creó Æven |
 | Imagen | Una imagen que Æven creó o guardó, titulada con la descripción con la que se hizo |
-| Vídeo | Un videoclip |
-| Vídeo animado | Una [película Motion](motion-films.md) |
+| Vídeo | Un videoclip o una [película Motion](motion-films.md) |
 
 El código fuente y los archivos de configuración no aparecen: esta página es para lo que hiciste para usar, enviar o enseñar.
 

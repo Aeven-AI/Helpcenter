@@ -13,6 +13,8 @@ The browser beside the conversation is part of the desktop app. On Æven Web, Æ
 
 Ask Æven to open a site — "open linkedin", "find the opening hours on their website" — and it opens in the **Browser** in the right sidebar. You can also open the right sidebar and choose **Browser** yourself.
 
+While Æven works in the page, a label at the bottom says what it is doing, such as **Æven · Opening a page**, **Æven · Typing** or **Æven · Reading the page**, and **Æven needs your input** or **Æven finished** when it stops. Its pointer is drawn in the page itself and glides to each field before it types.
+
 Each **Browser** pill is a tab. Æven can open more than one and switches between them with its pointer; to open another yourself, use the **+** at the end of the pills and choose **Browser**. Each tab remembers its page in that conversation, so coming back to the conversation shows where you left off.
 
 Sites you sign in to in this browser stay signed in, in every conversation. The sign-ins belong to your Æven account, so another account on the same computer has its own.
@@ -56,7 +58,7 @@ Signing in, a captcha, confirming a payment: Æven never types your passwords or
 - **OK** — Æven stops there. Do the step in the page, then reply in the conversation ("done") and Æven carries on from what the page shows.
 - **Not now** — Æven leaves that step undone and tells you what is left.
 
-Æven also asks before it sends, posts or submits anything on a website, before it reads your clipboard or searches the pages you visited, and before it clears cookies or uses tools a site offers to assistants. [What Æven asks first](/docs/using/approvals)
+Æven also asks before it sends, posts or submits anything on a website, even in a conversation with **Full access**; **Allow for this session** covers later sends on the same site. It asks before it reads your clipboard or searches the pages you visited, and before it clears cookies or uses tools a site offers to assistants. [What Æven asks first](/docs/using/approvals)
 
 ## Files
 

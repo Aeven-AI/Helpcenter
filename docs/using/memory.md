@@ -35,7 +35,7 @@ Open a memory to see more of it:
 
 - **You said** — your own words, when the memory was summarised from them.
 - **Details** — its **Kind**, **When** it was kept, and the **Project** folder it belongs to.
-- **Show conversation** — opens the conversation it came from. If that conversation was deleted, the page says **That conversation is no longer in this app.**
+- **Show conversation** — opens the conversation it came from. If that conversation is gone, the page says **That conversation is no longer in this app.** A conversation deleted for good takes the memories learned in it with it. [Delete and restore conversations](/docs/using/trash)
 - **Edit** — rewrite it, then **Save**.
 - **Forget** — remove it, after **Forget this memory?**
 - **Always remember** — make it a standing fact, below.

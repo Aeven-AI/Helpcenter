@@ -15,7 +15,7 @@ If a model is all you want from Æven, you never have to open the pages on [prov
 
 ## Where the choice lives
 
-The model is set in the message box, not in a settings screen — it belongs to what you are about to ask. The round button beside the message box, named **Model & effort** when you point at it, opens a small card:
+The model is set in the message box, not in a settings screen — it belongs to what you are about to ask. Open **Settings** (the sliders button in the message box) and choose **Model & effort**, its last row, to open a small card beside it:
 
 ![The model control in the composer, open: Model and Effort](/img/app/model-menu.png)
 
@@ -24,11 +24,13 @@ The model is set in the message box, not in a settings screen — it belongs to 
 - **Model** shows the model answering now — **Select model** if none is chosen yet, **Loading models…** while the list loads. Choose it to open the list of every model you can use, with the provider under each name and a search field at the top. A provider whose list could not be read appears as a row saying **Catalog failed to load:** and the reason, so you can tell it is missing rather than empty.
 - **Effort** is how much reasoning the model spends before it answers. The levels are the ones that model offers, plus **Default**, which leaves it to the provider. Higher is slower and better on hard questions; lower is faster for small ones. A model that offers no levels shows no Effort row.
 
+Prefer a button of its own? Set **Settings → General → Model selector location** to **In composer**, and a round **Model & effort** button sits beside the message box instead. **In menu**, the default, keeps it in the sliders menu. [Appearance and language](/docs/account/appearance-and-language)
+
 Typing **/model** in the message box — listed as *Select the model for this conversation* — opens the same list.
 
 ## What a change applies to
 
-A model you pick applies to this conversation from your next message on. It is also remembered as the model new conversations start with. Other conversations you already started keep the model they had until you change it there.
+A model you pick applies to this conversation from your next message on. It is also remembered as the model new conversations start with on this device, as long as this device can run it. Each device keeps its own default. Other conversations you already started keep the model they had until you change it there.
 
 The model that answered is named in the conversation, so you can tell which one produced a result you liked.
 
@@ -41,13 +43,15 @@ The list holds the image or video models of every provider and subscription you 
 ## Adding more models
 
 - **Your own API key**, an OpenAI-compatible gateway, or a model running on your own machine: [Add a model provider](/docs/using/model-providers).
-- **A ChatGPT, Grok or Claude subscription** you already pay for: [Use an AI subscription](/docs/using/model-subscriptions).
+- **A ChatGPT, Grok, Claude or GitHub Copilot subscription** you already pay for: [Use an AI subscription](/docs/using/model-subscriptions).
 
 Whatever answers, the conversations, memory and connections stay where they were — they belong to Æven, not to the model.
 
 ## When a model is unavailable
 
-If the model a conversation uses can no longer be reached — its provider was deleted, its key removed, or its subscription signed out — the message box says **This model is unavailable — select one to continue**. Pick another model in the same control and send again.
+If the model a conversation uses cannot run on this device — its provider was deleted, its key removed, its subscription signed out, or it is served only by another computer — Æven switches the conversation to the default model by itself and says so: **… isn't available here** — *This conversation now uses …*. Pick another model if you prefer.
+
+If even that switch fails, the message box says **This model is unavailable — select one to continue**. Pick another model in the same control and send again.
 
 A choice Æven cannot apply is refused on the spot: a **Selection failed** dialog gives the reason, and **OK** closes it. A message that fails later usually reports why too: a key that expired, a plan limit reached, or a service outage. [Fix a problem](/docs/help/troubleshooting) lists the common cases and what to do.
 

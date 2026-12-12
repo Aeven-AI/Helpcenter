@@ -9,7 +9,7 @@ Sign in to one account and your computers, your phone's browser and Æven Cloud 
 
 ## What follows you
 
-Conversations, memory, settings and personalisation are copied to each device you sign in on. Your files stay on the computer that has them, except those Æven makes for you and the folders you bring over. API keys and connected accounts set up on one device do not travel.
+Conversations, memory and personalisation are copied to each device you sign in on. Settings stay on the device you set them on, so each can have its own language, look and default model. Your files stay on the computer that has them, except those Æven makes for you and the folders you bring over. API keys and connected accounts set up on one device do not travel.
 
 The folders of your workspaces, Git projects included, follow you to your other computers. [Workspace files on all your computers](/docs/using/workspace-sync) To see what syncs and turn it off on one device, open **Settings → Account → Sync**. [Sync](/docs/account/sync)
 

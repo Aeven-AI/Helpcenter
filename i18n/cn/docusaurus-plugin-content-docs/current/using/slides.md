@@ -36,10 +36,12 @@ description: 从 36 个幻灯片模板中选一个，告诉 Æven 演示文稿�
 | --- | --- |
 | PDF | 每页幻灯片一页，和设计完全一样 |
 | PowerPoint | 可编辑的文字、形状和图片，使用模板的字体，并带上你的演讲者备注。字体随文件一起保存，所以在没有这些字体的电脑上看起来也一样 |
-| Keynote | 由 Keynote 从 PowerPoint 文件转换而来，需要在装有桌面版 Æven 和 Keynote 的 Mac 上 |
+| Keynote | 由 Keynote 从 PowerPoint 文件转换而来，需要在装有桌面版 Æven 和 Keynote 的 Mac 上。在网页对话里，由你某台运行着 Æven 的 Mac 来制作 |
 | HTML | 用浏览器放映的演示文稿，带有动画和视频 |
 
-制作 Keynote 文件之前，Æven 会请你批准，因为它要在你的 Mac 上安装模板的字体，并打开 Keynote 来转换。Keynote 文件不会带上字体：要在另一台 Mac 上打开，先在那台 Mac 上安装模板的字体。这些字体都可以在 Google Fonts 免费获取。
+制作 Keynote 文件之前，Æven 会请你批准，因为它要在你的 Mac 上安装模板的字体，并打开 Keynote 来转换。在 Æven Web 上制作演示文稿时，Æven 会请你一台运行着 Æven 的 Mac 来制作 Keynote 文件，做好后它会出现在演示文稿旁边。没有开着的 Mac 时，你会拿到 PDF 和 PowerPoint 文件，Æven 会说明 Keynote 文件需要你的 Mac。只要 **设置 → 通用设置 → 为其他设备制作 Pages 和 Keynote 文件** 开着（默认开启），Mac 就会参与。
+
+Keynote 文件不会带上字体：要在另一台 Mac 上打开，先在那台 Mac 上安装模板的字体。这些字体都可以在 Google Fonts 免费获取。
 
 ## 费用
 

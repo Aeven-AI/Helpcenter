@@ -15,6 +15,7 @@ These pages are written for using Æven, not for building with it. Every page st
 - **New here?** [Install Æven and sign in](/docs/getting-started/install-and-sign-in), then [finish a first task](/docs/getting-started/your-first-task).
 - **Wondering why this one is different?** [Æven runs on your computer, keeps what it learns in a place you own, never reads your memory, and is open source](/docs/getting-started/why-aeven).
 - **Using it daily?** Learn [how approvals work](/docs/using/approvals) and [where your work lands](/docs/using/where-your-work-lands).
+- **Working with other people?** [Send, transfer or share a project](/docs/using/share-a-project), then [work in it together](/docs/using/shared-chats).
 - **Want it to run on its own?** Set up a [bot](/docs/automation/automations).
 - **Bringing in mail, calendar, or chat?** Connect it under [Connectors](/docs/connections/connected-apps).
 - **Teaching it a job once?** [Skills](/docs/using/skills) hold the procedure; a [bot](/docs/automation/automations) runs it on a schedule.
@@ -27,14 +28,15 @@ These pages are written for using Æven, not for building with it. Every page st
 | --- | --- |
 | Getting started | Installing, signing in, and the first conversation |
 | The conversation | The message box, attachments, commands, steering and queueing, following the work, approvals, goals and plans, dictation, helper agents and work that keeps running |
-| Workspaces and files | The sidebar, moving and exporting conversations, folders, the files Æven makes, the Files panel and the terminal |
-| Making things | Images and video, Motion films, slides, resumes, and sharing an answer |
+| Workspaces and files | The sidebar, moving, exporting and deleting conversations, folders, the files Æven makes, the Files panel and the terminal |
+| Making things | Images and video, Motion films, slides, resumes, websites and web apps, and maps |
+| Working together | Sending, transferring and sharing projects, shared chats, and sharing an answer |
 | Models, memory and skills | Choosing a model, your own providers and subscriptions, memory, and skills |
 | Browser, apps and devices | The browser beside the conversation and in your own browser, computer use, phones and simulators, and the Recorder |
 | Across your devices | Using Æven on several computers and on the web, and workspace files that follow you |
 | Tips and tricks | Everything Æven can do, features combined, bots worth setting up, and the skill catalog |
 | Bots | Work that repeats without you starting it |
 | Connections | Connectors: Google, Microsoft, GitHub, Slack, Discord, Telegram, WhatsApp, email, MCP |
-| Account and app | Your account, plans and credits, every setting, appearance and language, sync, end-to-end encryption, your data, and the desktop app |
+| Account and app | Your account, notifications, plans and credits, every setting, appearance and language, sync, end-to-end encryption, your data, and the desktop app |
 | Help | What to try when something goes wrong |
 | Legal | [Privacy Policy](/docs/privacy) and [Terms of Service](/docs/terms) |

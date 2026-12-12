@@ -9,13 +9,14 @@ description: Dónde viven tus archivos, tus conversaciones y tus cuentas conecta
 
 ## En tu computadora
 
-- **Tus archivos** se quedan donde están. Æven los lee y los escribe en la carpeta que elegiste; no copia tus carpetas a ningún otro sitio.
-- **Las conversaciones y los ajustes** se guardan en la carpeta de datos propia de Æven en tu computadora, así que las conversaciones anteriores están ahí cuando vuelves a abrir la aplicación. Una copia también se sincroniza con tu cuenta, para que aparezcan en tus otros dispositivos.
+- **Tus archivos** se quedan donde están. Æven los lee y los escribe en la carpeta que elegiste. Con la [sincronización de archivos](../using/workspace-sync.md), la carpeta de un espacio de trabajo también se copia a tus otras computadoras y a Æven Cloud, y la carpeta de un [proyecto compartido](../using/shared-chats.md) a las computadoras de sus miembros.
+- **Las conversaciones** se guardan en la carpeta de datos propia de Æven en tu computadora, así que las conversaciones anteriores están ahí cuando vuelves a abrir la aplicación. Una copia también se sincroniza con tu cuenta, para que aparezcan en tus otros dispositivos.
+- **Los ajustes** se quedan en el dispositivo en el que los eliges.
 - **El estado de inicio de sesión** se guarda en esa computadora, así que no tienes que iniciar sesión otra vez en cada arranque.
 
 ## En tus otros dispositivos {#en-tus-otros-dispositivos}
 
-Inicia sesión con la misma cuenta en una segunda computadora y verás la misma memoria, las mismas conversaciones, los mismos ajustes y la misma personalización. Cada cambio se cifra en el dispositivo donde ocurre y se envía a tu cuenta; los otros dispositivos lo recogen, normalmente en menos de un segundo mientras ambos están conectados. Las carpetas en las que trabajas también pueden seguirte.
+Inicia sesión con la misma cuenta en una segunda computadora y verás la misma memoria, las mismas conversaciones y la misma personalización. Los ajustes como el idioma, la apariencia y el modelo predeterminado se quedan en cada dispositivo. Cada cambio se cifra en el dispositivo donde ocurre y se envía a tu cuenta; los otros dispositivos lo recogen, normalmente en menos de un segundo mientras ambos están conectados. Las carpetas en las que trabajas también pueden seguirte.
 
 **Ajustes → Cuenta → Sincronización** muestra si este dispositivo está al día, enumera tus dispositivos y te permite detener la sincronización de una computadora sin borrar lo que contiene. [Sincronización](sync.md)
 
@@ -23,7 +24,7 @@ La copia sincronizada se guarda cifrada en los servidores de Æven. Al principio
 
 ## En los servidores de Æven {#en-los-servidores-de-aeven}
 
-Tu cuenta, tu plan y tu saldo de créditos viven con tu cuenta de Æven. La copia de tu memoria, tus conversaciones, tus ajustes y tu personalización que viaja entre tus dispositivos también se guarda allí, para que un dispositivo que estuvo desconectado pueda ponerse al día. A los servicios conectados se llega mediante tokens que emite el proveedor cuando inicias sesión; esos tokens son lo que hace funcionar una conexión hasta que la quitas.
+Tu cuenta, tu plan y tu saldo de créditos viven con tu cuenta de Æven. La copia de tu memoria, tus conversaciones y tu personalización que viaja entre tus dispositivos también se guarda allí, para que un dispositivo que estuvo desconectado pueda ponerse al día. Æven Cloud también guarda la carpeta de tu cuenta y una copia de tus espacios de trabajo, hasta el almacenamiento de tu plan. [Planes y créditos](plans-and-credits.md#storage) A los servicios conectados se llega mediante tokens que emite el proveedor cuando inicias sesión; esos tokens son lo que hace funcionar una conexión hasta que la quitas.
 
 El contenido de una tarea se envía al modelo que la responde para producir la respuesta. [Elige un modelo](../using/models.md) dice qué modelo responde.
 
@@ -42,10 +43,11 @@ Elige **Exportar** y escoge dónde guardar el archivo (algunos navegadores lo de
 
 | Para eliminar | Haz esto |
 | --- | --- |
-| Una conversación | Bórrala de la barra lateral |
+| Una conversación | **Opciones → Eliminar sesión** en la conversación. Espera en la papelera durante 14 días; **Eliminar para siempre** o **Vaciar papelera** la borra al momento, con los recuerdos aprendidos en ella — [Eliminar y restaurar conversaciones](../using/trash.md) |
 | Un enlace compartido | **Compartir → Gestionar** bajo cualquier respuesta, y la papelera junto al enlace — [Compartir una respuesta](../using/share-a-response.md) |
 | Un recuerdo | Elimínalo en **Ajustes → Memoria** |
 | Una conexión | Elimínala en **Ajustes → Conectores** o revócala en el proveedor |
+| Versiones antiguas de archivos, cachés y copias sin usar en Æven Cloud | **Ajustes → Cuenta → Sincronización → Administrar almacenamiento** en Æven Web — [Administrar almacenamiento](sync.md#manage-storage) |
 | Una skill que importaste | **Eliminar habilidad** en **Ajustes → Habilidades** |
 | Tu cuenta y todos sus datos | **Eliminar cuenta**: mira más abajo |
 
@@ -73,6 +75,7 @@ Al confirmar:
 ## Relacionado
 
 - [Sincronización](sync.md)
+- [Eliminar y restaurar conversaciones](../using/trash.md)
 - [Tu cuenta](your-account.md)
 - [Lo que Æven recuerda](../using/memory.md)
 - [Conectores](../connections/connected-apps.md)

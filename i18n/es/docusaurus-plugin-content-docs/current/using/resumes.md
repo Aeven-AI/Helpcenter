@@ -47,9 +47,11 @@ Los archivos se guardan en una carpeta propia del espacio de trabajo de la conve
 | --- | --- |
 | PDF | Una página A4 por página, exactamente como está diseñada |
 | Word | Cada página es el diseño con el texto editable encima, con las fuentes de la plantilla. Los cambios pequeños de texto funcionan en Word; para cambiar la maquetación, pídeselo a Æven |
-| Pages | Creado por Pages a partir del archivo de Word, en un Mac con la app de escritorio y Pages instalados |
+| Pages | Creado por Pages a partir del archivo de Word, en un Mac con la app de escritorio y Pages instalados. Desde un chat web, lo crea uno de tus Mac que tenga Æven abierto |
 
-Æven te pide aprobación antes de crear el archivo de Pages, porque instala las fuentes de la plantilla en tu Mac y abre Pages para convertir el currículum. Un archivo de Pages no lleva sus fuentes: para abrirlo en otro Mac, instala allí las fuentes de la plantilla. Todas son gratuitas en Google Fonts.
+Æven te pide aprobación antes de crear el archivo de Pages, porque instala las fuentes de la plantilla en tu Mac y abre Pages para convertir el currículum. Cuando el currículum se hace en Æven Web, Æven pide a uno de tus Mac que tenga Æven abierto que cree el archivo de Pages, y aparece junto al currículum. Sin ningún Mac encendido, recibes los archivos PDF y Word, y Æven dice que el archivo de Pages necesita tu Mac. Un Mac participa mientras **Ajustes → General → Crear archivos de Pages y Keynote para otros dispositivos** está activado, como lo está de forma predeterminada.
+
+Un archivo de Pages no lleva sus fuentes: para abrirlo en otro Mac, instala allí las fuentes de la plantilla. Todas son gratuitas en Google Fonts.
 
 ## Cuánto cuesta
 

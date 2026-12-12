@@ -58,5 +58,9 @@
   "sidebar.help.category.Across your devices": {
     "message": "跨设备使用",
     "description": "The label for category 'Across your devices' in sidebar 'help'"
+  },
+  "sidebar.help.category.Working together": {
+    "message": "协作",
+    "description": "The label for category 'Working together' in sidebar 'help'"
   }
 }

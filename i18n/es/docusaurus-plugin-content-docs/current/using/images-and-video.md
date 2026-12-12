@@ -92,6 +92,10 @@ Las imágenes y los clips tienen sus propios modelos, aparte del que responde: *
 
 Pregunta cómo es algo de verdad (un edificio, un lugar, una obra de arte, un producto) y Æven puede mostrarte fotografías reales de la web en lugar de crear una. Aparecen como una fila de imágenes en la conversación. Para las noticias, cada historia llega como una tarjeta con su imagen y su titular; el titular abre el artículo.
 
+Pregunta dónde está algo, o cómo llegar, y Æven dibuja en cambio un mapa de Google en la conversación. [Mapas](./maps.md)
+
+Cuando Æven crea un sitio web, una presentación u otro trabajo visual que necesita fotos y no has dicho de dónde salen, pregunta una vez: fotos de archivo o imágenes que genera él.
+
 ## Cuánto cuesta
 
 Las imágenes y los vídeos los crea un modelo, y cada uno gasta créditos de tu plan como cualquier otra petición. Los clips más largos y las imágenes más grandes cuestan más. [Planes y créditos](../account/plans-and-credits.md)

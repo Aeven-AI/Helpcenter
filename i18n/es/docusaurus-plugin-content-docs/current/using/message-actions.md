@@ -35,7 +35,7 @@ Para conservar también la línea original de la conversación, ramifica antes d
 
 **Ramificar en una conversación nueva** bajo una respuesta abre una conversación nueva que contiene todo hasta esa respuesta. Sigue allí en otra dirección; la conversación original no se toca.
 
-Está disponible en la última respuesta de un intercambio terminado. En otros sitios dice **Solo disponible en el último mensaje de un turno completado**. Para copiar una conversación entera, usa **Bifurcar sesión**. [Mover, bifurcar, exportar o archivar una conversación](./conversation-menu.md#fork-session)
+Está disponible en la última respuesta de un intercambio terminado. En otros sitios dice **Solo disponible en el último mensaje de un turno completado**. Para copiar una conversación entera, usa **Opciones → Bifurcar sesión**. [El menú Opciones de la conversación](./conversation-menu.md#fork-session)
 
 ## Valorar una respuesta
 

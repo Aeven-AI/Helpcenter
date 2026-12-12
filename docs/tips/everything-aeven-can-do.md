@@ -15,7 +15,7 @@ Where it matters, a row says where a capability works. **Desktop** is the app on
 | --- | --- | --- |
 | Files in a folder | "Rename these scans by the date on each page" | Desktop. On Web, files live in your account folder |
 | Commands | "Convert every video in this folder to MP4" | Desktop, and in a sandbox on Web |
-| [The terminal](/docs/using/terminal) | Open shells in the conversation's folder, as many tabs as you like; Æven can type in them while you watch | Desktop |
+| [The terminal](/docs/using/terminal) | Open shells in the conversation's folder, as many tabs as you like; Æven can type in them while you watch. On the web it runs in Æven Cloud | Desktop and Web |
 | [The browser beside the conversation](/docs/using/browser) | "Open the supplier's site and find the delivery terms". Tabs, address-bar search, zoom, dark mode, copy a screenshot, clear cookies | Desktop |
 | [Your own browser](/docs/using/browser-extension) | "In my Chrome, download last month's invoices from the portal". With the Æven extension it works in tabs of its own in Chrome, Brave or Edge, signed in as you, and shows each step there; your other tabs are left alone | Desktop and Web |
 | [Apps on your computer](/docs/using/computer-use) | "Export the quarter's report from my accounting app as PDF" | Desktop |
@@ -48,10 +48,11 @@ Where it matters, a row says where a capability works. **Desktop** is the app on
 | --- | --- |
 | [Move a conversation to another workspace](/docs/using/conversation-menu#move-to-workspace) | **Options → Move to workspace** carries the whole conversation into another folder; files it already made stay where they are |
 | [Export a conversation](/docs/using/conversation-menu#export-session) | **Options → Export session** downloads the complete history as a ZIP |
+| [Delete and restore](/docs/using/trash) | Deleted conversations and workspaces wait 14 days in **Deleted conversations** before they are gone |
 | [Files at the end of an answer](/docs/using/produced-files) | See what Æven created or edited, preview it beside the conversation, open it, or show it in its folder |
 | [Everything Æven created](/docs/using/created) | One page with every document, deck, resume, app, image and video from all your conversations, to filter, search and open |
 | [The Files panel](/docs/using/files-panel) | Browse, search, rename, duplicate and delete the conversation's files, and edit them beside the chat with autosave |
-| [Earlier versions of a file](/docs/using/files-panel#earlier-versions) | See and restore a file as it was before Æven's edits or yours (desktop) |
+| [Earlier versions of a file](/docs/using/files-panel#earlier-versions) | See and restore a file as it was before Æven's edits or yours, or a whole app as it was before an answer |
 | [Æven and the Files panel](/docs/using/files-panel#æven-and-the-files-panel) | Ask about the file you have open or the moment a video is paused at; Æven opens, searches and plays files there |
 | [The right sidebar](/docs/using/right-sidebar) | Several panels per conversation in tabs, full screen when you need it, remembered per conversation |
 
@@ -66,8 +67,9 @@ Where it matters, a row says where a capability works. **Desktop** is the app on
 | [Images](/docs/using/images-and-video) | "A retro travel poster of Lisbon, space at the top for a title", or start from an idea in **Inspiration** | Desktop and Web |
 | [Sketch to artwork](/docs/using/images-and-video#sketch) | Draw on a blank sheet in **Inspiration** and Æven turns the drawing into a finished picture | Desktop and Web |
 | [Video clips](/docs/using/images-and-video#video) | "A five-second clip of waves at sunset, slow pan to the right" | Desktop and Web |
-| [Motion films](/docs/using/motion-films) | "Make a 30-second animated explainer of these three numbers, with our logo"; export it as MP4, with earlier versions kept | Desktop and Web |
-| Web pages and apps | "Build a one-page site for the event and show it to me" | Desktop, and on Web inside your account folder |
+| [Motion films](/docs/using/motion-films) | "Make a 30-second animated explainer of these three numbers, with our logo"; download it as MP4, with earlier versions kept | Desktop and Web |
+| [Websites and web apps](/docs/using/web-apps) | "A site for my salon with online booking and an agenda only I can see"; publish it on its own address, or share it with people you invite | Desktop and Web |
+| [Maps](/docs/using/maps) | "Show the walk from the station to the museum" draws a Google map in the conversation | Desktop and Web |
 
 **Video clips and Motion films are different.** A clip is generated footage: a scene described in words. A **Motion film** is drawn, frame by frame, from what you give it — your text, your numbers, your logo, your photos — so every word is spelled right and every figure is exact. Use clips for atmosphere, Motion for anything that has to say something precisely: a product launch, a results summary, a social post, a short tutorial.
 
@@ -86,10 +88,21 @@ It also searches the web and reads pages on its own when a task needs current in
 
 | Capability | What it gives you |
 | --- | --- |
-| [Choose a model](/docs/using/models) | Pick the model and effort in the message box, or with `/model`; the choice becomes the model new conversations start with |
+| [Choose a model](/docs/using/models) | Pick the model and effort in the message box, or with `/model`; the choice becomes the model new conversations start with on that device |
 | [Image and video models](/docs/using/models#images-and-video) | Choose which model makes pictures and clips, from the message box's **Settings** button or with `/image-model` and `/video-model` |
 | [Add a model provider](/docs/using/model-providers) | Your own API key, an OpenAI-compatible gateway or a local model, with a switch for each of its models |
-| [Use an AI subscription](/docs/using/model-subscriptions) | Sign in with ChatGPT Plus or Pro, SuperGrok or X Premium, or Claude Pro or Max through Claude Code, use their models and watch their usage limits |
+| [Use an AI subscription](/docs/using/model-subscriptions) | Sign in with ChatGPT Plus or Pro, SuperGrok or X Premium, Claude Pro or Max through Claude Code, or GitHub Copilot, use their models and watch their usage limits |
+
+## Work with other people
+
+| Capability | What it does |
+| --- | --- |
+| [Send a copy of a project](/docs/using/share-a-project#send-a-copy) | Someone gets their own copy of a workspace's folder; yours stays as it is |
+| [Transfer a project](/docs/using/share-a-project#transfer) | Hand a project over with its published apps, their addresses and their data |
+| [Work together](/docs/using/share-a-project#work-together) | Invite people into a project as admins or members, with the same files on every member's computer |
+| [Shared chats](/docs/using/shared-chats) | Talk with the people in a project and call Æven in with `@aeven`; whoever calls it pays for that answer |
+| [Share one chat](/docs/using/shared-chats#share-one-chat) | **Options → Members** invites people into a single conversation |
+| [Notifications](/docs/account/notifications) | Offers, invitations and mentions in your account menu; a notification on your devices when a chat finishes or needs you |
 
 ## Your accounts
 
@@ -135,15 +148,16 @@ Sign in on another computer or at [chat.aeven.io](https://chat.aeven.io) and the
 | [Workspace files on every computer](/docs/using/workspace-sync) | Folders and Git projects follow you to your other computers, with a comparison when a file changed on two |
 | [Sync control](/docs/account/sync) | See how far sync has got, list your devices, or keep one computer to itself |
 | [Install on your phone](/docs/getting-started/install-and-sign-in#on-your-phone) | Add Æven Web to your home screen |
+| [Notifications](/docs/account/notifications) | Know when a chat finishes or needs you, on your computer or phone |
 
 ## Your account and the app
 
 | Capability | What it gives you |
 | --- | --- |
 | [Settings map](/docs/account/settings) | Every Settings section and General setting, with the page that explains it |
-| [Theme and font size](/docs/account/appearance-and-language) | Light, Dark or System, and text from 12 to 24 |
+| [Theme and font size](/docs/account/appearance-and-language) | Light, Dark or System, and text from 12 to 24, with a size of its own on phones |
 | [Conversation display](/docs/account/appearance-and-language#conversation-display) | **Extended** keeps every step open and shows each answer's usage, run time and speed |
-| [Language](/docs/account/appearance-and-language#language) | 中文, English or Español; it follows your account to every device and to Æven's emails |
+| [Language](/docs/account/appearance-and-language#language) | 中文, English or Español, set on each device |
 | [Plugin settings](/docs/account/plugins) | Content search, web search limits, the models helper agents use, limits on commands |
 | [Sign in your way](/docs/account/your-account#sign-in) | Email, passkey, X, Apple or Google, with password reset |
 | [Two-factor authentication](/docs/account/your-account#two-factor-authentication) | Authenticator-app codes plus one-time recovery codes |
@@ -156,7 +170,7 @@ Sign in on another computer or at [chat.aeven.io](https://chat.aeven.io) and the
 
 ## Desktop or Web? {#desktop-or-web}
 
-Æven Web is the quick way in: nothing to install, and your conversations and memory are already there. It works on our servers, in a sandbox with its own files, and works in your own browser through the extension. On its own it cannot touch your computer: no folders of yours, no terminal, no apps, no phones or simulators, no browser beside the conversation. Keep the desktop app open, though, and you can send a conversation on the web to your computer, with all of that. [Your desktop from Æven Web](/docs/using/desktop-from-web)
+Æven Web is the quick way in: nothing to install, and your conversations and memory are already there. It works on our servers, in a sandbox with its own files, and works in your own browser through the extension. On its own it cannot touch your computer: no folders of yours, no apps, no phones or simulators, no browser beside the conversation. Its terminal runs in Æven Cloud. Keep the desktop app open, though, and you can send a conversation on the web to your computer, with all of that. [Your desktop from Æven Web](/docs/using/desktop-from-web)
 
 For serious work, use the desktop app. [Install Æven](/docs/getting-started/install-and-sign-in)
 

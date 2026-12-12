@@ -60,13 +60,13 @@ Un archivo se abre en lugar del árbol, o a su lado cuando la barra es lo bastan
 | Markdown | Como texto con formato |
 | Imágenes, video, audio | Como imagen o con un reproductor |
 | Páginas web (HTML) | Como la página en funcionamiento, o como su código fuente |
-| Películas Motion | Como la película. Una película que no se puede reproducir aquí dice **Esta animación no está disponible en este dispositivo.** [Películas Motion](./motion-films.md) |
+| Películas Motion | Como el vídeo de la película, en el reproductor de vídeo. [Películas Motion](./motion-films.md) |
 
-Una página web tiene un campo de ruta en lugar de la ruta de la carpeta: escribe otra página del mismo sitio y pulsa Intro para ir a ella, o sigue los propios enlaces de la página. **Mostrar el código fuente** y **Mostrar la página renderizada** alternan entre el código y la página. Un sitio o una aplicación que Æven construyó tiene **Publicar** arriba, para ponerlo en línea en una dirección propia. [Sitios web y aplicaciones web](./web-apps.md#publish-it)
+Una página web tiene un campo de ruta en lugar de la ruta de la carpeta: escribe otra página del mismo sitio y pulsa Intro para ir a ella, o sigue los propios enlaces de la página. **Mostrar el código fuente** y **Mostrar la página renderizada** alternan entre el código y la página. Un sitio o una aplicación que Æven construyó tiene **Publicar** arriba, para ponerlo en línea en una dirección propia, y **Compartir** al lado, para que solo las personas que invites puedan abrirlo. Encima de la página, **Ruta de la página** enumera las páginas del sitio, con **Recargar página**; en Æven Web, **Abrir en el navegador** abre la página en una pestaña propia. [Sitios web y aplicaciones web](./web-apps.md#publish-it)
 
 Los PDF, Word, Excel, PowerPoint y otros documentos necesitan su propia aplicación: en la app de escritorio se abren en ella y en Æven Web se descargan. Un archivo que no se puede mostrar en el panel dice por qué, por ejemplo **No es un archivo de texto, no se puede previsualizar**, **Fuera de este espacio de trabajo**, o **No disponible:** con un motivo. Una imagen dentro de un archivo Markdown que no se puede mostrar dice **Imagen no mostrada**.
 
-**Más opciones** (el ⋮ de la barra del archivo) reúne **Recargar archivo**, **Descargar archivo**, **Versiones anteriores** y **Mostrar árbol de archivos** u **Ocultar árbol de archivos**. En la app de escritorio, el botón con el icono de la aplicación abre el archivo en su aplicación habitual, y la flecha de al lado, **Abrir con…**, enumera las demás que pueden abrirlo, con la habitual marcada **(predeterminado)**. La lista dice **Buscando aplicaciones…** un momento, **Ninguna aplicación puede abrir este archivo** cuando no hay ninguna, y **No se pudieron listar las aplicaciones** cuando tu equipo no respondió. **Cerrar archivo** (×) vuelve al árbol.
+**Más opciones** (el ⋮ de la barra del archivo) reúne **Recargar archivo**, **Descargar archivo** (**Descargar código fuente** en una app, un zip de su carpeta), **Versiones anteriores** y **Mostrar árbol de archivos** u **Ocultar árbol de archivos**. En la app de escritorio, el botón con el icono de la aplicación abre el archivo en su aplicación habitual, y la flecha de al lado, **Abrir con…**, enumera las demás que pueden abrirlo, con la habitual marcada **(predeterminado)**. La lista dice **Buscando aplicaciones…** un momento, **Ninguna aplicación puede abrir este archivo** cuando no hay ninguna, y **No se pudieron listar las aplicaciones** cuando tu equipo no respondió. **Cerrar archivo** (×) vuelve al árbol.
 
 ## Editar un archivo
 
@@ -103,13 +103,11 @@ Al crear, renombrar, mover o eliminar algo, el panel dice qué lo impidió:
 
 ## Versiones anteriores
 
-En la app de escritorio, Æven guarda las versiones anteriores de un archivo: el texto justo antes de cada cambio que Æven hace con sus herramientas de archivos, y justo antes de tus propias ediciones en el panel. Los cambios hechos por comandos u otras aplicaciones no dejan versión.
+Æven guarda las versiones anteriores de un archivo: el texto justo antes de cada cambio que Æven hace con sus herramientas de archivos, y justo antes de tus propias ediciones en el panel. Antes de cada respuesta guarda también los archivos que hizo la conversación, así que un cambio hecho por un comando también deja una versión. Los cambios hechos por otras aplicaciones no dejan ninguna. En la página de una app, **Versiones anteriores** enumera versiones de la app entera, y restaurar una devuelve la app entera. [Sitios web y aplicaciones web](./web-apps.md#go-back-to-an-earlier-version)
 
 Elige **Más opciones → Versiones anteriores**. Una ventana titulada **Versiones anteriores de “…”** nombra cada versión, como **Antes de la edición de Æven · 14:32** o **Antes de tu edición · 14:35**; elige una para ver qué ha cambiado desde entonces, o **Esta versión es igual al archivo actual.** **Restaurar esta versión** la devuelve al editor y se guarda como cualquier edición. Un archivo sin versiones dice **Aún no hay versiones anteriores**.
 
 Para revisar lo que Æven acaba de cambiar, haz clic derecho en un archivo de una respuesta y elige **Revisar cambios**: se abre la misma ventana, en la versión de antes del último cambio de Æven. [Archivos que Æven creó o editó](./produced-files.md)
-
-Æven Web no guarda versiones anteriores: la ventana dice **Este Host no guarda versiones anteriores**.
 
 ## Æven y el panel Archivos
 

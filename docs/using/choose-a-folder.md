@@ -36,7 +36,7 @@ If the folder cannot be used, **Couldn’t open folder** says why; **Choose agai
 
 ## Change folders later
 
-Once a conversation has started, its workspace is fixed. To carry on in another folder, move the conversation with **Options → Move to workspace**; its files stay where they are. [Move, fork, export or archive a conversation](/docs/using/conversation-menu#move-to-workspace)
+Once a conversation has started, its workspace is fixed. To carry on in another folder, move the conversation with **Options → Move to workspace**; its files stay where they are. [The conversation's Options menu](/docs/using/conversation-menu#move-to-workspace)
 
 When the folder itself has moved, or a workspace came from another computer, point the workspace at the right folder with **Link workspace** in its menu in the sidebar. [Workspace files on all your computers](/docs/using/workspace-sync)
 

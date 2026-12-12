@@ -18,6 +18,7 @@ Your avatar sits in the corner of the window. Choose it for:
 | **Settings** | Opens Settings. [Settings](/docs/account/settings) |
 | **Language** | Switches the app between 中文, English and Español. [Appearance and language](/docs/account/appearance-and-language#language) |
 | **Help center** | Opens this help center in your language |
+| **Notifications** | Copies, transfers and invitations people sent you, and mentions in shared chats, with a count of the ones you have not seen. [Notifications](/docs/account/notifications) |
 | **Sign out** | Signs you out on this device |
 
 ## Sign in

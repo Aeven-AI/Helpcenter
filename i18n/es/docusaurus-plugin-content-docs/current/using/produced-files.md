@@ -24,7 +24,13 @@ Los nombres de archivo que Æven menciona en sus palabras finales también son e
 
 Haz clic en una fila. El archivo se abre en la barra lateral derecha, para que lo leas junto a la conversación.
 
-Cuando la barra lateral no puede mostrar un archivo, se abre en su propia app en tu computadora si usas la aplicación de escritorio; si no, se descarga. Un archivo hecho en otro de tus dispositivos se descarga a partir de la copia que guardó Æven.
+Cuando la barra lateral no puede mostrar un archivo, se abre en su propia app en tu computadora si usas la aplicación de escritorio. En Æven Web, un PDF se abre en una pestaña nueva del navegador, y los demás archivos se descargan.
+
+Æven guarda una copia de cada archivo que hace una conversación, así que se abre en todos tus dispositivos, incluso mientras la computadora que lo hizo está apagada. Un archivo sin copia en ningún sitio dice **No se pudo abrir el archivo**: puede que se hiciera en otro de tus dispositivos.
+
+Una imagen que Æven muestra en su respuesta aparece donde la pone la respuesta, y no se repite en la lista de archivos de abajo.
+
+Una respuesta que construye un sitio web o una app muestra en cambio una sola tarjeta para él, con **Vista previa** y **Detalles**. [Sitios web y aplicaciones web](./web-apps.md#watch-it-run)
 
 ## En la aplicación de escritorio
 

@@ -24,7 +24,13 @@ File names Æven mentions in its closing words are links too: click one to open 
 
 Click a row. The file opens in the right sidebar, so you can read it next to the conversation.
 
-When the sidebar cannot show a file, it opens in its own app on your computer if you use the desktop app; otherwise it downloads. A file made on another of your devices downloads from the copy Æven kept.
+When the sidebar cannot show a file, it opens in its own app on your computer if you use the desktop app. On Æven Web, a PDF opens in a new browser tab, and other files download.
+
+Æven keeps a copy of each file a conversation makes, so it opens on all your devices, even while the computer that made it is off. A file with no copy anywhere says **Couldn't open file**: it may have been made on another of your devices.
+
+A picture Æven shows in its answer appears where the answer puts it, and is not repeated in the list of files below.
+
+An answer that builds a website or app shows one card for it instead, with **Preview** and **Details**. [Websites and web apps](/docs/using/web-apps#watch-it-run)
 
 ## In the desktop app
 

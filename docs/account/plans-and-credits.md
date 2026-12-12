@@ -23,6 +23,21 @@ Each plan's card shows its price **/ month** and what it includes; a larger plan
 
 A plan that is not open for subscription yet says so when you choose it (*subscriptions open soon. Until then, add credits to keep going.*), with **Got it**; until it opens, credits carry you.
 
+## Storage {#storage}
+
+Each plan includes room in Æven Cloud for your account folder and the copies of your workspaces; its card shows it, for example *1 GB cloud storage*.
+
+| Plan | Cloud storage |
+| --- | --- |
+| Free | 1 GB, or 5 GB once you have bought credits |
+| Pro | 5 GB |
+| Heavy | 10 GB |
+| Super Heavy | 30 GB |
+
+To free space, use **Manage storage** in **Settings → Account → Sync** on Æven Web. [Manage storage](/docs/account/sync#manage-storage)
+
+When a downgrade or cancellation would leave you with more than the new plan includes, the confirmation says so and gives the date from which you have 30 days to free space. After that, new files are refused until what you keep fits. Nothing is deleted, and your conversations keep saving.
+
 ## Changing plan
 
 Choose **Upgrade** or **Downgrade** on a plan's card. Æven says what will happen and asks you to confirm: an upgrade asks whether to upgrade now and pay the prorated difference today, a downgrade says from which date you switch, and cancelling says until when you keep your plan before you move to Free.

@@ -63,7 +63,19 @@ Comprueba la carpeta en el control de carpetas: una tarea escribe en la carpeta 
 | Qué dice | Dónde mirar |
 | --- | --- |
 | **Falló la generación de la imagen** o **Falló la generación del video** en el marco | Haz clic en la marca de aviso para leer por qué. [Imágenes y vídeo](../using/images-and-video.md#mientras-se-crea) |
-| **La exportación falló** en una película Motion | [Películas Motion](../using/motion-films.md#expórtala) |
+| **No se pudo mostrar la animación** | Haz clic en la marca de aviso para leer por qué. [Películas Motion](../using/motion-films.md#if-the-film-does-not-show) |
+
+## Enviar o compartir un proyecto no funcionó
+
+**Este proyecto es demasiado grande para enviarlo.**, **Activa la sincronización en Ajustes en este dispositivo y vuelve a intentarlo.**, **Tu rol no permite este cambio.** y los demás mensajes de copias, transferencias e invitaciones tienen cada uno su solución en [Enviar, transferir o compartir un proyecto](../using/share-a-project.md#when-it-does-not-work).
+
+## Una conversación ha desaparecido
+
+Una conversación eliminada espera 14 días en **Conversaciones eliminadas**: marca **Opciones de vista → Mostrar eliminadas** en la barra lateral para verla, y luego ábrela y restáurala. [Eliminar y restaurar conversaciones](../using/trash.md)
+
+## No llegan notificaciones
+
+Comprueba **Ajustes → General → Notificaciones** en ese dispositivo. **Desactivadas en los ajustes de este dispositivo.** significa que tu sistema o tu navegador las bloquea. En un iPhone, añade primero Æven a tu pantalla de inicio; en Brave, activa la mensajería push. [Notificaciones](../account/notifications.md)
 
 ## Un bot no se ejecuta
 

@@ -19,6 +19,12 @@ Cuando una tarea produce un archivo — un documento, una hoja de cálculo, un s
 
 Una conversación en **Chats**, el espacio de trabajo para conversaciones sin una carpeta tuya, también necesita un sitio donde dejar archivos. En la app de escritorio van a la carpeta **chats** dentro de tu carpeta de Æven, `Documents/Aeven`. Esa carpeta sigue a tu cuenta a tus otras computadoras y a Æven Web, así que un archivo creado ahí no queda atado a una sola máquina.
 
+Los proyectos que otras personas te envían o comparten contigo llegan a la carpeta **Projects** dentro de tu carpeta de Æven, cada uno como un espacio de trabajo propio. [Enviar, transferir o compartir un proyecto](./share-a-project.md)
+
+## Un proyecto nuevo fuera del espacio de trabajo
+
+Cuando una conversación crea una carpeta de proyecto en otro sitio que no es su propio espacio de trabajo, por ejemplo una app nueva junto a tus otros proyectos, esa carpeta también te sigue: a tus otras computadoras y a Æven Web, así que la app y sus enlaces se abren allí incluso mientras esta computadora está apagada. No se convierte en un espacio de trabajo de tu barra lateral, y la conversación se queda donde estaba.
+
 ## Al lado
 
 Los archivos, las páginas, las terminales y los demás paneles se abren en la [barra lateral derecha](./right-sidebar.md), así puedes ver lo que hace Æven sin salir de la conversación.
@@ -34,6 +40,8 @@ Las conversaciones anteriores siguen en la [barra lateral](./sidebar.md) izquier
 **Creado**, en la barra lateral, reúne en una sola página los documentos, presentaciones, imágenes, vídeos y aplicaciones que Æven creó en todas tus conversaciones. [Todo lo que creó Æven](./created.md)
 
 Una conversación movida a otro espacio de trabajo deja sus archivos anteriores en la carpeta antigua. [Mover a espacio de trabajo](./conversation-menu.md#mover-a-espacio-de-trabajo)
+
+Una conversación eliminada para siempre se lleva consigo los archivos que hizo en la carpeta **chats**, pero nunca archivos de tus propias carpetas. [Eliminar y restaurar conversaciones](./trash.md)
 
 ## Relacionado
 

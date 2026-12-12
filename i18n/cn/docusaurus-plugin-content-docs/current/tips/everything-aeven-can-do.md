@@ -15,7 +15,7 @@ description: 所有能力集中在一页——每项能做什么、怎么开口�
 | --- | --- | --- |
 | 文件夹里的文件 | “按每页上的日期给这些扫描件改名” | 桌面。在 Web 上，文件放在你的账号文件夹里 |
 | 命令 | “把这个文件夹里的视频全部转成 MP4” | 桌面；Web 上在沙箱里运行 |
-| [终端](../using/terminal.md) | 在对话的文件夹里打开 shell，标签页想开几个就开几个；Æven 可以在里面输入，你在一旁看着 | 桌面 |
+| [终端](../using/terminal.md) | 在对话的文件夹里打开 shell，标签页想开几个就开几个；Æven 可以在里面输入，你在一旁看着。在网页上，它在 Æven 云端运行 | 桌面和 Web |
 | [对话旁边的浏览器](../using/browser.md) | “打开供应商的网站，找到交货条款”。标签页、地址栏搜索、缩放、深色模式、复制截图、清除 Cookie | 桌面 |
 | [你自己的浏览器](../using/browser-extension.md) | “在我的 Chrome 里，从门户网站下载上个月的发票”。装上 Æven 扩展后，它在 Chrome、Brave 或 Edge 里自己打开的标签页中工作，用的是你的登录身份，每一步都在那里显示；你的其他标签页不受影响 | 桌面和 Web |
 | [你电脑上的应用](../using/computer-use.md) | “从我的记账软件导出本季度报表，存成 PDF” | 桌面 |
@@ -48,10 +48,11 @@ description: 所有能力集中在一页——每项能做什么、怎么开口�
 | --- | --- |
 | [把对话移到另一个工作区](../using/conversation-menu.md#移动到工作区) | **选项 → 移动到工作区** 把整段对话搬到另一个文件夹；它已经做出的文件留在原处 |
 | [导出对话](../using/conversation-menu.md#导出会话) | **选项 → 导出会话** 把完整记录下载为一个 ZIP |
+| [删除与恢复](../using/trash.md) | 删除的对话和工作区会在 **已删除的对话** 里等 14 天，之后才真正消失 |
 | [回答末尾的文件](../using/produced-files.md) | 看看 Æven 创建或编辑了什么，在对话旁边预览、打开，或在所在文件夹里显示 |
 | [Æven 做过的一切](../using/created.md) | 一个页面汇集你所有对话里的每份文档、演示文稿、简历、应用、图片和视频，可以筛选、搜索和打开 |
 | [文件面板](../using/files-panel.md) | 浏览、搜索、重命名、复制和删除对话里的文件，并在聊天旁边编辑，自动保存 |
-| [文件的早期版本](../using/files-panel.md#早期版本) | 查看并恢复文件在 Æven 或你编辑之前的样子（桌面） |
+| [文件的早期版本](../using/files-panel.md#早期版本) | 查看并恢复文件在 Æven 或你编辑之前的样子，或者整个应用在某个回答之前的样子 |
 | [Æven 与文件面板](../using/files-panel.md#æven-与文件面板) | 问它你正打开的文件，或者视频暂停的那一刻；Æven 会在那里打开、搜索和播放文件 |
 | [右侧边栏](../using/right-sidebar.md) | 每段对话可以在标签页里开好几个面板，需要时全屏，并按对话记住 |
 
@@ -66,8 +67,9 @@ description: 所有能力集中在一页——每项能做什么、怎么开口�
 | [图片](../using/images-and-video.md) | “一张复古风的里斯本旅行海报，顶部留出标题的位置”，或者从 **灵感** 里的一个创意开始 | 桌面和 Web |
 | [从草图到作品](../using/images-and-video.md#素描) | 在 **灵感** 里的空白画纸上画，Æven 把你的画变成一张完成的图片 | 桌面和 Web |
 | [视频片段](../using/images-and-video.md#视频) | “一段五秒的日落海浪，镜头缓慢向右平移” | 桌面和 Web |
-| [Motion 动画短片](../using/motion-films.md) | “用这三个数字做一段 30 秒的动画讲解，加上我们的标志”；导出为 MP4，之前的版本都会保留 | 桌面和 Web |
-| 网页与应用 | “给这次活动做一个单页网站，做好给我看” | 桌面；Web 上在你的账号文件夹里 |
+| [Motion 动画短片](../using/motion-films.md) | “用这三个数字做一段 30 秒的动画讲解，加上我们的标志”；下载为 MP4，之前的版本都会保留 | 桌面和 Web |
+| [网站与网页应用](../using/web-apps.md) | “给我的美容院做一个网站，可以在线预约，还有一个只有我能看到的日程表”；把它发布到它自己的网址上，或者只分享给你邀请的人 | 桌面和 Web |
+| [地图](../using/maps.md) | “显示从车站步行到博物馆的路线”，会在对话里画出一张 Google 地图 | 桌面和 Web |
 
 **视频片段和 Motion 动画短片不一样。**片段是生成出来的画面：用文字描述的一个场景。**Motion 动画短片**则是根据你给的内容逐帧画出来的——你的文字、你的数字、你的标志、你的照片——所以每个字都不会写错，每个数字都准确。要营造气氛用片段，要准确表达内容就用 Motion：产品发布、业绩总结、社交帖子、简短教程。
 
@@ -86,10 +88,21 @@ description: 所有能力集中在一页——每项能做什么、怎么开口�
 
 | 能力 | 带给你什么 |
 | --- | --- |
-| [选一个模型](../using/models.md) | 在消息框里或用 `/model` 选择模型和推理等级；你的选择会成为新对话默认使用的模型 |
+| [选一个模型](../using/models.md) | 在消息框里或用 `/model` 选择模型和推理等级；你的选择会成为这台设备上新对话默认使用的模型 |
 | [图片和视频模型](../using/models.md#images-and-video) | 在消息框的 **设置** 按钮里，或用 `/image-model` 和 `/video-model`，选择由哪个模型生成图片和视频片段 |
 | [添加模型提供方](../using/model-providers.md) | 你自己的 API 密钥、兼容 OpenAI 的网关或本地模型，每个模型都有单独的开关 |
-| [使用 AI 订阅](../using/model-subscriptions.md) | 用 ChatGPT Plus 或 Pro、SuperGrok 或 X Premium，或通过 Claude Code 用 Claude Pro 或 Max 登录，使用它们的模型，并随时查看用量上限 |
+| [使用 AI 订阅](../using/model-subscriptions.md) | 用 ChatGPT Plus 或 Pro、SuperGrok 或 X Premium，通过 Claude Code 用 Claude Pro 或 Max，或用 GitHub Copilot 登录，使用它们的模型，并随时查看用量上限 |
+
+## 和别人一起工作
+
+| 能力 | 它做什么 |
+| --- | --- |
+| [发送项目副本](../using/share-a-project.md#send-a-copy) | 对方得到一个工作区文件夹的副本，归他们自己；你的保持原样 |
+| [转让项目](../using/share-a-project.md#transfer) | 把项目连同已发布的应用、它们的网址和数据一起交给对方 |
+| [共同协作](../using/share-a-project.md#work-together) | 以管理员或成员身份邀请别人加入项目，每个成员的电脑上都是同样的文件 |
+| [共享对话](../using/shared-chats.md) | 和项目里的人交谈，用 `@aeven` 叫 Æven 来回答；谁叫它，那次回答就由谁付费 |
+| [分享单个对话](../using/shared-chats.md#share-one-chat) | **选项 → 成员** 邀请别人加入单独的一段对话 |
+| [通知](../account/notifications.md) | 账户菜单里的项目提议、邀请和提及；对话完成或需要你时，在你的设备上发出通知 |
 
 ## 你的账号
 
@@ -135,15 +148,16 @@ description: 所有能力集中在一页——每项能做什么、怎么开口�
 | [在你所有电脑上的工作区文件](../using/workspace-sync.md) | 文件夹和 Git 项目会跟着你到其他电脑上；同一个文件在两台电脑上都改过时，会给出对比 |
 | [同步控制](../account/sync.md) | 查看同步进行到哪儿、列出你的设备，或者让某台电脑不参与同步 |
 | [安装到手机上](../getting-started/install-and-sign-in.md#在手机上) | 把 Æven Web 添加到主屏幕 |
+| [通知](../account/notifications.md) | 在电脑或手机上得知对话何时完成、何时需要你 |
 
 ## 你的账号和应用
 
 | 能力 | 带给你什么 |
 | --- | --- |
 | [设置总览](../account/settings.md) | 每个设置分区和每一项通用设置，以及讲解它的页面 |
-| [主题和字号](../account/appearance-and-language.md) | 浅色、深色或跟随系统，文字大小从 12 到 24 |
+| [主题和字号](../account/appearance-and-language.md) | 浅色、深色或跟随系统，文字大小从 12 到 24，手机上可以单独设置字号 |
 | [对话显示](../account/appearance-and-language.md#conversation-display) | **Extended** 让每个步骤都保持展开，并显示每个回答的用量、运行时间和速度 |
-| [语言](../account/appearance-and-language.md#语言) | 中文、English 或 Español；它跟着你的账号到每台设备，也用于 Æven 发给你的邮件 |
+| [语言](../account/appearance-and-language.md#语言) | 中文、English 或 Español，每台设备分别设置 |
 | [插件设置](../account/plugins.md) | 内容搜索、网页搜索限制、帮手代理使用的模型、命令的限制 |
 | [用你喜欢的方式登录](../account/your-account.md#登录) | 邮箱、通行密钥、X、Apple 或 Google，并可重置密码 |
 | [双重验证](../account/your-account.md#双重验证) | 身份验证器应用的验证码，外加一次性恢复码 |
@@ -156,7 +170,7 @@ description: 所有能力集中在一页——每项能做什么、怎么开口�
 
 ## 桌面版还是网页版？ {#desktop-or-web}
 
-Æven Web 是最快的入口：不用安装，你的对话和记忆都已经在那里。它在我们的服务器上、在一个有自己文件的沙箱里工作，并通过扩展在你自己的浏览器里工作。单靠它自己碰不到你的电脑：没有你的文件夹、没有终端、没有应用、没有手机或模拟器，也没有对话旁边的浏览器。不过只要桌面应用开着，你就可以把网页上的对话交给你的电脑，这些全都能用。[在 Æven Web 上使用你的桌面设备](../using/desktop-from-web.md)
+Æven Web 是最快的入口：不用安装，你的对话和记忆都已经在那里。它在我们的服务器上、在一个有自己文件的沙箱里工作，并通过扩展在你自己的浏览器里工作。单靠它自己碰不到你的电脑：没有你的文件夹、没有应用、没有手机或模拟器，也没有对话旁边的浏览器。它的终端在 Æven 云端运行。不过只要桌面应用开着，你就可以把网页上的对话交给你的电脑，这些全都能用。[在 Æven Web 上使用你的桌面设备](../using/desktop-from-web.md)
 
 认真干活，请用桌面应用。[安装 Æven](../getting-started/install-and-sign-in.md)
 

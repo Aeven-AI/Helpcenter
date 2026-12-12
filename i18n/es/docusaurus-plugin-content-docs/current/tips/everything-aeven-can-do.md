@@ -15,7 +15,7 @@ Donde importa, la fila indica dónde funciona cada capacidad. **Escritorio** es 
 | --- | --- | --- |
 | Archivos de una carpeta | "Renombra estos escaneos con la fecha de cada página" | Escritorio. En Web, los archivos viven en la carpeta de tu cuenta |
 | Comandos | "Convierte a MP4 todos los videos de esta carpeta" | Escritorio, y en un entorno aislado en Web |
-| [La terminal](../using/terminal.md) | Abre shells en la carpeta de la conversación, en tantas pestañas como quieras; Æven puede escribir en ellas mientras miras | Escritorio |
+| [La terminal](../using/terminal.md) | Abre shells en la carpeta de la conversación, en tantas pestañas como quieras; Æven puede escribir en ellas mientras miras. En la web se ejecuta en Æven Cloud | Escritorio y Web |
 | [El navegador junto a la conversación](../using/browser.md) | "Abre la web del proveedor y busca las condiciones de entrega". Pestañas, búsqueda desde la barra de direcciones, zoom, modo oscuro, copiar una captura, borrar cookies | Escritorio |
 | [Tu propio navegador](../using/browser-extension.md) | "En mi Chrome, descarga las facturas del mes pasado del portal". Con la extensión de Æven trabaja en sus propias pestañas de Chrome, Brave o Edge, con tu sesión iniciada, y muestra ahí cada paso; tus otras pestañas no se tocan | Escritorio y Web |
 | [Aplicaciones de tu computadora](../using/computer-use.md) | "Exporta en PDF el informe del trimestre desde mi programa de contabilidad" | Escritorio |
@@ -48,10 +48,11 @@ Donde importa, la fila indica dónde funciona cada capacidad. **Escritorio** es 
 | --- | --- |
 | [Mover una conversación a otro espacio de trabajo](../using/conversation-menu.md#mover-a-espacio-de-trabajo) | **Opciones → Mover a espacio de trabajo** lleva toda la conversación a otra carpeta; los archivos que ya creó se quedan donde están |
 | [Exportar una conversación](../using/conversation-menu.md#exportar-sesión) | **Opciones → Exportar sesión** descarga el historial completo en un ZIP |
+| [Eliminar y restaurar](../using/trash.md) | Las conversaciones y los espacios de trabajo eliminados esperan 14 días en **Conversaciones eliminadas** antes de desaparecer |
 | [Archivos al final de una respuesta](../using/produced-files.md) | Mira qué creó o editó Æven, previsualízalo junto a la conversación, ábrelo o muéstralo en su carpeta |
 | [Todo lo que creó Æven](../using/created.md) | Una página con cada documento, presentación, currículum, app, imagen y vídeo de todas tus conversaciones, para filtrar, buscar y abrir |
 | [El panel Archivos](../using/files-panel.md) | Explora, busca, renombra, duplica y elimina los archivos de la conversación, y edítalos junto al chat con guardado automático |
-| [Versiones anteriores de un archivo](../using/files-panel.md#versiones-anteriores) | Mira y restaura un archivo tal como estaba antes de las ediciones de Æven o las tuyas (escritorio) |
+| [Versiones anteriores de un archivo](../using/files-panel.md#versiones-anteriores) | Mira y restaura un archivo tal como estaba antes de las ediciones de Æven o las tuyas, o una app entera tal como estaba antes de una respuesta |
 | [Æven y el panel Archivos](../using/files-panel.md#æven-y-el-panel-archivos) | Pregunta por el archivo que tienes abierto o por el momento en que está pausado un vídeo; Æven abre, busca y reproduce archivos ahí |
 | [La barra lateral derecha](../using/right-sidebar.md) | Varios paneles por conversación en pestañas, a pantalla completa cuando lo necesitas, recordados para cada conversación |
 
@@ -66,8 +67,9 @@ Donde importa, la fila indica dónde funciona cada capacidad. **Escritorio** es 
 | [Imágenes](../using/images-and-video.md) | "Un póster de viaje retro de Lisboa, con espacio arriba para un título", o parte de una idea en **Inspiración** | Escritorio y Web |
 | [Del boceto a la obra](../using/images-and-video.md#boceto) | Dibuja en una hoja en blanco en **Inspiración** y Æven convierte el dibujo en una imagen acabada | Escritorio y Web |
 | [Clips de video](../using/images-and-video.md#vídeo) | "Un clip de cinco segundos de olas al atardecer, con un paneo lento a la derecha" | Escritorio y Web |
-| [Películas Motion](../using/motion-films.md) | "Haz un vídeo explicativo animado de 30 segundos con estas tres cifras y nuestro logo"; expórtalo en MP4, y las versiones anteriores se conservan | Escritorio y Web |
-| Páginas web y aplicaciones | "Crea una web de una página para el evento y enséñamela" | Escritorio, y en Web dentro de la carpeta de tu cuenta |
+| [Películas Motion](../using/motion-films.md) | "Haz un vídeo explicativo animado de 30 segundos con estas tres cifras y nuestro logo"; descárgalo en MP4, y las versiones anteriores se conservan | Escritorio y Web |
+| [Sitios web y aplicaciones web](../using/web-apps.md) | "Una web para mi peluquería con reservas en línea y una agenda que solo yo pueda ver"; publícala en su propia dirección o compártela con las personas que invites | Escritorio y Web |
+| [Mapas](../using/maps.md) | "Muéstrame el camino a pie de la estación al museo" dibuja un mapa de Google en la conversación | Escritorio y Web |
 
 **Los clips de video y las películas Motion son distintos.** Un clip es metraje generado: una escena descrita con palabras. Una **película Motion** se dibuja, fotograma a fotograma, a partir de lo que le das —tu texto, tus cifras, tu logo, tus fotos—, así que cada palabra queda bien escrita y cada cifra es exacta. Usa clips para crear ambiente, y Motion para todo lo que tenga que decir algo con precisión: un lanzamiento, un resumen de resultados, una publicación en redes, un tutorial breve.
 
@@ -86,10 +88,21 @@ También busca en la web y lee páginas por su cuenta cuando una tarea necesita 
 
 | Capacidad | Qué te da |
 | --- | --- |
-| [Elegir un modelo](../using/models.md) | Elige el modelo y el esfuerzo en el cuadro de mensaje, o con `/model`; lo que elijas pasa a ser el modelo con el que empiezan las conversaciones nuevas |
+| [Elegir un modelo](../using/models.md) | Elige el modelo y el esfuerzo en el cuadro de mensaje, o con `/model`; lo que elijas pasa a ser el modelo con el que empiezan las conversaciones nuevas en ese dispositivo |
 | [Modelos de imagen y vídeo](../using/models.md#images-and-video) | Elige qué modelo crea las imágenes y los clips, desde el botón **Ajustes** del cuadro de mensaje o con `/image-model` y `/video-model` |
 | [Añadir un proveedor de modelos](../using/model-providers.md) | Tu propia clave de API, una pasarela compatible con OpenAI o un modelo local, con un interruptor para cada uno de sus modelos |
-| [Usar una suscripción de IA](../using/model-subscriptions.md) | Inicia sesión con ChatGPT Plus o Pro, con SuperGrok o X Premium, o con Claude Pro o Max a través de Claude Code, usa sus modelos y vigila sus límites de uso |
+| [Usar una suscripción de IA](../using/model-subscriptions.md) | Inicia sesión con ChatGPT Plus o Pro, con SuperGrok o X Premium, con Claude Pro o Max a través de Claude Code, o con GitHub Copilot, usa sus modelos y vigila sus límites de uso |
+
+## Trabajar con otras personas
+
+| Capacidad | Qué te da |
+| --- | --- |
+| [Enviar una copia de un proyecto](../using/share-a-project.md#send-a-copy) | Alguien recibe su propia copia de la carpeta de un espacio de trabajo; la tuya se queda como está |
+| [Transferir un proyecto](../using/share-a-project.md#transfer) | Entrega un proyecto con sus apps publicadas, sus direcciones y sus datos |
+| [Trabajar juntos](../using/share-a-project.md#work-together) | Invita a personas a un proyecto como administradores o miembros, con los mismos archivos en la computadora de cada miembro |
+| [Chats compartidos](../using/shared-chats.md) | Habla con las personas de un proyecto y llama a Æven con `@aeven`; quien lo llama paga esa respuesta |
+| [Compartir un solo chat](../using/shared-chats.md#share-one-chat) | **Opciones → Miembros** invita a personas a una sola conversación |
+| [Notificaciones](../account/notifications.md) | Ofertas, invitaciones y menciones en el menú de tu cuenta; una notificación en tus dispositivos cuando un chat termina o te necesita |
 
 ## Tus cuentas
 
@@ -135,15 +148,16 @@ Inicia sesión en otra computadora o en [chat.aeven.io](https://chat.aeven.io) y
 | [Los archivos del espacio de trabajo en todas tus computadoras](../using/workspace-sync.md) | Las carpetas y los proyectos Git te siguen a tus otras computadoras, con una comparación cuando un archivo cambió en dos de ellas |
 | [Control de la sincronización](../account/sync.md) | Mira cuánto ha avanzado la sincronización, consulta la lista de tus dispositivos o deja una computadora al margen |
 | [Instalar en tu teléfono](../getting-started/install-and-sign-in.md#en-tu-teléfono) | Añade Æven Web a tu pantalla de inicio |
+| [Notificaciones](../account/notifications.md) | Entérate de cuándo un chat termina o te necesita, en tu computadora o en tu teléfono |
 
 ## Tu cuenta y la aplicación
 
 | Capacidad | Qué te da |
 | --- | --- |
 | [Mapa de los Ajustes](../account/settings.md) | Cada sección de los Ajustes y cada ajuste de General, con la página que lo explica |
-| [Tema y tamaño de fuente](../account/appearance-and-language.md) | Claro, Oscuro o Sistema, y texto de 12 a 24 |
+| [Tema y tamaño de fuente](../account/appearance-and-language.md) | Claro, Oscuro o Sistema, y texto de 12 a 24, con un tamaño propio en los teléfonos |
 | [Visualización de la conversación](../account/appearance-and-language.md#conversation-display) | **Extendida** mantiene abiertos todos los pasos y muestra el uso, el tiempo de ejecución y la velocidad de cada respuesta |
-| [Idioma](../account/appearance-and-language.md#idioma) | 中文, English o Español; sigue a tu cuenta en todos tus dispositivos y en los correos de Æven |
+| [Idioma](../account/appearance-and-language.md#idioma) | 中文, English o Español, elegido en cada dispositivo |
 | [Ajustes de complementos](../account/plugins.md) | La búsqueda de contenido, los límites de la búsqueda web, los modelos que usan los agentes auxiliares, los límites de los comandos |
 | [Inicia sesión a tu manera](../account/your-account.md#iniciar-sesión) | Correo electrónico, llave de acceso, X, Apple o Google, con restablecimiento de contraseña |
 | [Verificación en dos pasos](../account/your-account.md#verificación-en-dos-pasos) | Códigos de una app de autenticación más códigos de recuperación de un solo uso |
@@ -156,7 +170,7 @@ Inicia sesión en otra computadora o en [chat.aeven.io](https://chat.aeven.io) y
 
 ## ¿Escritorio o Web? {#desktop-or-web}
 
-Æven Web es la entrada rápida: no hay nada que instalar y tus conversaciones y tu memoria ya están ahí. Trabaja en nuestros servidores, en un entorno aislado con sus propios archivos, y trabaja en tu propio navegador a través de la extensión. Por sí sola no puede tocar tu computadora: ni tus carpetas, ni terminal, ni aplicaciones, ni teléfonos o simuladores, ni navegador junto a la conversación. Pero si dejas abierta la aplicación de escritorio, puedes enviar una conversación de la web a tu computadora, con todo eso. [Tu escritorio desde Æven Web](../using/desktop-from-web.md)
+Æven Web es la entrada rápida: no hay nada que instalar y tus conversaciones y tu memoria ya están ahí. Trabaja en nuestros servidores, en un entorno aislado con sus propios archivos, y trabaja en tu propio navegador a través de la extensión. Por sí sola no puede tocar tu computadora: ni tus carpetas, ni aplicaciones, ni teléfonos o simuladores, ni navegador junto a la conversación. Su terminal se ejecuta en Æven Cloud. Pero si dejas abierta la aplicación de escritorio, puedes enviar una conversación de la web a tu computadora, con todo eso. [Tu escritorio desde Æven Web](../using/desktop-from-web.md)
 
 Para el trabajo serio, usa la aplicación de escritorio. [Instala Æven](../getting-started/install-and-sign-in.md)
 
