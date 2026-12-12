@@ -58,6 +58,6 @@ When the same file was changed on two computers before they could exchange it, b
 ## Related
 
 - [How your devices work together](/docs/using/devices-together)
-- [Work in a shared project](/docs/using/shared-chats)
+- [Chat together with other people](/docs/using/shared-chats)
 - [Choose a folder](/docs/using/choose-a-folder)
 - [The sidebar](/docs/using/sidebar)

@@ -9,14 +9,14 @@ description: La lista Notificaciones del menú de tu cuenta y las notificaciones
 
 ## La lista Notificaciones
 
-Abre el menú bajo tu foto y elige **Notificaciones**. Un número al lado cuenta lo que aún no has visto; abrir la lista lo marca todo como leído.
+Abre el menú bajo tu foto y elige **Notificaciones**. Un número al lado cuenta lo que aún no has visto, y el mismo número aparece sobre tu foto, así que lo ves antes de abrir el menú. Abrir la lista lo marca todo como leído.
 
 Lo que llega aquí:
 
 | Notificación | Qué puedes hacer |
 | --- | --- |
 | Alguien te envió una copia de un proyecto, quiere transferirte uno o te invitó a trabajar en un proyecto o a unirte a un chat | **Aceptar** o **Rechazar**. [Enviar, transferir o compartir un proyecto](../using/share-a-project.md#accept-or-decline) |
-| Alguien te mencionó en un chat compartido | **Abrir** te lleva al chat. [Trabajar en un proyecto compartido](../using/shared-chats.md) |
+| Alguien te mencionó en un chat compartido | **Abrir** te lleva al chat. [Chatear con otras personas](../using/shared-chats.md) |
 | Alguien aceptó o rechazó lo que le enviaste | Nada que hacer |
 
 Sin nada dentro, la lista dice **Aún no hay notificaciones.**

@@ -73,7 +73,7 @@ description: 重命名对话、分叉它、邀请别人加入、导出、删除�
 ## 相关
 
 - [删除与恢复对话](./trash.md)
-- [在共享项目中工作](./shared-chats.md)
+- [和其他人一起聊天](./shared-chats.md)
 - [侧边栏](./sidebar.md)
 - [选一个文件夹](./choose-a-folder.md)
 - [你的成果落在哪里](./where-your-work-lands.md)

@@ -10,7 +10,7 @@ El menú de un espacio de trabajo tiene tres formas de traer a otra persona. Se�
 | Opción | Qué recibe la otra persona | Qué pasa con el tuyo |
 | --- | --- | --- |
 | **Enviar una copia** | Su propia copia de la carpeta, para cambiarla como quiera | Nada. Se queda como está |
-| **Transferir** | El propio proyecto, con sus apps publicadas, sus direcciones y sus datos | Va a la [papelera](./trash.md) cuando lo acepta |
+| **Transferir** | El propio proyecto, con sus apps publicadas, sus direcciones y sus datos | Va a la [papelera](./trash.md) cuando lo acepta. Un proyecto compartido sigue contigo, como administrador |
 | **Trabajar juntos** | Un lugar en el proyecto: los mismos archivos y chats compartidos contigo | Lo conservas, y trabaja en él contigo |
 
 Estas opciones aparecen en un espacio de trabajo de carpeta cuya carpeta está en esta computadora, mientras tienes la sesión iniciada en una cuenta de Æven. No se ofrecen en **Chats**, en **Runs** ni en un espacio de trabajo que vino de otra computadora y todavía no tiene carpeta aquí.
@@ -46,12 +46,24 @@ Cuando acepta:
 - Recibe la carpeta, y cada app publicada conserva su dirección, sus filas, sus archivos subidos y los inicios de sesión de sus visitantes. Las claves secretas de la app se borran, así que introduce las suyas. Los costes de la nube y de la base de datos pasan a ser suyos a partir de entonces.
 - Tu espacio de trabajo, con sus conversaciones, va a tu [papelera](./trash.md). Durante 14 días puedes restaurarlo, pero ya no ejecuta las apps. Tus conversaciones no pasan a la otra persona.
 
+### Transferir un proyecto compartido a un miembro {#transfer-to-a-member}
+
+Un proyecto compartido puede pasar a alguien que ya trabaja en él, como un cliente con quien creaste una app. Solo el propietario ve ahí **Transferir**, y solo cuando ya se ha unido otra persona.
+
+1. Elige **Transferir**.
+2. Lee **Transferir proyecto**: cuando ese miembro acepte, el proyecto y sus apps, con sus direcciones y sus datos, pasan a ser suyos, y sigues en el proyecto como administrador.
+3. Elige al miembro y elige **Transferir**.
+
+Cuando acepta, pasa a ser el propietario. Cada app conserva su dirección, sus datos y sus claves secretas, y sus costes de la nube y de la base de datos pasan a ser suyos. El proyecto, sus archivos y sus chats compartidos siguen en tu barra lateral: puedes seguir trabajando en él o salir desde **Trabajar juntos** cuando termines. Si quitas a ese miembro antes de que acepte, la transferencia se cancela.
+
 ## Trabajar juntos {#work-together}
 
 1. Elige **Trabajar juntos**.
 2. Escribe su **Correo electrónico**, elige un rol y elige **Invitar**.
 
-La primera invitación convierte el espacio de trabajo en un proyecto compartido. La ventana enumera a las personas que hay en él con su rol y, después, las invitaciones que aún esperan, marcadas como **Invitado**. Para retirar una invitación, elige la papelera junto a ella (**Cancelar invitación**).
+La primera invitación convierte el espacio de trabajo en un proyecto compartido. Los chats que se inicien en él a partir de entonces se comparten con todos. Si el espacio de trabajo ya tiene chats, la ventana ofrece **Compartir también los chats que ya hay en este proyecto**: actívalo para compartirlos también, o déjalo desactivado para que sigan siendo tuyos. Un chat que aún se está ejecutando sigue siendo tuyo: **Algunos chats se estaban ejecutando y siguen siendo solo tuyos. Comparte cada uno desde su menú cuando termine.**
+
+ La ventana enumera a las personas que hay en él con su rol y, después, las invitaciones que aún esperan, marcadas como **Invitado**. Para retirar una invitación, elige la papelera junto a ella (**Cancelar invitación**).
 
 | Rol | Puede |
 | --- | --- |
@@ -59,7 +71,7 @@ La primera invitación convierte el espacio de trabajo en un proyecto compartido
 | **Administrador** | Invitar, cambiar y quitar miembros. Puede salir |
 | **Miembro** | Trabajar y hablar en el proyecto. Puede salir |
 
-Todos los que están en un proyecto compartido pueden hablar y trabajar: no hay un rol de solo lectura. [Trabajar en un proyecto compartido](./shared-chats.md)
+Todos los que están en un proyecto compartido pueden hablar y trabajar: no hay un rol de solo lectura. [Chatear con otras personas](./shared-chats.md)
 
 Para quitar a alguien, elige la papelera junto a su nombre (**Quitar**): pierde el acceso, y los mensajes que envió se quedan. En tu propia fila, la papelera dice **Salir**.
 
@@ -89,6 +101,6 @@ Al aceptar, puede que veas **Podrás aceptar esta copia cuando … vuelva a abri
 
 ## Relacionado
 
-- [Trabajar en un proyecto compartido](./shared-chats.md)
+- [Chatear con otras personas](./shared-chats.md)
 - [La barra lateral](./sidebar.md)
 - [Sitios web y aplicaciones web](./web-apps.md)

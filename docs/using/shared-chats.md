@@ -1,15 +1,17 @@
 ---
-title: Work in a shared project
-description: Talk with the people in a project and call Æven in with @aeven, see who pays for a turn, keep a chat private, and leave or remove people.
+title: Chat together with other people
+description: "Group chats in a shared project, where several people talk with each other and with Æven: call it in with @aeven, see who pays for a turn, keep a chat private, and leave or remove people."
 ---
 
-# Work in a shared project
+# Chat together with other people
 
-Once people accept your invitation to [work together](/docs/using/share-a-project#work-together), the workspace is a shared project. Each member has the project's folder on their own computer, and the project's chats appear under it in everyone's sidebar.
+Once people accept your invitation to [work together](/docs/using/share-a-project#work-together), the workspace is a shared project. Each member has the project's folder on their own computer, and the project's chats appear under it in everyone's sidebar. Its chats are group chats, sometimes called multiplayer or multi-person chats: several people and Æven in one conversation.
 
 ## Chats everyone shares
 
-Every chat started in a shared project is shared with all its members. It works like a group chat:
+Every chat started in a shared project is shared with all its members. Chats that were in the workspace before you shared it stay yours, unless you share them when you invite people. [Share the chats already in the project](/docs/using/share-a-project#work-together)
+
+A shared chat works like a group chat:
 
 - Your messages sit on the right. Other members' messages sit on the left, with their picture and name.
 - **Æven answers only a message that mentions it.** Write `@aeven` (or `@Æven`) anywhere in the message. Without it, the message goes to the other members, even while Æven is working, and Æven reads it before it next answers.

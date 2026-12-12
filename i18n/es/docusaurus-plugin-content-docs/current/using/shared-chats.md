@@ -1,15 +1,17 @@
 ---
-title: Trabajar en un proyecto compartido
-description: Habla con las personas de un proyecto y llama a Æven con @aeven, mira quién paga cada turno, mantén un chat privado y sal o quita a personas.
+title: Chatear con otras personas
+description: "Chats de grupo en un proyecto compartido, donde varias personas hablan entre sí y con Æven: llama a Æven con @aeven, mira quién paga cada turno, mantén un chat privado y sal o quita a personas."
 ---
 
-# Trabajar en un proyecto compartido
+# Chatear con otras personas
 
-Cuando las personas aceptan tu invitación para [trabajar juntos](./share-a-project.md#work-together), el espacio de trabajo pasa a ser un proyecto compartido. Cada miembro tiene la carpeta del proyecto en su propia computadora, y los chats del proyecto aparecen bajo él en la barra lateral de todos.
+Cuando las personas aceptan tu invitación para [trabajar juntos](./share-a-project.md#work-together), el espacio de trabajo pasa a ser un proyecto compartido. Cada miembro tiene la carpeta del proyecto en su propia computadora, y los chats del proyecto aparecen bajo él en la barra lateral de todos. Sus chats son chats de grupo, también llamados multijugador o multipersona: varias personas y Æven en una misma conversación.
 
 ## Chats que comparten todos
 
-Cada chat que se inicia en un proyecto compartido se comparte con todos sus miembros. Funciona como un chat de grupo:
+Cada chat que se inicia en un proyecto compartido se comparte con todos sus miembros. Los chats que ya estaban en el espacio de trabajo antes de compartirlo siguen siendo tuyos, salvo que los compartas al invitar a las personas. [Compartir los chats que ya hay en el proyecto](./share-a-project.md#work-together)
+
+Un chat compartido funciona como un chat de grupo:
 
 - Tus mensajes están a la derecha. Los mensajes de los demás miembros están a la izquierda, con su foto y su nombre.
 - **Æven solo responde a un mensaje que lo menciona.** Escribe `@aeven` (o `@Æven`) en cualquier parte del mensaje. Sin eso, el mensaje va a los demás miembros, incluso mientras Æven trabaja, y Æven lo lee antes de su siguiente respuesta.
