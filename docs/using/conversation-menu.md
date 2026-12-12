@@ -1,22 +1,25 @@
 ---
-title: Move, fork, export or archive a conversation
-description: The conversation's Options menu — move it to another workspace, copy it, download its history, or archive it.
+title: The conversation's Options menu
+description: Rename a conversation, fork it, invite people, export, delete or archive it, choose its desktop, or move it to another workspace.
 ---
 
-# Move, fork, export or archive a conversation
+# The conversation's Options menu
 
-Each conversation has an **Options** menu: the ⋮ button at the top left of the conversation, next to the button that opens and closes the sidebar. It holds what you can do with the conversation as a whole.
+Each conversation has an **Options** menu: the ⋮ button at the top left of the conversation, next to the button that opens and closes the sidebar. It holds what you can do with the conversation as a whole, in three groups.
 
 | Choice | What it does |
 | --- | --- |
-| **Fork session** | Copies the conversation into a new one |
+| **Rename** | Opens **Rename session** to change its name |
+| **Options** | Opens a window with **Fork session** and, for a chat you manage, **New members see earlier messages**. [See below](#options) |
+| **Members** | Invites people into this chat. [Share one chat](/docs/using/shared-chats#share-one-chat) |
 | **Export session** | Downloads the whole conversation as a file |
-| **Archive session** / **Unarchive session** | Takes it out of the list, or puts it back |
+| **Delete session** | Moves it to the Trash for 14 days. In the Trash it reads **Delete forever**. [Delete and restore conversations](/docs/using/trash) |
+| **Archive session** | Takes it out of the list without deleting anything |
 | **Choose desktop** | Picks the computer the conversation runs on. [Your desktop from Æven Web](/docs/using/desktop-from-web) |
 | **Move to workspace** | Moves it into another workspace |
 | **View Trajectory** / **View Chat** | Switches between the conversation and a timed list of every step Æven took |
 
-**Rename**, **Fork session** and **Archive session** are also in the conversation's own menu in the [sidebar](/docs/using/sidebar).
+A new conversation you have not written in yet shows only the choices that apply to it.
 
 ## Move to workspace
 
@@ -38,7 +41,14 @@ What happens:
 - **Files do not move.** What Æven made or changed in the old folder stays there, and earlier messages still point to it. If the conversation needs those files, copy them over or tell Æven where they are.
 - The moved conversation gets a new address, so a link you saved to the old one no longer opens it.
 
-**Move to workspace** is greyed out while Æven is answering; wait for it to finish or stop it. It does not appear when there is nowhere to move to (you have only one workspace besides **Runs**), or for a bot's run.
+**Move to workspace** is greyed out while Æven is answering; wait for it to finish or stop it. It does not appear when there is nowhere to move to (you have only one workspace besides **Runs**), for a bot's run, or for a chat in a [shared project](/docs/using/shared-chats).
+
+## Options {#options}
+
+**Options** in the menu opens a small window:
+
+- **Fork session** copies the conversation. See below.
+- **New members see earlier messages**, on by default, decides what people you invite later can read. Switch it off and someone who joins reads only what is written from then on: earlier messages, their files and shared responses stay hidden from them. The chat's name, its plan and its working folder stay visible to everyone. You can set it before you invite anyone, and it is shown only to whoever manages the chat.
 
 ## Fork session {#fork-session}
 
@@ -54,14 +64,16 @@ If the export cannot finish, a message says why.
 
 ## Archive session
 
-Archiving takes the conversation out of the sidebar list without deleting anything: its history stays, and so does its place in its workspace. Archived conversations are listed under **Archived conversations** when **View options → Show archived** is on.
+Archiving takes the conversation out of the sidebar list without deleting anything: its history stays, and so does its place in its workspace. The conversation stays open on screen until you leave it. Archived conversations are listed under **Archived conversations** when **View options → Show archived** is on.
 
-An archived conversation opens read-only, with **This session is archived. Unarchive it to continue.** in place of the message box. Choose **Unarchive** there, or **Unarchive session** in either menu, and it returns to its workspace as before.
+An archived conversation opens read-only, with **This session is archived. Unarchive it to continue.** in place of the message box. Choose **Unarchive** there, and it returns to its workspace as before.
 
-Deleting a workspace archives its conversations. [The sidebar](/docs/using/sidebar#workspaces)
+To remove a conversation instead, use **Delete session**. [Archive or delete?](/docs/using/trash#archive-or-delete)
 
 ## Related
 
+- [Delete and restore conversations](/docs/using/trash)
+- [Work in a shared project](/docs/using/shared-chats)
 - [The sidebar](/docs/using/sidebar)
 - [Choose a folder](/docs/using/choose-a-folder)
 - [Where your work lands](/docs/using/where-your-work-lands)

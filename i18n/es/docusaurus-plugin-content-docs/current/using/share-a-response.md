@@ -61,6 +61,10 @@ El diálogo explica por qué, debajo de la vista previa:
 | No se encontró esta conversación. | La conversación ya no está, por ejemplo porque se eliminó |
 | Este enlace ya no existe. | En **Gestionar**: el enlace ya se había eliminado, por ejemplo desde otro dispositivo |
 
+## En un chat compartido
+
+Cualquier miembro de un [chat compartido](./shared-chats.md) puede compartir una de sus respuestas, siempre que pueda leerla él mismo. Un enlace muestra la respuesta a cualquiera que lo tenga; para traer a personas a la propia conversación, invítalas en su lugar. [Enviar, transferir o compartir un proyecto](./share-a-project.md)
+
 ## Relacionado
 
 - [El cuadro de mensaje y los adjuntos](./chat-and-attachments.md)

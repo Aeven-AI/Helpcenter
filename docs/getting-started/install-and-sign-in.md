@@ -23,16 +23,16 @@ The first launch takes a few seconds while Æven starts its local service. If th
 
 ## Or use Æven Web {#or-use-aeven-web}
 
-Æven also runs in a browser at [chat.aeven.io](https://chat.aeven.io), with nothing to install. Sign in with the same account and your conversations, memory and settings are there. It is the quick way in, but it does less than the desktop app; for serious work, install the app.
+Æven also runs in a browser at [chat.aeven.io](https://chat.aeven.io), with nothing to install. Sign in with the same account and your conversations and memory are there. It is the quick way in, but it does less than the desktop app; for serious work, install the app.
 
-On Æven Web the assistant works on our servers instead of your computer: it keeps files in your account folder (up to 5 GB), runs commands in an isolated sandbox that can download from public websites, and works in your own browser through the [Æven extension](/docs/using/browser-extension). It cannot open folders, terminals or programs on your computer; use the desktop app for that. While the desktop app is open, you can [send a conversation on the web to your computer](/docs/using/desktop-from-web) so it can use them. [Privacy Policy](/docs/privacy) says what Æven Web stores.
+On Æven Web the assistant works on our servers instead of your computer: it keeps files in your account folder (as much as [your plan's storage](/docs/account/plans-and-credits#storage) allows), holds a copy of your workspaces, runs commands and a [terminal](/docs/using/terminal) in an isolated sandbox that can download from public websites, and works in your own browser through the [Æven extension](/docs/using/browser-extension). It cannot open folders or programs on your computer; use the desktop app for that. While the desktop app is open, you can [send a conversation on the web to your computer](/docs/using/desktop-from-web) so it can use them. [Privacy Policy](/docs/privacy) says what Æven Web stores.
 
 | | Desktop app | Æven Web |
 | --- | --- | --- |
 | Your folders and files | Yes | Files in your account folder only |
 | Commands | On your computer | In a sandbox on our servers |
 | The Files panel | Yes | Yes, for your account folder |
-| The terminal | Yes | No |
+| The terminal | On your computer | In a sandbox on our servers |
 | Your own browser | Yes, through the extension | Yes, through the extension |
 | Browser beside the conversation | Yes | No |
 | Apps on your computer, phones and simulators | Yes | No |
@@ -42,6 +42,8 @@ On Æven Web the assistant works on our servers instead of your computer: it kee
 ### On your phone {#on-your-phone}
 
 Open [chat.aeven.io](https://chat.aeven.io) in your phone's browser and choose **Install app** in the avatar menu, or under **More options** on the sign-in page, to put Æven on your home screen. On Android this opens the browser's own install prompt when it has one; otherwise, and on an iPhone or iPad, Æven shows the steps under **Add Æven to your Home Screen**: on an iPhone or iPad, *Tap your browser's Share button, then choose “Add to Home Screen”*; on Android, *Open your browser's menu (⋮), then choose “Install app” or “Add to Home screen”*. **Got it** closes the steps.
+
+On iPhone, Æven can send you [notifications](/docs/account/notifications) once you have added it to your Home Screen and opened it from there.
 
 ## Add the browser extension {#add-the-browser-extension}
 

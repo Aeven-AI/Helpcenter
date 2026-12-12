@@ -5,7 +5,9 @@ description: Cómo llegan los archivos de un espacio de trabajo a tus otras comp
 
 # Los archivos del espacio de trabajo en todas tus computadoras
 
-Cuando usas la app de escritorio en más de una computadora con la misma cuenta, tus espacios de trabajo te siguen, y sus archivos también. Abre un espacio de trabajo en tu segunda computadora y su carpeta está ahí, lista para que la conversación continúe.
+Cuando usas la app de escritorio en más de una computadora con la misma cuenta, tus espacios de trabajo te siguen, y sus archivos también. Abre un espacio de trabajo en tu segunda computadora y su carpeta está ahí, lista para que la conversación continúe. Æven Cloud también guarda una copia de cada espacio de trabajo, así que sus archivos están en Æven Web mientras tus computadoras están apagadas, hasta el [almacenamiento de tu plan](../account/plans-and-credits.md#storage).
+
+La carpeta de un [proyecto compartido](./shared-chats.md) llega a las computadoras de sus miembros de la misma forma, salvo un proyecto con Git, que todavía no se comparte así.
 
 ## Qué viaja
 
@@ -51,9 +53,11 @@ Cuando el mismo archivo cambió en dos computadoras antes de que pudieran interc
 - **Sincronizar archivos** pone en pausa la sincronización de archivos en esta computadora. Tus archivos se quedan donde están.
 - Cada espacio de trabajo aparece con su carpeta en esta computadora, o **Todavía no está en este equipo**, una barra con cuánto se ha sincronizado y **Mostrar en Finder** o **Mostrar en el Explorador**.
 - **Archivos que nunca se sincronizan** → **Editar**: un patrón por línea, como `*.log`, y luego **Guardar**.
+- En Æven Web, **Administrar almacenamiento** libera espacio en Æven Cloud. [Administrar almacenamiento](../account/sync.md#manage-storage)
 
 ## Relacionado
 
 - [Cómo trabajan juntos tus dispositivos](./devices-together.md)
+- [Trabajar en un proyecto compartido](./shared-chats.md)
 - [Elegir una carpeta](./choose-a-folder.md)
 - [La barra lateral](./sidebar.md)

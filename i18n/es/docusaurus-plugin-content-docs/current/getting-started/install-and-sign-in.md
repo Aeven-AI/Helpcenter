@@ -23,16 +23,16 @@ El primer arranque tarda unos segundos mientras Æven inicia su servicio local. 
 
 ## O usa Æven Web {#o-usa-aeven-web}
 
-Æven también funciona en un navegador en [chat.aeven.io](https://chat.aeven.io), sin instalar nada. Inicia sesión con la misma cuenta y tus conversaciones, tu memoria y tus ajustes están ahí. Es la entrada rápida, pero hace menos que la aplicación de escritorio; para el trabajo serio, instala la aplicación.
+Æven también funciona en un navegador en [chat.aeven.io](https://chat.aeven.io), sin instalar nada. Inicia sesión con la misma cuenta y tus conversaciones y tu memoria están ahí. Es la entrada rápida, pero hace menos que la aplicación de escritorio; para el trabajo serio, instala la aplicación.
 
-En Æven Web el asistente trabaja en nuestros servidores en lugar de en tu computadora: guarda los archivos en la carpeta de tu cuenta (hasta 5 GB), ejecuta comandos en un entorno aislado que puede descargar de sitios web públicos y trabaja en tu propio navegador con la [extensión de Æven](../using/browser-extension.md). No puede abrir carpetas, terminales ni programas de tu computadora; para eso usa la aplicación de escritorio. Mientras la aplicación de escritorio está abierta, puedes [enviar una conversación de la web a tu computadora](../using/desktop-from-web.md) para que pueda usarlos. La [Política de privacidad](../legal/privacy.md) explica qué guarda Æven Web.
+En Æven Web el asistente trabaja en nuestros servidores en lugar de en tu computadora: guarda los archivos en la carpeta de tu cuenta (tanto como permita [el almacenamiento de tu plan](../account/plans-and-credits.md#storage)), guarda una copia de tus espacios de trabajo, ejecuta comandos y una [terminal](../using/terminal.md) en un entorno aislado que puede descargar de sitios web públicos y trabaja en tu propio navegador con la [extensión de Æven](../using/browser-extension.md). No puede abrir carpetas ni programas de tu computadora; para eso usa la aplicación de escritorio. Mientras la aplicación de escritorio está abierta, puedes [enviar una conversación de la web a tu computadora](../using/desktop-from-web.md) para que pueda usarlos. La [Política de privacidad](../legal/privacy.md) explica qué guarda Æven Web.
 
 | | Aplicación de escritorio | Æven Web |
 | --- | --- | --- |
 | Tus carpetas y archivos | Sí | Solo los archivos de la carpeta de tu cuenta |
 | Comandos | En tu computadora | En un entorno aislado en nuestros servidores |
 | El panel Archivos | Sí | Sí, para la carpeta de tu cuenta |
-| La terminal | Sí | No |
+| La terminal | En tu computadora | En un entorno aislado en nuestros servidores |
 | Tu propio navegador | Sí, con la extensión | Sí, con la extensión |
 | Navegador junto a la conversación | Sí | No |
 | Aplicaciones de tu computadora, teléfonos y simuladores | Sí | No |
@@ -42,6 +42,8 @@ En Æven Web el asistente trabaja en nuestros servidores en lugar de en tu compu
 ### En tu teléfono {#en-tu-teléfono}
 
 Abre [chat.aeven.io](https://chat.aeven.io) en el navegador de tu teléfono y elige **Instalar app** en el menú del avatar, o en **Más opciones** en la página de inicio de sesión, para poner Æven en tu pantalla de inicio. En Android se abre el aviso de instalación del propio navegador cuando lo tiene; si no, y en un iPhone o iPad, Æven muestra los pasos en **Añade Æven a tu pantalla de inicio**: en un iPhone o iPad, *Toca el botón Compartir de tu navegador y elige “Añadir a pantalla de inicio”*; en Android, *Abre el menú del navegador (⋮) y elige “Instalar app” o “Añadir a pantalla de inicio”*. **Entendido** cierra los pasos.
+
+En un iPhone, Æven puede enviarte [notificaciones](../account/notifications.md) una vez que lo has añadido a tu pantalla de inicio y lo abres desde allí.
 
 ## Añade la extensión del navegador {#añade-la-extensión-del-navegador}
 

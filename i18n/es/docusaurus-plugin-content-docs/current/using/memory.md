@@ -35,7 +35,7 @@ Abre una memoria para ver más:
 
 - **Dijiste**: tus propias palabras, cuando la memoria se resumió a partir de ellas.
 - **Detalles**: su **Tipo**, **Cuándo** se guardó y la carpeta de **Proyecto** a la que pertenece.
-- **Mostrar conversación**: abre la conversación de la que salió. Si esa conversación se borró, la página dice **Esa conversación ya no está en esta app.**
+- **Mostrar conversación**: abre la conversación de la que salió. Si esa conversación ya no está, la página dice **Esa conversación ya no está en esta app.** Una conversación eliminada para siempre se lleva consigo los recuerdos aprendidos en ella. [Eliminar y restaurar conversaciones](./trash.md)
 - **Editar**: reescríbela y luego **Guardar**.
 - **Olvidar**: la quita, después de **¿Olvidar esta memoria?**
 - **Recordar siempre**: la convierte en un hecho permanente, abajo.

@@ -36,7 +36,7 @@ Si la carpeta no se puede usar, **No se pudo abrir la carpeta** dice por qué; *
 
 ## Cambiar de carpeta más tarde
 
-Una vez empezada la conversación, su espacio de trabajo queda fijo. Para seguir en otra carpeta, mueve la conversación con **Opciones → Mover a espacio de trabajo**; sus archivos se quedan donde están. [Mover, bifurcar, exportar o archivar una conversación](./conversation-menu.md#mover-a-espacio-de-trabajo)
+Una vez empezada la conversación, su espacio de trabajo queda fijo. Para seguir en otra carpeta, mueve la conversación con **Opciones → Mover a espacio de trabajo**; sus archivos se quedan donde están. [El menú Opciones de la conversación](./conversation-menu.md#mover-a-espacio-de-trabajo)
 
 Cuando la propia carpeta se ha movido, o un espacio de trabajo vino de otra computadora, asocia el espacio de trabajo a la carpeta correcta con **Vincular espacio de trabajo** en su menú de la barra lateral. [Los archivos del espacio de trabajo en todas tus computadoras](./workspace-sync.md)
 

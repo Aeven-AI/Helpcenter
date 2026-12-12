@@ -17,9 +17,9 @@ description: Una conversación en chat.aeven.io se ejecuta en Æven Cloud. Enví
 | El escritorio elegido no recoge el mensaje en unos diez segundos | Æven Cloud, para que nunca esperes en vano |
 | El escritorio elegido está apagado | Æven Cloud |
 
-Cambia una conversación de Claude o Copilot a un modelo que ofrece Æven Cloud, como Codex o DeepSeek, y sus siguientes mensajes vuelven a ejecutarse en Æven Cloud. Si el escritorio que ofrece un modelo de Claude o Copilot está apagado, al enviar se indica que ese escritorio está desconectado en lugar de esperar.
+Cambia una conversación de Claude o Copilot a un modelo que ofrece Æven Cloud, como Codex o DeepSeek, y sus siguientes mensajes vuelven a ejecutarse en Æven Cloud. Si el escritorio que ofrece un modelo de Claude o Copilot está apagado, al enviar se indica **… está desconectado**: el modelo se ejecuta en esa computadora, así que enciéndela o elige otro modelo y vuelve a enviar. Tu mensaje se queda en el cuadro. Si el escritorio se desconecta en mitad de una respuesta, la respuesta continúa cuando vuelve, o puedes elegir otro modelo y volver a enviar.
 
-La respuesta aparece en la página web mientras se escribe, igual que en el escritorio. Los archivos que hace Æven se quedan en la computadora que los hizo.
+La respuesta aparece en la página web mientras se escribe, igual que en el escritorio. Los archivos que hace Æven se guardan con la conversación, así que se abren en todos los dispositivos, incluso mientras la computadora que los hizo está apagada. Un archivo que no se pudo guardar dice **No se pudo abrir el archivo**: puede que se hiciera en otro de tus dispositivos.
 
 ## Elegir un escritorio
 
@@ -52,7 +52,6 @@ La ventana da un solo motivo:
 | Un modelo local | *Los modelos locales funcionan en tu propio ordenador. Continúa en Aeven para escritorio para usarlos.* |
 | Archivos de tu computadora | *Tus archivos se quedan en tu propio ordenador. Continúa en Aeven para escritorio para trabajar con ellos directamente.* |
 | El navegador junto a la conversación | *El navegador junto a la conversación funciona en tu propio ordenador. Continúa en Aeven para escritorio para usarlo.* |
-| El terminal | *El terminal ejecuta comandos en tu propio ordenador. Continúa en Aeven para escritorio para usarlo.* |
 
 - **Abrir en Aeven para escritorio** abre la misma conversación en la aplicación de escritorio de esta computadora.
 - **Descargar Aeven** abre la página de descarga. Si pulsaste **Abrir en Aeven para escritorio** y no pasó nada, la ventana dice **¿No se abrió nada? Instala primero Aeven para escritorio.**

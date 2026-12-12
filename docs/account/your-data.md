@@ -9,13 +9,14 @@ description: Where your files, conversations, and connected accounts live, how t
 
 ## On your computer
 
-- **Your files** stay where they are. Æven reads and writes them in the folder you chose; it does not copy your folders elsewhere.
-- **Conversations and settings** are kept in Æven's own data folder on your computer, so earlier conversations are there when you reopen the app. A copy also syncs to your account, so they appear on your other devices.
+- **Your files** stay where they are. Æven reads and writes them in the folder you chose. With [file sync](/docs/using/workspace-sync), a workspace's folder is also copied to your other computers and to Æven Cloud, and the folder of a [shared project](/docs/using/shared-chats) to its members' computers.
+- **Conversations** are kept in Æven's own data folder on your computer, so earlier conversations are there when you reopen the app. A copy also syncs to your account, so they appear on your other devices.
+- **Settings** stay on the device where you set them.
 - **Sign-in state** is kept on that computer, so you do not sign in again every launch.
 
 ## On your other devices {#on-your-other-devices}
 
-Sign in to the same account on a second computer and it shows the same memory, conversations, settings, and personalisation. Each change is encrypted on the device where it happens and sent to your account; the other devices pick it up, usually within a second while both are online. The folders you work in can follow you too.
+Sign in to the same account on a second computer and it shows the same memory, conversations and personalisation. Settings such as language, appearance and the default model stay with each device. Each change is encrypted on the device where it happens and sent to your account; the other devices pick it up, usually within a second while both are online. The folders you work in can follow you too.
 
 **Settings → Account → Sync** shows whether this device is up to date, lists your devices, and lets you stop one computer from syncing without deleting what it holds. [Sync](/docs/account/sync)
 
@@ -23,7 +24,7 @@ The synced copy is stored encrypted on Æven's servers. To begin with, Æven hol
 
 ## On Æven's servers {#on-aevens-servers}
 
-Your account, plan, and credit balance live with your Æven account. The copy of your memory, conversations, settings, and personalisation that moves between your devices is stored there too, so a device that was offline can catch up. Connected services are reached through tokens issued by the provider when you sign in; those tokens are what make a connection work until you remove it.
+Your account, plan, and credit balance live with your Æven account. The copy of your memory, conversations and personalisation that moves between your devices is stored there too, so a device that was offline can catch up. Æven Cloud also holds your account folder and a copy of your workspaces, up to your plan's storage. [Plans and credits](/docs/account/plans-and-credits#storage) Connected services are reached through tokens issued by the provider when you sign in; those tokens are what make a connection work until you remove it.
 
 A task's content is sent to the model that answers it in order to produce the answer. [Choose a model](/docs/using/models) says which model answers.
 
@@ -42,10 +43,11 @@ Choose **Export** and pick where to save the file (some browsers put it straight
 
 | To remove | Do this |
 | --- | --- |
-| A conversation | Delete it from the sidebar |
+| A conversation | **Options → Delete session** in the conversation. It waits in the Trash for 14 days; **Delete forever** or **Empty Trash** erases it at once, with the memories learned in it — [Delete and restore conversations](/docs/using/trash) |
 | A shared link | **Share → Manage** under any answer, then the bin beside the link — [Share a response](/docs/using/share-a-response) |
 | A memory | Remove it in **Settings → Memory** |
 | A connection | Remove it in **Settings → Connectors**, or revoke it at the provider |
+| Old file versions, caches and unused copies in Æven Cloud | **Settings → Account → Sync → Manage storage** on Æven Web — [Manage storage](/docs/account/sync#manage-storage) |
 | A skill you imported | **Remove skill** in **Settings → Skills** |
 | Your account and all its data | **Delete account** — see below |
 
@@ -73,6 +75,7 @@ Changed your mind? Sign in within those 30 days. Æven says **Your account is sc
 ## Related
 
 - [Sync](/docs/account/sync)
+- [Delete and restore conversations](/docs/using/trash)
 - [Your account](/docs/account/your-account)
 - [What Æven remembers](/docs/using/memory)
 - [Connectors](/docs/connections/connected-apps)

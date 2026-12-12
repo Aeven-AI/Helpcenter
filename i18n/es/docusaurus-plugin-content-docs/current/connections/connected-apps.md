@@ -7,7 +7,7 @@ description: Da a Æven acceso a tu correo, calendario, archivos, repositorios, 
 
 Un conector es el acceso a una cuenta que ya tienes: un buzón, un calendario, un disco, un repositorio, un chat de equipo, un espacio de trabajo, una tienda, una cuenta en la nube. Una vez conectado, se convierte en algo que Æven puede usar dentro de una tarea — «resume el correo de hoy», «qué tengo mañana en el calendario», «abre un pull request para esto», «añade estas notas a la página del T3 en Notion».
 
-Los conectores están en **Ajustes → Conectores**, bajo los encabezados **Comunicación**, **Productividad**, **Herramientas de desarrollo**, **Ventas y marketing**, **Comercio y compras**, **Servicios financieros** y, al final, **Conectores personalizados**. **Buscar conectores**, arriba, acota la lista. La página que está a su lado, [Habilidades](../using/skills.md), reúne los procedimientos que los usan.
+Los conectores están en **Ajustes → Conectores**, bajo los encabezados **Correo y mensajes**, **Calendario y reuniones**, **Archivos y documentos**, **Tareas y proyectos**, **Diseño y publicación**, **Ventas y marketing**, **Pagos y finanzas**, **Viajes**, **Referencia**, **Herramientas de desarrollo**, **Datos y análisis** y, al final, **Conectores personalizados**. Cada encabezado muestra sus primeros conectores, los que conectaste primero; **Ver todos** abre el grupo entero. **Todos los conectores** enumera todos los conectores de la A a la Z. **Buscar conectores**, arriba, acota la lista, o dice **Ningún conector coincide con tu búsqueda.** La página que está a su lado, [Habilidades](../using/skills.md), reúne los procedimientos que los usan.
 
 ## Conectar una cuenta
 
@@ -24,6 +24,15 @@ El inicio de sesión con un clic funciona para:
 - **Microsoft** — Microsoft 365, Outlook, Outlook Calendar, OneDrive, SharePoint, Teams
 - **Herramientas de trabajo** — Slack, Notion, Calendly, Jira y Confluence (Atlassian), Monday, Stripe
 - **Herramientas de desarrollo** — GitHub, Vercel, Cloudflare, AWS, Supabase
+- **Reuniones y archivos** — Granola, Fireflies, Circleback, Dropbox, Box, Airtable
+- **Tareas** — Linear, Asana, ClickUp, Todoist
+- **Diseño y publicación** — Figma, Canva, Miro, Gamma, Webflow, WordPress.com, Cloudinary, Higgsfield, Comfy Cloud, Memelord
+- **Ventas, marketing y contratación** — Attio, Apollo, Close, Intercom, Pylon, Plain, Klaviyo, Customer.io, Semrush, Ahrefs, Ashby, Indeed
+- **Pagos y finanzas** — PayPal, Square, Cashfree Payments, Ramp, Twelve Data
+- **Más herramientas de desarrollo** — GitLab, Neon, Netlify, Railway, Prisma Postgres, Sentry, Datadog, Grafana, Better Stack, Globalping, CircleCI, Buildkite, Postman, Semgrep, Mintlify, Resend
+- **Datos y análisis** — PostHog, Amplitude, Mixpanel, Statsig, ClickHouse, MotherDuck, Algolia
+
+Algunos no necesitan ningún inicio de sesión y dicen *Sin iniciar sesión.*: actívalos y funcionan. Son **Google Maps**, bajo **Viajes** ([Mapas](../using/maps.md)), y, bajo **Referencia**, documentación que Æven puede consultar: **Context7**, **DeepWiki**, **Microsoft Learn**, **AWS Knowledge**, **Twilio Docs** y **Hugging Face**.
 
 **Microsoft 365** es un solo inicio de sesión para correo, calendario, OneDrive, SharePoint y Teams a la vez. Él, SharePoint, Teams y Azure DevOps necesitan una cuenta profesional o educativa: una cuenta personal de Microsoft no los vincula. Si tu organización tiene que aprobar Æven primero, el conector lo dice y ofrece **Aprobación del administrador**, un enlace para enviar a tu administrador.
 
@@ -46,6 +55,7 @@ Algunos servicios se vinculan con un formulario corto en su página en lugar de 
 | Salesforce | Tu administrador de Salesforce configura primero una app para Æven y activa el servidor MCP de Salesforce; la página enumera exactamente lo que necesita. Después elige **Conectar una organización**, escribe el **Mi dominio** de tu organización y la **Clave de consumidor** de la app (y el **Secreto de consumidor (si la app lo requiere)**), y elige **Continuar al inicio de sesión del proveedor** |
 | Shopify | **Conectar una tienda**: escribe la dirección myshopify.com de tu tienda en **Tienda**; Shopify te pide entonces que instales la app de Æven en esa tienda. **Conectar otra tienda** añade la siguiente |
 | Azure DevOps | **Conectar una organización**: escribe su nombre o su dirección dev.azure.com en **Organización**; Microsoft te pide entonces que inicies sesión con una cuenta profesional o educativa |
+| Ghost | **Conectar un sitio**: escribe la **Dirección del sitio** y una **Clave de la Admin API**. En Ghost Admin, abre **Settings → Integrations**, añade una integración personalizada y copia su API URL y su clave de la Admin API. **Conectar otro sitio** añade el siguiente |
 | Oracle Cloud | Tu administrador de OCI configura primero una aplicación para Æven en un Identity Domain; la página enumera exactamente lo que necesita. Después elige **Conectar una tenancy** y escribe la **URL del servidor MCP**, la **URL del Identity Domain** y el **ID de cliente** y el **Secreto de cliente** de la aplicación, y luego **Continuar al inicio de sesión del proveedor** |
 
 Las tiendas de Shopify aparecen por su dirección en la página de Shopify.
@@ -90,8 +100,10 @@ Esta es también la vía para un servicio sin conector propio, siempre que ese s
 | Stripe | Consultar clientes, pagos, facturas y suscripciones, y crearlos o modificarlos |
 | Salesforce | Buscar, leer, crear y actualizar registros en tu organización |
 | Shopify | Gestionar productos, inventario, pedidos, clientes y descuentos |
+| Ghost | Escribir y publicar entradas y páginas, enviar newsletters, subir imágenes y gestionar etiquetas y miembros en los sitios que conectas |
+| Google Maps | Buscar lugares, planificar rutas con tiempos de viaje, consultar el tiempo y leer enlaces de Maps. [Mapas](../using/maps.md) |
 | Discord | Leer servidores y canales; publicar, responder, reaccionar, subir archivos y abrir hilos |
-| Telegram | Leer, buscar y enviar mensajes, archivos multimedia, encuestas y cambios de grupo |
+| Telegram | Leer, buscar y enviar mensajes, archivos multimedia, encuestas y cambios de grupo, y consultar tus contactos |
 | WhatsApp | Leer, buscar y enviar mensajes, archivos multimedia y cambios de grupo |
 | Correo electrónico | Leer, buscar, organizar y enviar el correo de las cuentas que añades |
 | MCP personalizado | Lo que hagan las herramientas de ese servidor |

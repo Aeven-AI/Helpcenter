@@ -17,27 +17,21 @@ Describe the film in a conversation and say how long it should be:
 
 Attach the logo, photos or the document the film should use. Æven plans it, draws it, checks it and plays it in the conversation.
 
-## Watch the preview
+## Watch it
 
-While the film is being put together, the conversation shows **Preparing the film…**. Then the film plays in place, in its own shape (wide, vertical or square), with the usual controls: play and pause, position, volume and full screen.
+While the film is being put together, the conversation shows **Preparing the film…**. Then it plays in place as a video, in its own shape (wide, vertical or square), with its music, and the usual controls: play and pause, position, volume and full screen. Films play the same way on Æven Web and on all your devices.
 
 ## Change it
 
 Say what to change: *"slower"*, *"make the second scene blue"*, *"end on our web address"*.
 
-While Æven works on the change, the film you already have keeps playing and **Updating the film…** shows above it. The new version replaces it only once it is ready, and if the change fails, the film you had stays.
+Each version is a video of its own in the conversation, so the earlier ones stay there to play again.
 
-Each earlier version folds into one line, such as **Earlier version · 14:32 · 30 s** (the time it was made and its length). Click the line to open that version and play it again; click it again to fold it away.
+## Save it
 
-## Export it
+In the video's controls, choose **Save options**, then **Download video**. The film downloads as an MP4.
 
-1. In the film's controls, choose **Save options**, then **Export MP4**.
-2. A window follows the render: **Exporting MP4… 40%**. If another film is rendering first, it says **Waiting for another render to finish…**.
-3. When the render ends, the MP4 downloads.
-
-You can close the window while it renders: the export carries on and the file still downloads when it is done. If it cannot finish, the window says **Export failed** with the reason.
-
-A finished film is also on the [Created page](/docs/using/created), under **Videos**, marked **Motion video**.
+A finished film is also on the [Created page](/docs/using/created), under **Videos**.
 
 ## If the film does not show
 

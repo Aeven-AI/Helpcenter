@@ -9,7 +9,7 @@ Inicia sesión con una sola cuenta y tus equipos, el navegador de tu teléfono y
 
 ## Qué te acompaña
 
-Las conversaciones, la memoria, los ajustes y la personalización se copian en cada dispositivo donde inicias sesión. Tus archivos se quedan en el equipo que los tiene, salvo los que Æven crea para ti y las carpetas que traigas. Las claves de API y las cuentas conectadas en un dispositivo no viajan.
+Las conversaciones, la memoria y la personalización se copian en cada dispositivo donde inicias sesión. Los ajustes se quedan en el dispositivo en el que los eliges, así que cada uno puede tener su propio idioma, aspecto y modelo predeterminado. Tus archivos se quedan en el equipo que los tiene, salvo los que Æven crea para ti y las carpetas que traigas. Las claves de API y las cuentas conectadas en un dispositivo no viajan.
 
 Las carpetas de tus espacios de trabajo, proyectos de Git incluidos, te acompañan a tus otros equipos. [Los archivos del espacio de trabajo en todas tus computadoras](./workspace-sync.md) Para ver qué se sincroniza y desactivarlo en un dispositivo, abre **Ajustes → Cuenta → Sincronización**. [Sincronización](../account/sync.md)
 

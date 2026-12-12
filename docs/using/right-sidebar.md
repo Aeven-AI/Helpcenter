@@ -21,11 +21,11 @@ With nothing open, the sidebar lists what it can hold; point at a row to see wha
 | --- | --- |
 | **Files** | **Browse the files this session works on**, and read and edit them. [The Files panel](/docs/using/files-panel) |
 | **Browser** | **Open a page beside this session**. [The browser](/docs/using/browser) |
-| **Terminal** | **Run a shell in this workspace**: a command line in the conversation's folder. Desktop app only. [The terminal](/docs/using/terminal) |
+| **Terminal** | **Run a shell in this workspace**: a command line in the conversation's folder: on your computer in the desktop app, in Æven Cloud on Æven Web. [The terminal](/docs/using/terminal) |
 | **Recorder** | **Record and transcribe a meeting from your microphone and computer audio**. [The Recorder](/docs/using/recorder) |
 | **Device Emulator** | **Run an iOS simulator or Android emulator**. [Phones and simulators](/docs/using/devices) |
 
-The list shows only what works where you are: Æven Web has no **Terminal**, for example. On Æven Web, **Recorder** and **Device Emulator** open **Available in Aeven Desktop**, which says why. [Your desktop from Æven Web](/docs/using/desktop-from-web#when-something-needs-the-desktop-app)
+The list shows only what works where you are. On Æven Web, **Recorder** and **Device Emulator** open **Available in Aeven Desktop**, which says why. [Your desktop from Æven Web](/docs/using/desktop-from-web#when-something-needs-the-desktop-app)
 
 ## Tabs
 

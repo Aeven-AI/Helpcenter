@@ -1,11 +1,11 @@
 ---
 title: 使用 AI 订阅
-description: 用你已经在付费的 ChatGPT、Grok 或 Claude 订阅登录，在套餐额度内在 Æven 里用它的模型，并随时看额度还剩多少。
+description: 用你已经在付费的 ChatGPT、Grok、Claude 或 GitHub Copilot 订阅登录，在套餐额度内在 Æven 里用它的模型，并随时看额度还剩多少。
 ---
 
 # 使用 AI 订阅
 
-如果你已经在为 ChatGPT、Grok 或 Claude 付费，就可以在 Æven 里用这个订阅的模型，不需要 API 密钥。登录一次，它的模型就会加入模型列表，用掉的部分算在这个订阅自己的额度里。
+如果你已经在为 ChatGPT、Grok、Claude 或 GitHub Copilot 付费，就可以在 Æven 里用这个订阅的模型，不需要 API 密钥。登录一次，它的模型就会加入模型列表，用掉的部分算在这个订阅自己的额度里。
 
 订阅在 **设置 → 提供方** 最下面的 **订阅** 里：
 
@@ -14,6 +14,7 @@ description: 用你已经在付费的 ChatGPT、Grok 或 Claude 订阅登录，�
 | **Grok** | SuperGrok 或 X Premium 订阅 |
 | **Codex** | ChatGPT Plus 或 Pro 订阅 |
 | **Claude** | Claude Pro 或 Max 订阅，通过 Claude Code 使用——仅限桌面应用，见[通过 Claude Code 使用 Claude](#通过-claude-code-使用-claude) |
+| **GitHub Copilot** | github.com 上的 Copilot Free、Pro、Pro+、Business 或 Enterprise——仅限桌面应用，见 [GitHub Copilot](#github-copilot) |
 
 ## 登录
 
@@ -64,10 +65,10 @@ Claude 的 **用量额度** 显示额度是 **已开启** 还是 **已关闭**�
 
 ## 通过 Claude Code 使用 Claude
 
-**Claude** 卡片并不直接调用 Claude。用它的模型的对话，会在你的电脑上运行 Anthropic 的编程智能体 Claude Code，用你的 Claude 账号登录，所以用掉的部分算在你的 Claude 套餐里。它只在桌面应用里有；Æven 网页版没有 Claude 卡片。
+**Claude** 卡片并不直接调用 Claude。用它的模型的对话，会在你的电脑上运行 Anthropic 的编程智能体 Claude Code，用你的 Claude 账号登录，所以用掉的部分算在你的 Claude 套餐里。它只在桌面应用里有。
 
 :::note
-Claude 订阅只能在本地使用，也就是你自己电脑上的桌面应用。chat.aeven.io 上的托管版不提供它。
+Claude 订阅只能在本地使用，也就是你自己电脑上的桌面应用。Æven 云端无法运行它。[在 Æven Web 上](#on-aeven-web)
 :::
 
 ### 登录 Claude
@@ -86,8 +87,27 @@ Claude 报告的用量上限——比如 **当前会话** 和 **每周用量上�
 - Claude Code 想做它自己的设置还没允许的事时，Æven 会在平常的审批提示里问你，就在相关的那一步旁边。允许就只让这一步运行；拒绝就是告诉 Claude Code 不行。[Æven 会先问什么](./approvals.md)
 - 对话会从上次停下的地方接着来，Æven 重启之后也一样。
 - Claude Code 自己的设置、`CLAUDE.md` 文件和技能都照样生效，和在终端里一样。
+- Æven 的[技能](./skills.md)也能用到它那里，Æven 的一些工具也一样：[对话旁边的浏览器](./browser.md)、待办、目标、问题，以及你的[连接器](../connections/connected-apps.md)。
+- 模型菜单里的 **推理等级** 提供 Claude Code 自己的那些等级，以及 **Default**。新的等级从下一条消息起生效。
+- 在 **完全权限** 的对话里，它不问就动手；在可以修改工作区的对话里，它不问就编辑那里的文件。它确实来问的每一次审批，都可以允许在本会话剩下的时间里不再询问。
+- 一段用其他模型开始的对话，你可以把它切换到 Claude，比如那个模型的额度用完时。Claude Code 会收到到目前为止的对话，接着做下去。
 
-它是以 Claude Code 的身份工作，而不是 Æven 自己的助手：Æven 的记忆、技能、工具和个性化都到不了它那里，对话的上下文和长度由 Claude Code 自己管。Claude Code 把一部分活交给它自己的帮手时，你只看到一个步骤和帮手最后的报告，看不到帮手各自的步骤。Claude Code 没登录时，回答会停下并给出一个说明这一点的错误；到 **Claude** 卡片上登录就好。
+它是以 Claude Code 的身份工作，而不是 Æven 自己的助手：Æven 的记忆和个性化都到不了它那里，对话的上下文和长度由 Claude Code 自己管。Claude Code 把一部分活交给它自己的帮手时，你只看到一个步骤和帮手最后的报告，看不到帮手各自的步骤。Claude Code 没登录时，回答会停下并给出一个说明这一点的错误；到 **Claude** 卡片上登录就好。
+
+## GitHub Copilot {#github-copilot}
+
+打开 **GitHub Copilot** 卡片，选 **登录**。卡片上会显示一个代码：选 **复制设备码**，再选 **打开登录页面**，在 GitHub 上输入这个代码。卡片会自己完成。
+
+每个 Copilot 套餐都包含 GPT-4.1；Copilot Free 只提供这一个模型，付费套餐会在 **模型** 下面加上更多。**用量** 显示本月高级请求的额度，在 Copilot Free 上则是聊天的额度。
+
+和 Claude 一样，Copilot 只在桌面应用里能用。
+
+## 在 Æven Web 上 {#on-aeven-web}
+
+Æven Web 上也显示 **Claude** 和 **GitHub Copilot** 卡片，但无法登录它们：它们在你自己的电脑上运行。
+
+- 只要你的某台桌面设备开着、并且登录了这个订阅，它的卡片就写着 **在 … 上**，后面是那台电脑的名字。它的模型出现在模型列表里，用其中某个模型的对话会在那台电脑开着时在那里运行。登录、用量和模型都在那台电脑的桌面应用里管理。[在 Æven Web 上使用你的桌面设备](./desktop-from-web.md)
+- 否则，点开卡片会显示 **在 Aeven 桌面版中使用**，说明这个订阅要在桌面应用里使用。
 
 ## 相关
 

@@ -21,11 +21,11 @@ description: 对话旁边的面板，装着文件、浏览器、终端、录音�
 | --- | --- |
 | **文件** | **浏览此会话处理的文件**，也能阅读和编辑。[文件面板](./files-panel.md) |
 | **浏览器** | **在此会话旁打开网页**。[浏览器](./browser.md) |
-| **终端** | **在此工作区运行 Shell**：对话文件夹里的命令行。仅限桌面版。[终端](./terminal.md) |
+| **终端** | **在此工作区运行 Shell**：对话文件夹里的命令行——在桌面应用里运行在你的电脑上，在 Æven Web 上运行在 Æven 云端。[终端](./terminal.md) |
 | **录音机** | **录制并转录来自麦克风和电脑音频的会议**。[录音机](./recorder.md) |
 | **设备模拟器** | **运行 iOS 模拟器或 Android 模拟器**。[手机与模拟器](./devices.md) |
 
-列表只显示你当前所在的地方能用的东西：比如 Æven Web 上没有 **终端**。在 Æven Web 上，**录音机** 和 **设备模拟器** 会打开 **在 Aeven 桌面版中使用**，说明原因。[在 Æven Web 上使用你的桌面设备](../using/desktop-from-web.md#when-something-needs-the-desktop-app)
+列表只显示你当前所在的地方能用的东西。在 Æven Web 上，**录音机** 和 **设备模拟器** 会打开 **在 Aeven 桌面版中使用**，说明原因。[在 Æven Web 上使用你的桌面设备](../using/desktop-from-web.md#when-something-needs-the-desktop-app)
 
 ## 标签页
 

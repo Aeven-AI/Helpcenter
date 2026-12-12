@@ -5,14 +5,14 @@ description: Open a command line in the conversation's folder beside the chat, k
 
 # The terminal
 
-The **Terminal** panel is a command line on your computer, opened in the conversation's folder. Use it to run something yourself while Æven works, or watch Æven run commands in it.
+The **Terminal** panel is a command line opened in the conversation's folder. Use it to run something yourself while Æven works, or watch Æven run commands in it.
 
-The terminal is part of the desktop app. Æven Web does not offer one.
+In the desktop app it runs on your computer. On Æven Web it runs in your account's sandbox in Æven Cloud. [On Æven Web](#on-aeven-web)
 
 ## Open one
 
 1. Open the [right sidebar](/docs/using/right-sidebar) and choose **Terminal**, or choose **+** and then **Terminal** when other tabs are open.
-2. Pick a shell from the list of those on your computer, such as zsh, bash or PowerShell. The list reads **Loading shells…** for a moment while Æven looks them up.
+2. Pick a shell from the list, such as zsh, bash or PowerShell. A spinner shows for a moment while Æven looks them up.
 
 The shell starts in the conversation's folder. Its tab takes the shell's name.
 
@@ -23,7 +23,16 @@ Each **Terminal** tab is a shell of its own, so open as many as you need: one fo
 - Switching to another conversation leaves the shell running; come back and it is where you left it.
 - Closing the tab ends the shell and whatever runs in it.
 - When the program in it ends, the panel says **Process exited** with its exit code, and **New terminal** starts a fresh shell in the same tab. A shell that was ended while its tab stayed open says **Terminal closed.**, with **New terminal** too.
-- Quitting Æven ends all terminals, and their history is not kept.
+- In the desktop app, quitting Æven ends all terminals, and their history is not kept.
+
+## On Æven Web {#on-aeven-web}
+
+On Æven Web the terminal is a Linux shell in your account's sandbox in Æven Cloud. It opens in the conversation's folder in your account folder, in any conversation.
+
+- It reaches your account folder only, not the files on your computer. For those, open the terminal in the desktop app.
+- It reaches the internet the way Æven's own commands there do.
+- Programs that need to ask for a password in the terminal, such as signing in to another server, do not work.
+- On a touch screen, a row of **Terminal keys** under it gives **Esc**, **Tab**, **Ctrl** (the next key is sent with Ctrl) and the arrow keys.
 
 ## Æven in the terminal
 

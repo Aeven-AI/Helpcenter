@@ -48,7 +48,7 @@ Haz clic derecho en cualquier sitio para cortar, copiar, pegar y seleccionar tod
 
 ## Ejecución en segundo plano {#ejecución-en-segundo-plano}
 
-**Ajustes → General → Ejecutar en segundo plano** está activado de forma predeterminada. Cerrar la ventana deja entonces Æven en marcha, así que el trabajo en curso y los [bots](../automation/automations.md) siguen adelante, y queda un icono de Æven en la barra de menús de un Mac o en la bandeja del sistema de Windows y Linux. En un Mac, el icono del Dock desaparece mientras la ventana está cerrada.
+**Ajustes → General → Ejecutar en segundo plano** está activado de forma predeterminada. Cerrar la ventana deja entonces Æven en marcha, así que el trabajo en curso y los [bots](../automation/automations.md) siguen adelante, y queda un icono de Æven en la barra de menús de un Mac o en la bandeja del sistema de Windows y Linux. En un Mac, el icono del Dock desaparece mientras la ventana está cerrada. Con la ventana cerrada, Æven no muestra [notificaciones](notifications.md); vuelve a abrirla para recibirlas.
 
 | En el icono | Qué hace |
 | --- | --- |
@@ -74,7 +74,7 @@ Cuando la versión nueva está lista, la ventana **Actualización de Aeven** dic
 - **Reiniciar e instalar** reinicia Æven en la versión nueva al momento.
 - **Más tarde** te deja en la versión actual. En un Mac, la actualización se instala la próxima vez que salgas de Æven. En Windows y Linux, elige **Check for Updates…** cuando te convenga y la ventana vuelve a ofrecer **Reiniciar e instalar**.
 
-Cada versión nueva se ofrece una sola vez por sí sola. **Check for Updates…** siempre abre la ventana y dice lo que encontró:
+Cada versión nueva se ofrece una sola vez por sí sola. **Check for Updates…** siempre abre la ventana y dice lo que encontró, con una barra de progreso mientras trabaja. Funciona mientras Æven todavía está arrancando, y también desde la pantalla de inicio de sesión:
 
 | Mensaje | Qué significa |
 | --- | --- |
@@ -89,7 +89,7 @@ Si instalaste Æven desde Microsoft Store, es la Store la que lo mantiene al dí
 
 ## Al arrancar {#al-arrancar}
 
-El primer arranque tarda un poco más, y la ventana dice lo que está haciendo: **Starting for the first time**, **Unpacking packages**, **Installing packages**. Después de una actualización ves **Checking the new version** una vez.
+El primer arranque tarda un poco más, y la ventana dice lo que está haciendo, con una barra de progreso: **Starting for the first time**, **Unpacking packages**, **Installing packages**. Después de una actualización ves **Checking the new version** una vez.
 
 Al arrancar pueden aparecer dos mensajes cuando algo sale mal:
 

@@ -36,10 +36,12 @@ The files are saved in a **presentations** folder in your workspace. Each finish
 | --- | --- |
 | PDF | Every slide as one page, exactly as designed |
 | PowerPoint | Editable text, shapes and pictures in the template's fonts, with your speaker notes. The fonts travel inside the file, so the deck looks the same on a computer without them |
-| Keynote | Made from the PowerPoint file by Keynote, on a Mac with the desktop app and Keynote installed |
+| Keynote | Made from the PowerPoint file by Keynote, on a Mac with the desktop app and Keynote installed. From a web chat, one of your Macs running Æven makes it |
 | HTML | The deck for presenting from the browser, with its animations and video |
 
-Æven asks for your approval before it makes the Keynote file, because it installs the template's fonts on your Mac and opens Keynote to convert the deck. A Keynote file does not carry its fonts: to open it on another Mac, install the template's fonts there. They are all free on Google Fonts.
+Æven asks for your approval before it makes the Keynote file, because it installs the template's fonts on your Mac and opens Keynote to convert the deck. When the deck is made on Æven Web, Æven asks a Mac of yours that is running Æven to make the Keynote file, and it appears beside the deck. With no Mac on, you get the PDF and PowerPoint files, and Æven says the Keynote file needs your Mac. A Mac takes part while **Settings → General → Make Pages and Keynote files for other devices** is on, which it is by default.
+
+A Keynote file does not carry its fonts: to open it on another Mac, install the template's fonts there. They are all free on Google Fonts.
 
 ## What it costs
 

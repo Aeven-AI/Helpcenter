@@ -5,7 +5,7 @@ description: "Ajustes → Sincronización: si este dispositivo se sincroniza, cu
 
 # Sincronización
 
-Inicia sesión en un segundo dispositivo y tus conversaciones, tu memoria, tus ajustes y tu personalización ya están ahí. **Ajustes → Cuenta → Sincronización** es donde ves cómo ocurre y decides en qué participa este dispositivo. [Cómo trabajan juntos tus dispositivos](../using/devices-together.md) explica qué te sigue y dónde se ejecuta una conversación.
+Inicia sesión en un segundo dispositivo y tus conversaciones, tu memoria y tu personalización ya están ahí. Los ajustes se quedan en cada dispositivo: el idioma, la apariencia, el modelo predeterminado y similares se eligen en cada uno. **Ajustes → Cuenta → Sincronización** es donde ves cómo ocurre y decides en qué participa este dispositivo. [Cómo trabajan juntos tus dispositivos](../using/devices-together.md) explica qué te sigue y dónde se ejecuta una conversación.
 
 ## Sincronizar este dispositivo
 
@@ -44,6 +44,22 @@ Si la lista no se puede poner al día, una señal de aviso junto a **Dispositivo
 
 Debajo de los dispositivos, **Archivos** trata de las carpetas en las que trabajas: la carpeta de un espacio de trabajo te sigue a tus otros ordenadores, para que una conversación pueda continuar allí con los mismos archivos. **Sincronizar archivos** lo pausa en este ordenador, cada espacio de trabajo muestra cuánto ha sincronizado y **Archivos que nunca se sincronizan** enumera lo que se queda. [Los archivos del espacio de trabajo en todos tus ordenadores](../using/workspace-sync.md) lo explica todo, también qué significa cada estado y cómo resolver un archivo con dos versiones.
 
+## Administrar almacenamiento {#manage-storage}
+
+En Æven Web, **Administrar almacenamiento** (*Libera espacio en Æven Cloud.*) está justo debajo de **Sincronizar archivos**. Æven Cloud guarda la carpeta de tu cuenta y una copia de cada uno de tus espacios de trabajo, hasta el [almacenamiento de tu plan](plans-and-credits.md#storage). Elige **Administrar** para ver lo que guarda y ya no necesitas, en tres grupos:
+
+| Grupo | Qué contiene |
+| --- | --- |
+| **Versiones antiguas de archivos** | Versiones anteriores de archivos que Æven conservó |
+| **Paquetes y cachés** | Paquetes instalados y cachés, que se pueden volver a generar |
+| **Copias de proyectos sin usar** | Copias de proyectos que ya no usa ningún espacio de trabajo, con el nombre de su espacio de trabajo |
+
+Cada grupo muestra su tamaño, y cada carpeta que contiene se puede marcar o desmarcar; todo empieza marcado. **Mover … a la papelera** aparta lo que está marcado. **No hay nada que limpiar.** significa que no hay nada que liberar.
+
+La fila **Papelera**, debajo de los grupos, muestra cuántos elementos contiene y su tamaño. Ábrela para **Restaurar** una carpeta, o **Eliminar** para borrarla al momento; **Vaciar papelera** las elimina todas de inmediato. Cada carpeta muestra la fecha en que se eliminará sola: 30 días después de entrar. Lo que hay en esta papelera no cuenta para tu almacenamiento.
+
+Esta papelera solo guarda carpetas del almacenamiento de Æven Cloud. Las conversaciones eliminadas tienen la suya. [Eliminar y restaurar conversaciones](../using/trash.md)
+
 ## Quién puede leer lo que se sincroniza
 
 Todo se cifra antes de salir de un dispositivo. Para que la clave se quede solo en tus dispositivos, protege tu cuenta con una llave de acceso. [Cifrado de extremo a extremo](encryption.md)
@@ -52,4 +68,5 @@ Todo se cifra antes de salir de un dispositivo. Para que la clave se quede solo 
 
 - [Cómo trabajan juntos tus dispositivos](../using/devices-together.md)
 - [Tus datos](your-data.md)
+- [Planes y créditos](plans-and-credits.md)
 - [Cifrado de extremo a extremo](encryption.md)

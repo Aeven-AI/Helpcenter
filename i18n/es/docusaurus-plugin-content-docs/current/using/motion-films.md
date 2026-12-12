@@ -17,29 +17,23 @@ Describe la película en una conversación y di cuánto debe durar:
 
 Adjunta el logotipo, las fotos o el documento que deba usar. Æven la planifica, la dibuja, la revisa y la reproduce en la conversación.
 
-## Mira la vista previa
+## Mírala
 
-Mientras se prepara la película, la conversación muestra **Preparando la animación…**. Después se reproduce ahí mismo, con su propia forma (horizontal, vertical o cuadrada) y los controles de siempre: reproducir y pausar, posición, volumen y pantalla completa.
+Mientras se prepara la película, la conversación muestra **Preparando la animación…**. Después se reproduce ahí mismo como un vídeo, con su propia forma (horizontal, vertical o cuadrada), con su música y los controles de siempre: reproducir y pausar, posición, volumen y pantalla completa. Las películas se reproducen igual en Æven Web y en todos tus dispositivos.
 
 ## Cámbiala
 
 Di qué cambiar: *«más despacio»*, *«pon la segunda escena en azul»*, *«termina con nuestra dirección web»*.
 
-Mientras Æven hace el cambio, la película que ya tienes se sigue reproduciendo y encima aparece **Actualizando la animación…**. La versión nueva la sustituye solo cuando está lista, y si el cambio falla, se queda la que tenías.
+Cada versión es un vídeo propio en la conversación, así que las anteriores se quedan ahí para volver a verlas.
 
-Cada versión anterior se pliega en una línea, como **Versión anterior · 14:32 · 30 s** (la hora en que se hizo y su duración). Haz clic en la línea para abrir esa versión y volver a verla; vuelve a hacer clic para plegarla.
+## Guárdala
 
-## Expórtala
+En los controles del vídeo, elige **Opciones de guardado** y luego **Descargar video**. La película se descarga como MP4.
 
-1. En los controles de la película, elige **Opciones de guardado** y luego **Exportar MP4**.
-2. Una ventana sigue el renderizado: **Exportando MP4… 40%**. Si otra película se está renderizando antes, dice **Esperando a que termine otro renderizado…**.
-3. Cuando termina el renderizado, el MP4 se descarga.
+Una película terminada también está en la [página Creado](created.md), en **Vídeos**.
 
-Puedes cerrar la ventana mientras se renderiza: la exportación continúa y el archivo se descarga igualmente al terminar. Si no puede terminar, la ventana dice **La exportación falló** con el motivo.
-
-Una película terminada también está en la [página Creado](created.md), en **Vídeos**, marcada como **Vídeo animado**.
-
-## Si la película no se muestra
+## Si la película no se muestra {#if-the-film-does-not-show}
 
 Cuando una película no se puede reproducir, aparece una marca de aviso en su marco: **No se pudo mostrar la animación**. Haz clic en la marca para leer el motivo. Pide a Æven que lo intente de nuevo o que corrija lo que indica el mensaje.
 

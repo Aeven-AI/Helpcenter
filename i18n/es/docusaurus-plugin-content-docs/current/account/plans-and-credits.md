@@ -23,6 +23,21 @@ La tarjeta de cada plan muestra su precio **/ mes** y lo que incluye; un plan ma
 
 Un plan que todavía no está abierto a suscripción lo dice al elegirlo (*abren pronto. Mientras tanto, añade créditos para seguir.*), con **Entendido**; hasta que se abra, los créditos te mantienen.
 
+## Almacenamiento {#storage}
+
+Cada plan incluye espacio en Æven Cloud para la carpeta de tu cuenta y las copias de tus espacios de trabajo; su tarjeta lo muestra, por ejemplo *1 GB de almacenamiento en la nube*.
+
+| Plan | Almacenamiento en la nube |
+| --- | --- |
+| Gratis | 1 GB, o 5 GB una vez que has comprado créditos |
+| Pro | 5 GB |
+| Heavy | 10 GB |
+| Super Heavy | 30 GB |
+
+Para liberar espacio, usa **Administrar almacenamiento** en **Ajustes → Cuenta → Sincronización** en Æven Web. [Administrar almacenamiento](sync.md#manage-storage)
+
+Cuando una bajada de plan o una cancelación te dejaría con más de lo que incluye el plan nuevo, la confirmación lo dice y da la fecha desde la que tienes 30 días para liberar espacio. Después, los archivos nuevos se rechazan hasta que lo que conservas quepa. No se borra nada, y tus conversaciones se siguen guardando.
+
 ## Cambiar de plan
 
 Elige **Mejorar el plan** o **Bajar de plan** en la tarjeta de un plan. Æven dice qué va a pasar y te pide que confirmes: una mejora pregunta si cambiar ahora y pagar hoy la diferencia prorrateada, una bajada dice desde qué fecha cambias, y cancelar dice hasta cuándo conservas tu plan antes de pasar a Gratis.

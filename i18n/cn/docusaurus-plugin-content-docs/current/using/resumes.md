@@ -47,9 +47,11 @@ description: 从 40 个简历模板中选一个，用你现有的简历和照片
 | --- | --- |
 | PDF | 每页一张 A4，和设计完全一样 |
 | Word | 每一页是设计本身，上面叠着可编辑的文字，使用模板的字体。小的文字修改可以在 Word 里做；要改版式，就让 Æven 来改 |
-| Pages | 由 Pages 从 Word 文件转换而来，需要在装有桌面版 Æven 和 Pages 的 Mac 上 |
+| Pages | 由 Pages 从 Word 文件转换而来，需要在装有桌面版 Æven 和 Pages 的 Mac 上。在网页对话里，由你某台运行着 Æven 的 Mac 来制作 |
 
-制作 Pages 文件之前，Æven 会请你批准，因为它要在你的 Mac 上安装模板的字体，并打开 Pages 来转换。Pages 文件不会带上字体：要在另一台 Mac 上打开，先在那台 Mac 上安装模板的字体。这些字体都可以在 Google Fonts 免费获取。
+制作 Pages 文件之前，Æven 会请你批准，因为它要在你的 Mac 上安装模板的字体，并打开 Pages 来转换。在 Æven Web 上制作简历时，Æven 会请你一台运行着 Æven 的 Mac 来制作 Pages 文件，做好后它会出现在简历旁边。没有开着的 Mac 时，你会拿到 PDF 和 Word 文件，Æven 会说明 Pages 文件需要你的 Mac。只要 **设置 → 通用设置 → 为其他设备制作 Pages 和 Keynote 文件** 开着（默认开启），Mac 就会参与。
+
+Pages 文件不会带上字体：要在另一台 Mac 上打开，先在那台 Mac 上安装模板的字体。这些字体都可以在 Google Fonts 免费获取。
 
 ## 费用
 

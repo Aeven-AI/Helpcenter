@@ -13,6 +13,8 @@ El navegador junto a la conversación forma parte de la aplicación de escritori
 
 Pídele a Æven que abra un sitio —«abre linkedin», «busca el horario en su web»— y se abre en el **Navegador** de la barra lateral derecha. También puedes abrir la barra lateral derecha y elegir **Navegador** tú mismo.
 
+Mientras Æven trabaja en la página, una etiqueta abajo dice qué está haciendo, como **Æven · Abriendo una página**, **Æven · Escribiendo** o **Æven · Leyendo la página**, y **Æven necesita tu ayuda** o **Æven terminó** cuando se detiene. Su puntero se dibuja en la propia página y se desliza hasta cada campo antes de escribir.
+
 Cada pestaña **Navegador** es una pestaña del navegador. Æven puede abrir más de una y cambia entre ellas con su puntero; para abrir otra tú, usa el **+** al final de las pestañas y elige **Navegador**. Cada pestaña recuerda su página en esa conversación, así que al volver a la conversación la encuentras donde la dejaste.
 
 Los sitios en los que inicias sesión en este navegador siguen con la sesión iniciada, en todas las conversaciones. Esas sesiones pertenecen a tu cuenta de Æven, así que otra cuenta en la misma computadora tiene las suyas.
@@ -56,7 +58,7 @@ Iniciar sesión, un captcha, confirmar un pago: Æven nunca escribe tus contrase
 - **De acuerdo** — Æven se detiene ahí. Haz el paso en la página y luego responde en la conversación («listo»); Æven sigue a partir de lo que muestra la página.
 - **Ahora no** — Æven deja ese paso sin hacer y te dice qué queda pendiente.
 
-Æven también pregunta antes de enviar, publicar o presentar cualquier cosa en un sitio web, antes de leer tu portapapeles o buscar en las páginas que visitaste, y antes de borrar cookies o usar herramientas que un sitio ofrece a los asistentes. [Lo que Æven pregunta antes de actuar](approvals.md)
+Æven también pregunta antes de enviar, publicar o presentar cualquier cosa en un sitio web, incluso en una conversación con **Acceso completo**; **Permitir en esta sesión** cubre los envíos posteriores en el mismo sitio. Pregunta antes de leer tu portapapeles o buscar en las páginas que visitaste, y antes de borrar cookies o usar herramientas que un sitio ofrece a los asistentes. [Lo que Æven pregunta antes de actuar](approvals.md)
 
 ## Archivos
 

@@ -7,7 +7,7 @@ description: 让 Æven 访问你的邮件、日历、文件、代码仓库、聊
 
 连接器是对你已有账户的访问权：一个邮箱、一份日历、一个云盘、一个代码仓库、一个团队聊天、一个工作区、一家店铺、一个云账户。连接之后，它就成了 Æven 可以在任务里使用的东西——“总结今天的邮件”、“我明天日历上有什么”、“为这件事开一个 pull request”、“把这些笔记加到 Notion 里的 Q3 页面”。
 
-**设置 → 连接器** 是它们所在的地方，分列在 **沟通**、**效率**、**开发工具**、**销售与营销**、**电商与购物**、**金融服务** 和最后的 **自定义连接器** 这几个标题下。顶部的 **搜索连接器** 可以缩小列表。它旁边的那一页 [技能](../using/skills.md) 放着使用它们的流程。
+**设置 → 连接器** 是它们所在的地方，分列在 **邮件与消息**、**日历与会议**、**文件与文档**、**任务与项目**、**设计与发布**、**销售与营销**、**支付与财务**、**出行**、**参考资料**、**开发工具**、**数据与分析** 和最后的 **自定义连接器** 这几个标题下。每个标题下先显示几个连接器，也就是你最先连接的那些；**查看全部** 打开整组。**全部连接器** 按 A 到 Z 列出所有连接器。顶部的 **搜索连接器** 可以缩小列表，没有结果时显示 **没有匹配的连接器。**它旁边的那一页 [技能](../using/skills.md) 放着使用它们的流程。
 
 ## 连接一个账户
 
@@ -24,6 +24,15 @@ description: 让 Æven 访问你的邮件、日历、文件、代码仓库、聊
 - **Microsoft** —— Microsoft 365、Outlook、Outlook Calendar、OneDrive、SharePoint、Teams
 - **办公工具** —— Slack、Notion、Calendly、Jira 与 Confluence（Atlassian）、Monday、Stripe
 - **开发者工具** —— GitHub、Vercel、Cloudflare、AWS、Supabase
+- **会议与文件** —— Granola、Fireflies、Circleback、Dropbox、Box、Airtable
+- **任务** —— Linear、Asana、ClickUp、Todoist
+- **设计与发布** —— Figma、Canva、Miro、Gamma、Webflow、WordPress.com、Cloudinary、Higgsfield、Comfy Cloud、Memelord
+- **销售、营销与招聘** —— Attio、Apollo、Close、Intercom、Pylon、Plain、Klaviyo、Customer.io、Semrush、Ahrefs、Ashby、Indeed
+- **支付与财务** —— PayPal、Square、Cashfree Payments、Ramp、Twelve Data
+- **更多开发者工具** —— GitLab、Neon、Netlify、Railway、Prisma Postgres、Sentry、Datadog、Grafana、Better Stack、Globalping、CircleCI、Buildkite、Postman、Semgrep、Mintlify、Resend
+- **数据与分析** —— PostHog、Amplitude、Mixpanel、Statsig、ClickHouse、MotherDuck、Algolia
+
+有些连接器根本不需要登录，会写着 *无需登录。*：打开开关就能用。它们是 **出行** 下的 **Google Maps**（[地图](../using/maps.md)），以及 **参考资料** 下 Æven 可以查阅的文档：**Context7**、**DeepWiki**、**Microsoft Learn**、**AWS Knowledge**、**Twilio Docs** 和 **Hugging Face**。
 
 **Microsoft 365** 一次登录就同时连上邮件、日历、OneDrive、SharePoint 和 Teams。它和 SharePoint、Teams、Azure DevOps 都需要工作或学校账户：个人 Microsoft 账户连不上它们。如果你的组织需要先批准 Æven，连接器会说明，并提供 **管理员批准**，一个可以发给管理员的链接。
 
@@ -46,6 +55,7 @@ description: 让 Æven 访问你的邮件、日历、文件、代码仓库、聊
 | Salesforce | 你的 Salesforce 管理员要先为 Æven 设置一个应用，并打开 Salesforce 的 MCP 服务器；页面上列出了他们具体需要做什么。然后选 **连接组织**，填写你组织的 **我的域** 和应用的 **使用者密钥**（以及 **使用者密码（如应用要求）**），再选 **继续到提供方登录** |
 | Shopify | **连接店铺**：在 **店铺** 里填写你店铺的 myshopify.com 地址；Shopify 随后会请你把 Æven 应用安装到那家店铺。**连接其他店铺** 添加下一家 |
 | Azure DevOps | **连接组织**：在 **组织** 里填写组织名或它的 dev.azure.com 地址；Microsoft 随后会请你用工作或学校账户登录 |
+| Ghost | **连接站点**：填写 **站点地址** 和一个 **Admin API 密钥**。在 Ghost 后台打开 **Settings → Integrations**，添加一个自定义集成，复制它的 API URL 和 Admin API 密钥。**连接其他站点** 添加下一个 |
 | Oracle Cloud | 你的 OCI 管理员要先在一个身份域里为 Æven 设置一个应用；页面上列出了他们具体需要做什么。然后选 **连接租户**，填写 **MCP 服务器 URL**、**身份域 URL**，以及应用的 **客户端 ID** 和 **客户端密钥**，再选 **继续到提供方登录** |
 
 Shopify 店铺按地址列在 Shopify 页面上。
@@ -90,8 +100,10 @@ Shopify 店铺按地址列在 Shopify 页面上。
 | Stripe | 查询客户、付款、发票和订阅，并创建或修改它们 |
 | Salesforce | 在你的组织里搜索、阅读、创建和更新记录 |
 | Shopify | 管理商品、库存、订单、客户和折扣 |
+| Ghost | 在你连接的站点上撰写和发布文章与页面、发送 newsletter、上传图片，以及管理标签和会员 |
+| Google Maps | 查找地点、规划路线和行程时间、查看天气，以及读取 Google 地图链接。[地图](../using/maps.md) |
 | Discord | 读取服务器和频道；发布、回复、添加表情回应、上传、开启话题 |
-| Telegram | 读取、搜索和发送消息、媒体、投票和群组变更 |
+| Telegram | 读取、搜索和发送消息、媒体、投票和群组变更，并查找你的联系人 |
 | WhatsApp | 读取、搜索和发送消息、媒体和群组变更 |
 | 电子邮件 | 读取、搜索、整理和发送你添加的账户里的邮件 |
 | 自定义 MCP | 该服务器的工具能做的任何事 |

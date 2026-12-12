@@ -66,7 +66,7 @@ The card waits — **Waiting for you to enter the code in WhatsApp…** — and 
 | **That code did not link. WhatsApp issued a new one: enter this code instead.** | Type the new code shown |
 | **The code expired before it was scanned.** | Choose **Get a new code** |
 | **WhatsApp could not be reached. Check your internet connection and try again.** | Check your connection, then **Get a new code** |
-| **This number is already linked.** | It is in the list already |
+| **This number is already linked.** | It is in the list already, and still works |
 | **You have reached the maximum number of WhatsApp numbers.** | Unlink a number you no longer need |
 
 *Aeven links as a device of your WhatsApp account. Messages and the session stay on this computer.* If WhatsApp cannot run on the device you are using, the page says **WhatsApp is not available on this device.**
@@ -112,6 +112,8 @@ Choose **Add server**. The card says **Waiting for Discord…** — *Discord ope
 
 *Aeven adds its own Discord application to the server you choose. The bot token stays on Aeven’s servers and is never shown.* Each server's row shows its icon and name, and **Added by** with the person who added it.
 
+A file Æven sends to Discord can be up to 10 MB. A larger one is refused before Æven asks you to approve the message.
+
 ## Pause or remove an account {#pause-or-remove-an-account}
 
 Each row's switch pauses that account without unlinking it. The bin removes it; WhatsApp, Telegram and Discord ask first, with **Cancel** beside the button:
@@ -130,7 +132,7 @@ The row says what happened:
 | What you see | What to do |
 | --- | --- |
 | **The server rejected the password. Remove the account and add it again.** | The mailbox's password changed: remove it and add it again |
-| **This number was removed from Linked devices on the phone. Unlink it here and link it again.** | Unlink the number here, then link it again |
+| **This number was removed from Linked devices on the phone. Unlink it here and link it again.** | Choose **Link a WhatsApp number** and link the same number again, for example after moving to a new phone. It takes its old place in the list and keeps its switch |
 | **Telegram ended this session. Sign in again here to keep using this account.** | Sign in to that account again |
 | **The Aeven bot is no longer in this server. Remove the connection here and add the server again.** | Remove the server, then add it again |
 

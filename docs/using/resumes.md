@@ -47,9 +47,11 @@ The files are saved in a folder of their own in the conversation's workspace, an
 | --- | --- |
 | PDF | One A4 page per page, exactly as designed |
 | Word | Each page is the design with editable text on top, in the template's fonts. Small text edits work in Word; for layout changes, ask Æven |
-| Pages | Made from the Word file by Pages, on a Mac with the desktop app and Pages installed |
+| Pages | Made from the Word file by Pages, on a Mac with the desktop app and Pages installed. From a web chat, one of your Macs running Æven makes it |
 
-Æven asks for your approval before it makes the Pages file, because it installs the template's fonts on your Mac and opens Pages to convert the resume. A Pages file does not carry its fonts: to open it on another Mac, install the template's fonts there. They are all free on Google Fonts.
+Æven asks for your approval before it makes the Pages file, because it installs the template's fonts on your Mac and opens Pages to convert the resume. When the resume is made on Æven Web, Æven asks a Mac of yours that is running Æven to make the Pages file, and it appears beside the resume. With no Mac on, you get the PDF and Word files, and Æven says the Pages file needs your Mac. A Mac takes part while **Settings → General → Make Pages and Keynote files for other devices** is on, which it is by default.
+
+A Pages file does not carry its fonts: to open it on another Mac, install the template's fonts there. They are all free on Google Fonts.
 
 ## What it costs
 

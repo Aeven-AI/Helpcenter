@@ -66,7 +66,7 @@ La tarjeta espera —**Esperando que escribas el código en WhatsApp…**— y t
 | **Ese código no vinculó. WhatsApp emitió uno nuevo: escribe este código.** | Escribe el código nuevo que aparece |
 | **El código expiró antes de escanearse.** | Elige **Obtener un código nuevo** |
 | **No se pudo acceder a WhatsApp. Revisa tu conexión a internet e inténtalo de nuevo.** | Revisa tu conexión y elige **Obtener un código nuevo** |
-| **Este número ya está vinculado.** | Ya está en la lista |
+| **Este número ya está vinculado.** | Ya está en la lista, y sigue funcionando |
 | **Alcanzaste la cantidad máxima de números de WhatsApp.** | Desvincula un número que ya no necesites |
 
 *Aeven se vincula como un dispositivo de tu cuenta de WhatsApp. Los mensajes y la sesión permanecen en esta computadora.* Si WhatsApp no puede funcionar en el dispositivo que usas, la página dice **WhatsApp no está disponible en este dispositivo.**
@@ -112,6 +112,8 @@ Elige **Agregar servidor**. La tarjeta dice **Esperando a Discord…**: *Discord
 
 *Aeven agrega su propia aplicación de Discord al servidor que elijas. El token del bot permanece en los servidores de Aeven y nunca se muestra.* La fila de cada servidor muestra su icono y su nombre, y **Agregado por** con la persona que lo agregó.
 
+Un archivo que Æven envía a Discord puede ocupar hasta 10 MB. Uno más grande se rechaza antes de que Æven te pida aprobar el mensaje.
+
 ## Pausar o quitar una cuenta {#pause-or-remove-an-account}
 
 El interruptor de cada fila pausa esa cuenta sin desvincularla. La papelera la quita; WhatsApp, Telegram y Discord preguntan antes, con **Cancelar** junto al botón:
@@ -130,7 +132,7 @@ La fila dice qué pasó:
 | Lo que ves | Qué hacer |
 | --- | --- |
 | **El servidor rechazó la contraseña. Elimina la cuenta y agrégala de nuevo.** | La contraseña del buzón cambió: quítalo y añádelo otra vez |
-| **Este número se quitó de Dispositivos vinculados en el teléfono. Desvincúlalo aquí y vuelve a vincularlo.** | Desvincula el número aquí y vuelve a vincularlo |
+| **Este número se quitó de Dispositivos vinculados en el teléfono. Desvincúlalo aquí y vuelve a vincularlo.** | Elige **Vincular un número de WhatsApp** y vuelve a vincular el mismo número, por ejemplo después de cambiar de teléfono. Recupera su lugar en la lista y conserva su interruptor |
 | **Telegram cerró esta sesión. Inicia sesión de nuevo aquí para seguir usando esta cuenta.** | Vuelve a iniciar sesión en esa cuenta |
 | **El bot de Aeven ya no está en este servidor. Elimina la conexión aquí y agrega el servidor de nuevo.** | Quita el servidor y vuelve a añadirlo |
 

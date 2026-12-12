@@ -61,6 +61,10 @@ The dialog says why, under the preview:
 | This conversation could not be found. | The conversation is no longer there, for example because it was deleted |
 | This link no longer exists. | In **Manage**: the link was already deleted, for example from another device |
 
+## In a shared chat
+
+Any member of a [shared chat](/docs/using/shared-chats) can share one of its answers, as long as they can read it themselves. A link shows the answer to anyone who has it; to bring people into the conversation itself, invite them instead. [Send, transfer or share a project](/docs/using/share-a-project)
+
 ## Related
 
 - [The message box and attachments](/docs/using/chat-and-attachments)

@@ -17,9 +17,9 @@ description: A conversation on chat.aeven.io runs in Æven Cloud. Send it to you
 | The chosen desktop does not take the message within about ten seconds | Æven Cloud, so you never wait for nothing |
 | The chosen desktop is off | Æven Cloud |
 
-Switch a Claude or Copilot conversation to a model Æven Cloud serves, such as Codex or DeepSeek, and its next messages run in Æven Cloud again. If the desktop that serves a Claude or Copilot model is off, sending says that desktop is offline instead of waiting.
+Switch a Claude or Copilot conversation to a model Æven Cloud serves, such as Codex or DeepSeek, and its next messages run in Æven Cloud again. If the desktop that serves a Claude or Copilot model is off, sending says **… is offline**: the model runs on that computer, so turn it on or choose another model, then send again. Your message stays in the box. If the desktop goes offline in the middle of an answer, the answer carries on when it is back, or you can choose another model and send again.
 
-The answer appears in the web page as it is written, the same as on the desktop. Files Æven makes stay on the computer that made them.
+The answer appears in the web page as it is written, the same as on the desktop. Files Æven makes are kept with the conversation, so they open on every device, even while the computer that made them is off. A file that could not be kept says **Couldn't open file**: it may have been made on another of your devices.
 
 ## Choosing a desktop
 
@@ -52,7 +52,6 @@ The window gives one reason:
 | A local model | *Local models run on your own computer. Continue in Aeven Desktop to use them.* |
 | Files on your computer | *Your files stay on your own computer. Continue in Aeven Desktop to work with them directly.* |
 | The browser beside the conversation | *The browser beside the conversation runs on your own computer. Continue in Aeven Desktop to use it.* |
-| The terminal | *The terminal runs commands on your own computer. Continue in Aeven Desktop to use it.* |
 
 - **Open in Aeven Desktop** opens the same conversation in the desktop app on this computer.
 - **Download Aeven** opens the download page. If you pressed **Open in Aeven Desktop** and nothing happened, the window says **Nothing opened? Install Aeven Desktop first.**
