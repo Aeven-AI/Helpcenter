@@ -28,7 +28,6 @@ Señala un espacio de trabajo y elige **Opciones** (⋯) para abrir su menú:
 
 | Opción | Qué hace |
 | --- | --- |
-| **Chat privado nuevo** | Solo en un [proyecto compartido](./shared-chats.md): inicia un chat que ningún otro miembro ve |
 | **Renombrar** | Abre **Renombrar espacio de trabajo** para cambiar el nombre que aparece en la lista. Dos espacios de trabajo no pueden llamarse igual: **Ya existe un espacio de trabajo llamado «…».** |
 | **Transferir**, **Enviar una copia**, **Trabajar juntos** | Da a alguien el proyecto, una copia de él o un lugar en él. [Enviar, transferir o compartir un proyecto](./share-a-project.md) |
 | **Vincular espacio de trabajo** | Asocia el espacio de trabajo a una carpeta de esta computadora: una que se movió, o la carpeta correcta para un espacio de trabajo que vino de otra computadora |

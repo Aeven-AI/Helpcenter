@@ -61,14 +61,14 @@ Cuando acepta, pasa a ser el propietario. Cada app conserva su dirección, sus d
 1. Elige **Trabajar juntos**.
 2. Escribe su **Correo electrónico**, elige un rol y elige **Invitar**.
 
-La primera invitación convierte el espacio de trabajo en un proyecto compartido. Los chats que se inicien en él a partir de entonces se comparten con todos. Si el espacio de trabajo ya tiene chats, la ventana ofrece **Compartir también los chats que ya hay en este proyecto**: actívalo para compartirlos también, o déjalo desactivado para que sigan siendo tuyos. Un chat que aún se está ejecutando sigue siendo tuyo: **Algunos chats se estaban ejecutando y siguen siendo solo tuyos. Comparte cada uno desde su menú cuando termine.**
+La primera invitación convierte el espacio de trabajo en un proyecto compartido. A partir de entonces, cada chat nuevo en él pregunta si es un **Chat compartido** o un **Chat privado**. Si el espacio de trabajo ya tiene chats, la ventana los muestra bajo **Compartir también los chats que ya hay en este proyecto**: marca los que quieras compartir, o marca el encabezado para compartirlos todos. Los que dejes sin marcar siguen siendo tuyos. Un chat que aún se está ejecutando sigue siendo tuyo: **Algunos chats se estaban ejecutando y siguen siendo solo tuyos. Comparte cada uno desde su menú cuando termine.**
 
  La ventana enumera a las personas que hay en él con su rol y, después, las invitaciones que aún esperan, marcadas como **Invitado**. Para retirar una invitación, elige la papelera junto a ella (**Cancelar invitación**).
 
 | Rol | Puede |
 | --- | --- |
 | **Propietario** | Invitar a administradores y miembros, cambiar roles y quitar a cualquiera. El propietario no puede salir del proyecto |
-| **Administrador** | Invitar, cambiar y quitar miembros. Puede salir |
+| **Administrador** | Invitar a administradores y miembros, cambiar roles y quitar a cualquiera salvo al propietario. Puede salir |
 | **Miembro** | Trabajar y hablar en el proyecto. Puede salir |
 
 Todos los que están en un proyecto compartido pueden hablar y trabajar: no hay un rol de solo lectura. [Chatear con otras personas](./shared-chats.md)
@@ -94,7 +94,7 @@ El motivo se abre en una ventana:
 | **Hay demasiadas copias pendientes de aceptar. Inténtalo más tarde.** | Tienes demasiadas ofertas que nadie ha respondido todavía |
 | **Activa la sincronización en Ajustes en este dispositivo y vuelve a intentarlo.** | Esta computadora no puede llegar a la clave de cifrado de tu cuenta. Activa la [Sincronización](../account/sync.md) y vuelve a intentarlo |
 | **Esa persona ya trabaja en este proyecto.** | Esa persona ya es miembro |
-| **Tu rol no permite este cambio.** | Solo el propietario y los administradores invitan, y solo el propietario cambia a los administradores. El propietario no puede salir |
+| **Tu rol no permite este cambio.** | Solo el propietario y los administradores invitan y cambian roles, y nadie cambia al propietario. El propietario no puede salir |
 | **Hay demasiadas invitaciones pendientes o el proyecto está lleno. Inténtalo más tarde.** | El proyecto ha llegado a su límite de miembros o de invitaciones abiertas |
 
 Al aceptar, puede que veas **Podrás aceptar esta copia cuando … vuelva a abrir Æven.**: el Æven de quien lo envió tiene que abrirse una vez más para desbloquearlo para ti. **Ya tienes tantas bases de datos de apps como permite una cuenta.** significa que una transferencia te daría una base de datos de app de más: elimina una y vuelve a aceptar.

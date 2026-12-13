@@ -61,14 +61,14 @@ When they accept, they become the owner. Each app keeps its address, its data an
 1. Choose **Work together**.
 2. Type their **Email address**, pick a role, and choose **Invite**.
 
-The first invitation turns the workspace into a shared project. Chats started in it from then on are shared with everyone in it. When the workspace already has chats, the window offers **Also share the chats already in this project**: switch it on to share them as well, or leave it off to keep them yours. A chat that is still running stays yours: **Some chats were running and are still only yours. Share each one from its menu once it finishes.**
+The first invitation turns the workspace into a shared project. From then on, each new chat in it asks whether it is a **Shared chat** or a **Private chat**. When the workspace already has chats, the window lists them under **Also share the chats already in this project**: tick the ones to share, or tick the heading to share them all. The ones you leave unticked stay yours. A chat that is still running stays yours: **Some chats were running and are still only yours. Share each one from its menu once it finishes.**
 
  The window lists the people in it with their role, then the invitations still waiting, marked **Invited**. To take an invitation back, choose the bin beside it (**Cancel invitation**).
 
 | Role | Can |
 | --- | --- |
 | **Owner** | Invite admins and members, change roles, remove anyone. The owner cannot leave the project |
-| **Admin** | Invite, change and remove members. Can leave |
+| **Admin** | Invite admins and members, change roles, remove anyone but the owner. Can leave |
 | **Member** | Work and talk in the project. Can leave |
 
 Everyone in a shared project can talk and work: there is no read-only role. [Chat together with other people](/docs/using/shared-chats)
@@ -94,7 +94,7 @@ The reason opens in a window:
 | **Too many copies are waiting to be accepted. Try again later.** | You have too many offers no one has answered yet |
 | **Turn on Sync in Settings on this device, then try again.** | This computer cannot reach your account's encryption key. Switch on [Sync](/docs/account/sync), then try again |
 | **They’re already working on this project.** | That person is already a member |
-| **Your role doesn’t allow this change.** | Only the owner and admins invite, and only the owner changes admins. The owner cannot leave |
+| **Your role doesn’t allow this change.** | Only the owner and admins invite and change roles, and no one changes the owner. The owner cannot leave |
 | **Too many invitations are waiting, or the project is full. Try again later.** | The project has reached its limit of members or open invitations |
 
 When you accept, you may see **You can accept this copy once … opens Æven again.**: the sender's Æven has to be open once more to unlock it for you. **You already have as many app databases as an account can have.** means a transfer would give you one app database too many: remove one, then accept again.

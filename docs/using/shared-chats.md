@@ -9,7 +9,7 @@ Once people accept your invitation to [work together](/docs/using/share-a-projec
 
 ## Chats everyone shares
 
-Every chat started in a shared project is shared with all its members. Chats that were in the workspace before you shared it stay yours, unless you share them when you invite people. [Share the chats already in the project](/docs/using/share-a-project#work-together)
+A new chat in a shared project is shared with all its members, unless you choose **Private chat** when you start it. Chats that were in the workspace before you shared it stay yours, unless you share them when you invite people. [Share the chats already in the project](/docs/using/share-a-project#work-together)
 
 A shared chat works like a group chat:
 
@@ -32,7 +32,7 @@ In a shared chat, commands Æven runs can only read the project's folder.
 
 ## A chat only you see
 
-**New private chat** at the top of the shared workspace's menu starts a chat no one else sees. It still works on the project's files, and files it writes reach every member.
+Starting a new chat in a shared workspace (the **+** next to its name) asks which kind you want: **Shared chat** for everyone in the project, or **Private chat**, which no one else sees. It still works on the project's files, and files it writes reach every member.
 
 Chats that were in the workspace before you shared it stay yours alone.
 

@@ -9,7 +9,7 @@ Cuando las personas aceptan tu invitación para [trabajar juntos](./share-a-proj
 
 ## Chats que comparten todos
 
-Cada chat que se inicia en un proyecto compartido se comparte con todos sus miembros. Los chats que ya estaban en el espacio de trabajo antes de compartirlo siguen siendo tuyos, salvo que los compartas al invitar a las personas. [Compartir los chats que ya hay en el proyecto](./share-a-project.md#work-together)
+Un chat nuevo en un proyecto compartido se comparte con todos sus miembros, salvo que elijas **Chat privado** al iniciarlo. Los chats que ya estaban en el espacio de trabajo antes de compartirlo siguen siendo tuyos, salvo que los compartas al invitar a las personas. [Compartir los chats que ya hay en el proyecto](./share-a-project.md#work-together)
 
 Un chat compartido funciona como un chat de grupo:
 
@@ -32,7 +32,7 @@ En un chat compartido, los comandos que ejecuta Æven solo pueden leer la carpet
 
 ## Un chat que solo ves tú
 
-**Chat privado nuevo**, arriba del todo en el menú del espacio de trabajo compartido, inicia un chat que nadie más ve. Sigue trabajando con los archivos del proyecto, y los archivos que escribe llegan a todos los miembros.
+Al empezar un chat nuevo en un espacio de trabajo compartido (el **+** junto a su nombre), se te pregunta cuál quieres: **Chat compartido**, para todas las personas del proyecto, o **Chat privado**, que nadie más ve. Sigue trabajando con los archivos del proyecto, y los archivos que escribe llegan a todos los miembros.
 
 Los chats que ya estaban en el espacio de trabajo antes de compartirlo siguen siendo solo tuyos.
 
