@@ -28,7 +28,6 @@ Point at a workspace and choose **Options** (⋯) for its menu:
 
 | Choice | What it does |
 | --- | --- |
-| **New private chat** | In a [shared project](/docs/using/shared-chats) only: starts a chat no other member sees |
 | **Rename** | Opens **Rename workspace** to change the name shown in the list. Two workspaces cannot share a name: **A workspace named “…” already exists.** |
 | **Transfer**, **Send a copy**, **Work together** | Give someone the project, a copy of it, or a place in it. [Send, transfer or share a project](/docs/using/share-a-project) |
 | **Link workspace** | Points the workspace at a folder on this computer: one that moved, or the right folder for a workspace that came from another computer |
