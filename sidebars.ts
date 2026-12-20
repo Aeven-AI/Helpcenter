@@ -1,6 +1,6 @@
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs'
 
-// Getting started and Build apps stay open; every other group opens when one of its pages is shown.
+// Getting started stays open; every other group opens when one of its pages is shown.
 const group = (label: string, items: string[]) => ({
   type: 'category' as const,
   label,
@@ -24,20 +24,6 @@ const sidebars: SidebarsConfig = {
         'getting-started/why-aeven',
         'getting-started/install-and-sign-in',
         'getting-started/your-first-task',
-      ],
-    },
-    /* Building apps is what most new readers come for: it stands open, right after the first steps. */
-    {
-      type: 'category',
-      label: 'Build apps',
-      collapsible: false,
-      items: [
-        'apps/build-an-app',
-        'using/web-apps',
-        'apps/phone-apps',
-        'apps/ai-in-apps',
-        'apps/payments',
-        'apps/whatsapp',
       ],
     },
     group('The conversation', [
@@ -73,6 +59,14 @@ const sidebars: SidebarsConfig = {
       'using/slides',
       'using/resumes',
       'using/maps',
+    ]),
+    group('Build apps', [
+      'apps/build-an-app',
+      'using/web-apps',
+      'apps/phone-apps',
+      'apps/ai-in-apps',
+      'apps/payments',
+      'apps/whatsapp',
     ]),
     group('Working together', [
       'using/share-a-project',
