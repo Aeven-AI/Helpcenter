@@ -37,7 +37,7 @@ const config: Config = {
         removeDuplicateHeadings: true,
         title: 'Æven Help center',
         description:
-          'How to use Æven, the AI that works on your computer and in your connected apps and builds websites, web apps and phone apps: getting started, building apps, folders, conversations, approvals, memory, skills, models, bots, connectors and your account.',
+          'How to use Æven, the AI that works on your computer and in your connected apps: getting started, folders, conversations, approvals, memory, skills, models, bots, connectors and your account.',
         logLevel: 'quiet',
       },
     ],
@@ -130,11 +130,6 @@ const config: Config = {
           sidebarId: 'help',
           position: 'left',
           label: 'Guides',
-        },
-        {
-          to: '/docs/apps/build-an-app',
-          position: 'left',
-          label: 'Build apps',
         },
         {
           to: '/docs/tips/everything-aeven-can-do',

@@ -9,12 +9,6 @@ Cada función por separado te ahorra unos minutos. Encadenadas, sustituyen una t
 
 Cada ejemplo es una petición que puedes pegar y adaptar. Las flechas indican qué funciones encadena.
 
-## Una aplicación que lleva parte de tu negocio
-
-> Crea una web de reservas para mi salón con la lista de precios adjunta. Los clientes inician sesión, dicen con sus palabras cuándo quieren venir y pagan al reservar. Envía un recordatorio por WhatsApp a quien no viene desde hace cuatro semanas, y mándame la agenda del día por correo cada mañana a las 8.
-
-**Lista de precios → sitio web → IA → Stripe → WhatsApp → correo.** Æven construye primero la aplicación y después te guía con las cuentas de Stripe y WhatsApp. [Crea una aplicación](../apps/build-an-app.md)
-
 ## Una película a partir del correo de un cliente, compartida con el equipo
 
 > Lee el último correo de Northwind sobre su campaña de primavera. Haz una película Motion de 30 segundos que presente los tres puntos clave, con su logo del adjunto. Luego publica el MP4 en #marketing en Slack y en nuestro grupo de equipo de Telegram con un resumen de dos líneas.
@@ -38,6 +32,12 @@ Cada ejemplo es una petición que puedes pegar y adaptar. Las flechas indican qu
 > Investiga a los cinco mayores competidores de nuestro producto: precios, posicionamiento, últimos lanzamientos. Pon los hallazgos en una hoja de cálculo con fuentes, grafica la comparación de precios y crea una presentación de diez diapositivas. Redacta un correo a Sam con la presentación adjunta.
 
 **Búsqueda web → ayudantes en paralelo → hoja de cálculo y gráfico → diapositivas → borrador de correo.** Para una investigación grande, Æven la reparte entre varios ayudantes que trabajan a la vez; la [lista de tareas](../using/background-jobs.md) los muestra.
+
+## Una aplicación que lleva parte de tu negocio
+
+> Crea una web de reservas para mi salón con la lista de precios adjunta. Los clientes inician sesión, dicen con sus palabras cuándo quieren venir y pagan al reservar. Envía un recordatorio por WhatsApp a quien no viene desde hace cuatro semanas, y mándame la agenda del día por correo cada mañana a las 8.
+
+**Lista de precios → sitio web → IA → Stripe → WhatsApp → correo.** Æven construye primero la aplicación y después te guía con las cuentas de Stripe y WhatsApp. [Crea una aplicación](../apps/build-an-app.md)
 
 ## A través de una web que solo tú puedes abrir
 

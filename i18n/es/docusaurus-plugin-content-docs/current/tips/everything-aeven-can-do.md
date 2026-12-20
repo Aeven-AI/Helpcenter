@@ -9,19 +9,6 @@ description: "Todas las capacidades en un solo lugar: qué hace cada una, cómo 
 
 Donde importa, la fila indica dónde funciona cada capacidad. **Escritorio** es la aplicación en tu computadora; **Web** es [chat.aeven.io](https://chat.aeven.io).
 
-## Crear aplicaciones
-
-| Capacidad | Pídelo así | Dónde |
-| --- | --- | --- |
-| [Sitios web y aplicaciones web](../using/web-apps.md) | "Una web para mi salón con reservas en línea y una agenda que solo yo pueda ver"; publícala en su propia dirección | Escritorio y Web |
-| [Apps para el teléfono](../apps/phone-apps.md) | "Una app para mi teléfono para seguir mis hábitos"; instálala en tu teléfono y lánzala en la App Store y Google Play | Escritorio y Web. iPhone y las tiendas necesitan la aplicación de escritorio |
-| [IA en tu aplicación](../apps/ai-in-apps.md) | "Déjame fotografiar mi comida y calcula las calorías", "muestra al cliente con otro corte de pelo" | Escritorio y Web |
-| [Cobrar](../apps/payments.md) | "Que los clientes paguen al reservar", "añade una suscripción de 15 € al mes", con tu propia cuenta de Stripe | Escritorio y Web |
-| [Recordatorios por WhatsApp](../apps/whatsapp.md) | "Avisa a cada cliente que no viene desde hace cuatro semanas" | Escritorio y Web |
-| [Trabajo a horas fijas](../apps/build-an-app.md#set-times) | "Envíame las reservas de hoy cada mañana a las 8" | Escritorio y Web |
-
-[Crea una aplicación](../apps/build-an-app.md) es el mejor punto de partida.
-
 ## Trabajar en tu computadora
 
 | Capacidad | Pídela así | Dónde |
@@ -84,6 +71,19 @@ Donde importa, la fila indica dónde funciona cada capacidad. **Escritorio** es 
 | [Mapas](../using/maps.md) | "Muéstrame el camino a pie de la estación al museo" dibuja un mapa de Google en la conversación | Escritorio y Web |
 
 **Los clips de video y las películas Motion son distintos.** Un clip es metraje generado: una escena descrita con palabras. Una **película Motion** se dibuja, fotograma a fotograma, a partir de lo que le das —tu texto, tus cifras, tu logo, tus fotos—, así que cada palabra queda bien escrita y cada cifra es exacta. Usa clips para crear ambiente, y Motion para todo lo que tenga que decir algo con precisión: un lanzamiento, un resumen de resultados, una publicación en redes, un tutorial breve.
+
+## Crear aplicaciones
+
+| Capacidad | Pídelo así | Dónde |
+| --- | --- | --- |
+| [Sitios web y aplicaciones web](../using/web-apps.md) | "Una web para mi salón con reservas en línea y una agenda que solo yo pueda ver"; publícala en su propia dirección | Escritorio y Web |
+| [Apps para el teléfono](../apps/phone-apps.md) | "Una app para mi teléfono para seguir mis hábitos"; instálala en tu teléfono y lánzala en la App Store y Google Play | Escritorio y Web. iPhone y las tiendas necesitan la aplicación de escritorio |
+| [IA en tu aplicación](../apps/ai-in-apps.md) | "Déjame fotografiar mi comida y calcula las calorías", "muestra al cliente con otro corte de pelo" | Escritorio y Web |
+| [Cobrar](../apps/payments.md) | "Que los clientes paguen al reservar", "añade una suscripción de 15 € al mes", con tu propia cuenta de Stripe | Escritorio y Web |
+| [Recordatorios por WhatsApp](../apps/whatsapp.md) | "Avisa a cada cliente que no viene desde hace cuatro semanas" | Escritorio y Web |
+| [Trabajo a horas fijas](../apps/build-an-app.md#set-times) | "Envíame las reservas de hoy cada mañana a las 8" | Escritorio y Web |
+
+[Crea una aplicación](../apps/build-an-app.md) es el mejor punto de partida.
 
 ## Lee todo lo que le des
 
