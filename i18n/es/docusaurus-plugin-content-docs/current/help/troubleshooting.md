@@ -44,6 +44,15 @@ Cuando una respuesta no puede terminarse, una tarjeta dice por qué —por ejemp
 
 Su acceso se revocó o caducó. Abre **Ajustes → Conectores**, vuelve a vincular la cuenta y reintenta la tarea. [Conectores](../connections/connected-apps.md).
 
+## Una aplicación que creaste no funciona
+
+Cuéntale a Æven, en la conversación donde la creaste, qué hiciste y qué viste; encuentra la causa y corrige la aplicación. Si el problema es publicar, instalar o los recordatorios, mira antes aquí:
+
+- [Publicar un sitio o una aplicación web](../using/web-apps.md#publish-it)
+- [Instalar o lanzar una app para el teléfono](../apps/phone-apps.md#when-something-stops-you)
+- [La IA de la aplicación dejó de responder](../apps/ai-in-apps.md#who-pays)
+- [Los recordatorios de WhatsApp no llegan](../apps/whatsapp.md#when-reminders-do-not-arrive)
+
 ## Un archivo no apareció donde esperabas
 
 Comprueba la carpeta en el control de carpetas: una tarea escribe en la carpeta que se le dio. La conversación nombra cada archivo que escribe, así que busca el nombre en la conversación.

@@ -67,6 +67,14 @@ It wakes only when mail arrives, so a quiet day costs nothing.
 
 This one needs your browser, so it runs on your computer while Æven is open there.
 
+## Work with an app you built
+
+**Clients who have not been in** — Æven Cloud
+
+> Every Monday at 10, look in my salon app for clients who have not been in for a month and agreed to messages. Draft a personal message for each and send me the list.
+
+Ask for it in the conversation where you built the app. [WhatsApp messages from your app](/docs/apps/whatsapp)
+
 ## Look after your files
 
 **Downloads clean-up** — your computer

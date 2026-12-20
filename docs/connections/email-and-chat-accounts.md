@@ -71,6 +71,8 @@ The card waits — **Waiting for you to enter the code in WhatsApp…** — and 
 
 *Aeven links as a device of your WhatsApp account. Messages and the session stay on this computer.* If WhatsApp cannot run on the device you are using, the page says **WhatsApp is not available on this device.**
 
+To send reminders to all your clients from a business number, let an app do it instead. [WhatsApp messages from your app](/docs/apps/whatsapp)
+
 When Æven reads WhatsApp messages in a conversation, they appear as a chat card — photos, stickers and documents in place, and voice notes you can play.
 
 ## Telegram {#telegram}

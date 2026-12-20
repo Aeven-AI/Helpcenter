@@ -30,7 +30,7 @@ Cuando la barra lateral no puede mostrar un archivo, se abre en su propia app en
 
 Una imagen que Æven muestra en su respuesta aparece donde la pone la respuesta, y no se repite en la lista de archivos de abajo.
 
-Una respuesta que construye un sitio web o una app muestra en cambio una sola tarjeta para él, con **Vista previa** y **Detalles**. [Sitios web y aplicaciones web](./web-apps.md#watch-it-run)
+Una respuesta que construye un sitio web o una app muestra en cambio una sola tarjeta para él, con **Vista previa**, **Código fuente** y **Archivos cambiados**. [Sitios web y aplicaciones web](./web-apps.md#watch-it-run)
 
 ## En la aplicación de escritorio
 

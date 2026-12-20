@@ -33,6 +33,8 @@ Elige **Listo**. **Cancelar** en el primer paso cierra la configuración sin cam
 
 Después de la configuración, **Emulador de dispositivos** muestra **Elegir un dispositivo** con dos listas, **Simuladores de iOS** y **Emuladores de Android**, cada dispositivo con la versión que ejecuta. Mientras busca, el panel dice **Buscando dispositivos…** (**Instalando compatibilidad de dispositivos…** mientras Æven instala lo que necesitan los dispositivos). Los que ya están en marcha aparecen primero, marcados con un punto. Elige uno: un dispositivo apagado se inicia (**Iniciando dispositivo…**), uno en marcha se abre (**Abriendo dispositivo…**) y su pantalla aparece junto a la conversación tras **Conectando video…**. La pestaña toma el nombre del dispositivo.
 
+Una [app para el teléfono](../apps/phone-apps.md) que creas con Æven se abre aquí directamente: elige **Abrir en un simulador** encima de su vista previa.
+
 ## Usarlo
 
 Haz clic para tocar, arrastra para deslizar o desplazarte, y escribe con tu teclado mientras la pantalla tiene el foco. En un emulador de Android, Escape funciona como Atrás.
@@ -67,6 +69,7 @@ Pide una captura de pantalla y llega a la conversación como imagen, lista para 
 
 ## Relacionado
 
+- [Apps para el teléfono](../apps/phone-apps.md)
 - [Herramientas del dispositivo](device-tools.md)
 - [Lo que Æven pregunta antes de actuar](approvals.md)
 - [El cuadro de mensaje y los adjuntos](chat-and-attachments.md)

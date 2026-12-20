@@ -7,6 +7,8 @@ description: Ask Æven for a website or app with bookings, sign-in and a screen 
 
 Æven builds working websites and web apps, not just single pages: a salon site where clients book an appointment, a shop with an order list, a sign-up form, a dashboard. You describe it in a conversation, it runs beside the chat while Æven builds it, and when you are happy you publish it on an address of its own.
 
+Want an app for iPhone and Android instead? [Phone apps](/docs/apps/phone-apps). Not sure which? [Build an app](/docs/apps/build-an-app) compares them.
+
 ## Ask for it
 
 Say what the site does for your visitors and what it does for you. Mention the pages, what people can do on them, and anything you want to keep, such as bookings or orders. A price list or a photo you attach goes straight into the site.
@@ -20,7 +22,7 @@ Before it starts, Æven says in one sentence what it is building the app with. I
 
 The app opens in the [Files panel](/docs/using/files-panel) beside the conversation, working, and it reloads each time Æven changes it. Click through it as a visitor would and say what to change: *"the hero photo full screen, bigger headings, booking button in the top right"*.
 
-Each answer that builds or changes the app ends with a card named after it. **Preview** opens the app beside the conversation, and the conversation's address then opens it there too, so a reload or a copied link comes back to it. **Details** lists the files the answer changed.
+Each answer that builds or changes the app ends with a card named after it. **Preview** opens the app beside the conversation, and the conversation's address then opens it there too, so a reload or a copied link comes back to it. **Source code** shows the code, if you are curious, and **Changed files** lists what the answer changed.
 
 Above the app, **Page path** shows which page you are on (**Homepage** for the first), a list of its other pages, and **Reload page**. On Æven Web, **Open in browser** opens it in a tab of its own.
 
@@ -28,26 +30,28 @@ Above the app, **Page path** shows which page you are on (**Homepage** for the f
 
 Before each answer, Æven keeps the app as it was. In the Files panel's ⋯ menu, **Earlier versions** lists them, with the files each one changed; **Restore this version** puts the whole app back as it was then. Up to 30 versions are kept, on the desktop and on Æven Web.
 
-## Bookings, orders and sign-ups that last
+## Bookings, orders and sign-ups that last {#data}
 
 When the app keeps something — bookings, orders, messages, members — Æven gives it its own database in Æven's cloud. What one visitor saves, you and other visitors see, and a screen such as a booking calendar updates by itself. Æven sets this up; you never see tables or settings.
 
 Ask for the screens you need to run it, not just the ones visitors see: *"an agenda of today's bookings"*, *"a list of new orders"*. Æven protects them so that only you, signed in with your Æven account, can open them.
 
-## How visitors sign in
+## How people sign in {#sign-in}
 
-An app that needs visitors to sign in offers one or both of these:
+An app that needs people to sign in shows a screen in its own design, with one or more of these:
 
-- **A link by email**, on a screen in the app's own design. The visitor types their address, opens the link in their mail, and lands back in the app, signed in.
-- **Continue with Æven**, which opens Æven's own page **Sign in to** followed by the app's name. It reads, for example, *"Zenwax (https://zenwax.aeven.app) will receive your name and email address."*, with **Continue** and **Cancel** below. **Continue** returns the visitor to the app, signed in; **Cancel** returns them without signing in. Someone who has already said yes to the app goes straight back to it next time.
+- **Google, X or Apple.** The button signs them in with the account they already have.
+- **A link by email.** They type their address, open the link in their mail in the same browser, and land back in the app, signed in. In a phone app, the email button opens Æven's own sign-in page instead.
 
-A visitor without an Æven account creates one on the way.
+The first time, Æven's page **Sign in to** followed by the app's name asks for their agreement. It reads, for example, *"Zenwax (https://zenwax.aeven.app) will receive your name and email address."*, with **Continue** and **Cancel** below. Someone who has already said yes goes straight back to the app next time.
+
+Signing in gives people an Æven account if they have none yet. It is free, and they need no plan to use your app.
 
 Æven asks before it runs anything that would delete data from the app's database, such as removing a table: *Run SQL that can delete data in the database of the app …*.
 
 The app can also keep files visitors upload, such as photos: up to 50 MB a file and 2 GB for the whole app.
 
-## Mail, payments and other services
+## Mail, payments and other services {#mail}
 
 The app can send mail of its own, from its own name:
 
@@ -59,24 +63,32 @@ The app can send mail of its own, from its own name:
 
 An app can mail only the person who filled in its form, its signed-in visitors, and you, and each app has a daily limit.
 
-For payments, maps or another outside service, Æven walks you through it: which website to open, which button to press and which key to copy. You paste the key in the conversation; Æven stores it safely, keeps it out of the app's files and does not show it again.
+An app can also [use AI](/docs/apps/ai-in-apps), [take payments through Stripe](/docs/apps/payments) and [send WhatsApp messages](/docs/apps/whatsapp). For maps or another outside service, Æven walks you through it: which website to open, which button to press and which key to copy. You paste the key in the conversation; Æven stores it safely, keeps it out of the app's files and does not show it again.
 
 ## Publish it
 
-With the app open in the Files panel, press **Publish** at the top. **Ready to put your site live?** shows the **Website address** it will get, ending in `.aeven.app`; **Change the name** (the pencil) picks another one, of at least 3 lowercase letters, numbers or hyphens. Press **Publish** to put it live; the address is copied for you.
+With the app open in the Files panel, press **Publish** at the top. **Ready to put your site live?** shows the **Address** it will get, ending in `.aeven.app`. **Change the name** (the pencil) picks another one, of at least 3 lowercase letters, numbers or hyphens. Press **Publish** to put it live, and **Copy link** to send the address to someone.
 
-Once it is live the button reads **Published**. Open it again: it says when you last published, and beside the address are **Change the name**, which renames a live site too, and **Copy link**.
+Visitors see the version you published, and not your later changes until you update. Open **Publish** again at any time:
 
-- **View app** opens the live site. Once the app's files have changed since you published, the button reads **Update app** instead and publishes the changes.
+- **View app** opens the live site. Once the app has changed since you published, the button reads **Update app** instead and publishes the changes.
+- **Change the name** renames a live site too.
 - **Unpublish** takes the site down.
 
-Visitors see the version you published. After you have published once, Æven publishes the changes it makes itself once they work, and tells you; the first publish is always yours.
+The first publish is always yours. After that you can also ask for it in the conversation, such as *"publish the changes"*: Æven asks you to approve it each time.
 
-When publishing does not work, **That didn’t work** gives the reason, such as **That name is taken.** An app made on your computer is published by that computer: from Æven Web you see **Open Æven on … to publish this app.** while it is off.
+When publishing does not work, **That didn’t work** gives the reason:
 
-### Share it privately
+| What you see | What to do |
+| --- | --- |
+| **That name is taken.** | Choose another name |
+| **Open Æven on … to publish this app.** | The app was made on that computer. Turn it on and open Æven there |
+| **This app is too large to publish…**, **A file in this app is too large to publish…** or **This app has too many files to publish…** | Ask Æven to make the photos and videos smaller, or to remove what is not used |
+| **This app’s files hold a secret key that everyone could read…** | Ask Æven to move the key to the server, then publish again |
 
-To show a page only to certain people instead of everyone, press the **Share** button beside **Publish**. Type an **Email address** and choose **Invite**: only the people you invite, signed in with their Æven account, can open the page. Someone without an account yet shows as **Invited, no Æven account yet**. **Remove** takes someone off the list, and **Copy link** copies the page's address to send them.
+### Share a copy {#share}
+
+**Share**, beside **Publish**, makes a link to a copy of the app as it is now, without giving the app its public address: handy for asking one person what they think. Anyone with the link can open it. **Create link** makes and copies it; creating it again updates the same link. **Manage** lists all your links, where you can delete one. [Share a response](/docs/using/share-a-response#manage-your-links)
 
 ### Download the source
 
@@ -96,6 +108,8 @@ An app made on your computer opens on your other devices and on Æven Web too, a
 
 ## Related
 
+- [Build an app](/docs/apps/build-an-app)
+- [Phone apps](/docs/apps/phone-apps)
 - [The Files panel](/docs/using/files-panel)
 - [Send, transfer or share a project](/docs/using/share-a-project)
 - [Files Æven created or edited](/docs/using/produced-files)

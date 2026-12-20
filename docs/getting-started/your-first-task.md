@@ -15,6 +15,12 @@ Once a folder is chosen, type what you want and press Enter. You do not need spe
 
 > Find every invoice in the last quarter and put the totals in a table.
 
+Or build something new:
+
+> Make a calorie tracker for my phone that reads the calories from a photo of my meal.
+
+[Build an app](/docs/apps/build-an-app) shows what is possible.
+
 ## Watch what it does
 
 Æven works step by step and shows the steps in the conversation, under a line that reads **Ævening…** while it works. Each step names the file it reads, the command it runs, or the page it opens; click one to see the detail. [Follow what Æven does](/docs/using/follow-the-work)
@@ -33,6 +39,7 @@ Say so in plain words — "shorter", "that is the wrong folder", "use the second
 
 ## Next
 
+- [Build an app](/docs/apps/build-an-app)
 - [Where your work lands](/docs/using/where-your-work-lands)
 - [The message box and attachments](/docs/using/chat-and-attachments)
 - [What Æven remembers](/docs/using/memory)

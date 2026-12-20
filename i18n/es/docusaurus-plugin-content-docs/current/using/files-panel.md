@@ -62,7 +62,7 @@ Un archivo se abre en lugar del árbol, o a su lado cuando la barra es lo bastan
 | Páginas web (HTML) | Como la página en funcionamiento, o como su código fuente |
 | Películas Motion | Como el vídeo de la película, en el reproductor de vídeo. [Películas Motion](./motion-films.md) |
 
-Una página web tiene un campo de ruta en lugar de la ruta de la carpeta: escribe otra página del mismo sitio y pulsa Intro para ir a ella, o sigue los propios enlaces de la página. **Mostrar el código fuente** y **Mostrar la página renderizada** alternan entre el código y la página. Un sitio o una aplicación que Æven construyó tiene **Publicar** arriba, para ponerlo en línea en una dirección propia, y **Compartir** al lado, para crear un enlace que cualquiera puede abrir para usar una copia de la aplicación. Encima de la página, **Ruta de la página** enumera las páginas del sitio, con **Recargar página**; en Æven Web, **Abrir en el navegador** abre la página en una pestaña propia. [Sitios web y aplicaciones web](./web-apps.md#publish-it)
+Una página web tiene un campo de ruta en lugar de la ruta de la carpeta: escribe otra página del mismo sitio y pulsa Intro para ir a ella, o sigue los propios enlaces de la página. **Mostrar el código fuente** y **Mostrar la página renderizada** alternan entre el código y la página. Un sitio o una aplicación que Æven construyó tiene **Publicar** arriba, para ponerlo en línea en una dirección propia, y **Compartir** al lado, para crear un enlace que cualquiera puede abrir para usar una copia de la aplicación. Una app para el teléfono se muestra en un teléfono, con **Instalar** y **Lanza tu aplicación** en lugar de **Publicar**. [Apps para el teléfono](../apps/phone-apps.md) Encima de la página, **Ruta de la página** enumera las páginas del sitio, con **Recargar página**; en Æven Web, **Abrir en el navegador** abre la página en una pestaña propia. [Sitios web y aplicaciones web](./web-apps.md#publish-it)
 
 Cualquier otro archivo también tiene **Compartir** en su barra, antes de **Abrir con…**. **Compartir archivo** funciona como compartir una respuesta: **Crear enlace** crea un enlace que cualquiera puede abrir para ver y descargar una copia del archivo, y lo copia: un vídeo se reproduce en el reproductor de Æven, una imagen se abre a pantalla completa, un archivo Markdown se lee como una respuesta, y un documento como un PDF o un archivo de Word muestra su imagen con **Abrir** y **Descargar**; crearlo de nuevo actualiza el mismo enlace con el archivo tal como está ahora. Donde se publique el enlace, su vista previa muestra una imagen del archivo. **Gestionar** enumera todos los enlaces que creaste. [Compartir una respuesta](./share-a-response.md)
 
@@ -129,5 +129,6 @@ Un archivo de tu carpeta de Æven, como una aplicación o una página que Æven 
 
 - [La barra lateral derecha](./right-sidebar.md)
 - [Sitios web y aplicaciones web](./web-apps.md)
+- [Apps para el teléfono](../apps/phone-apps.md)
 - [Dónde queda tu trabajo](./where-your-work-lands.md)
 - [Elegir una carpeta](./choose-a-folder.md)

@@ -15,6 +15,12 @@ Con una carpeta elegida, escribe lo que quieres y presiona Intro. No necesitas u
 
 > Encuentra todas las facturas del último trimestre y pon los totales en una tabla.
 
+O crea algo nuevo:
+
+> Haz un contador de calorías para mi teléfono que lea las calorías de la foto de mi comida.
+
+[Crea una aplicación](../apps/build-an-app.md) muestra lo que es posible.
+
 ## Observa lo que hace
 
 Æven trabaja paso a paso y muestra los pasos en la conversación, bajo una línea que dice **Ævening...** mientras trabaja. Cada paso nombra el archivo que lee, el comando que ejecuta o la página que abre; haz clic en uno para ver el detalle. [Sigue lo que hace Æven](../using/follow-the-work.md)
@@ -33,6 +39,7 @@ Dilo con palabras sencillas —"más corto", "esa no es la carpeta", "usa el seg
 
 ## Siguiente
 
+- [Crea una aplicación](../apps/build-an-app.md)
 - [Dónde queda tu trabajo](../using/where-your-work-lands.md)
 - [El cuadro de mensaje y los adjuntos](../using/chat-and-attachments.md)
 - [Qué recuerda Æven](../using/memory.md)

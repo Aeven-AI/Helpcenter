@@ -71,6 +71,8 @@ Gmail、Outlook、Hotmail、iCloud、Yahoo、Fastmail、GMX 和 web.de 的服务
 
 *Aeven 作为您 WhatsApp 账户的关联设备。消息和会话仅保存在此电脑上。* 如果你用的设备上跑不了 WhatsApp，页面会显示 **此设备不支持 WhatsApp。**
 
+想用商家号码给所有客人发提醒，请让应用来做。[从应用发送 WhatsApp 消息](../apps/whatsapp.md)
+
 Æven 在对话里读取 WhatsApp 消息时，会显示成一张聊天卡片——照片、贴纸和文件就地显示，语音消息可以直接播放。
 
 ## Telegram {#telegram}

@@ -108,6 +108,8 @@ This is also the route to a service with no connector of its own, as long as tha
 | Email | Read, search, organise and send the mail in the accounts you add |
 | Custom MCP | Whatever that server's tools do |
 
+These connectors let Æven work in your accounts. To let an app you built take payments or send WhatsApp messages to your clients, see [Take payments in your app](/docs/apps/payments) and [WhatsApp messages from your app](/docs/apps/whatsapp).
+
 Connected accounts are also what [bots](/docs/automation/automations) use, and some can wake one: new mail in an email account, a calendar event in Google Calendar (your main calendar only), Outlook Calendar or Microsoft 365, or activity on GitHub. [What wakes a bot](/docs/automation/what-wakes-a-bot)
 
 ## What asks before it acts

@@ -30,7 +30,7 @@ When the sidebar cannot show a file, it opens in its own app on your computer if
 
 A picture Æven shows in its answer appears where the answer puts it, and is not repeated in the list of files below.
 
-An answer that builds a website or app shows one card for it instead, with **Preview** and **Details**. [Websites and web apps](/docs/using/web-apps#watch-it-run)
+An answer that builds a website or app shows one card for it instead, with **Preview**, **Source code** and **Changed files**. [Websites and web apps](/docs/using/web-apps#watch-it-run)
 
 ## In the desktop app
 

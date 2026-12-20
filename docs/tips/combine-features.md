@@ -9,6 +9,12 @@ Each feature on its own saves a few minutes. Chained together they replace an af
 
 Every example below is a request you can paste and adapt. The arrows show which features it strings together.
 
+## An app that runs part of your business
+
+> Build a booking site for my salon from the attached price list. Clients sign in, say when they want to come in their own words, and pay when they book. Send everyone who has not been in for four weeks a WhatsApp reminder, and mail me the day's agenda every morning at 8.
+
+**Price list → website → AI → Stripe → WhatsApp → mail.** Æven builds the app first and walks you through the Stripe and WhatsApp accounts after that. [Build an app](/docs/apps/build-an-app)
+
 ## A film from a client's email, shared with the team
 
 > Read the latest email from Northwind about their spring campaign. Make a 30-second Motion film that presents the three key points, with their logo from the attachment. Then post the MP4 to #marketing in Slack and to our Telegram team group with a two-line summary.

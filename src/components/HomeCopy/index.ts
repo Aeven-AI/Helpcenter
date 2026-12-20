@@ -14,6 +14,15 @@ export interface HomeSection {
   links: HomeLink[]
 }
 
+/** The panel above the sections: building apps, the first thing the page offers. */
+export interface HomeFeature {
+  title: string
+  blurb: string
+  action: string
+  to: string
+  links: HomeLink[]
+}
+
 export interface HomeCopy {
   pageTitle: string
   pageDescription: string
@@ -22,6 +31,7 @@ export interface HomeCopy {
   searchLabel: string
   closingLead: string
   closingLink: string
+  feature: HomeFeature
   sections: HomeSection[]
 }
 
@@ -60,13 +70,32 @@ const SECTIONS: {to: string; links: string[]}[] = [
   },
 ]
 
+const FEATURE = {
+  to: '/docs/apps/build-an-app',
+  links: [
+    '/docs/using/web-apps',
+    '/docs/apps/phone-apps',
+    '/docs/apps/ai-in-apps',
+    '/docs/apps/payments',
+    '/docs/apps/whatsapp',
+  ],
+}
+
 /** Pairs the shared targets with one locale's labels. */
 function build(
-  copy: Omit<HomeCopy, 'sections'>,
+  copy: Omit<HomeCopy, 'sections' | 'feature'>,
+  feature: {title: string; blurb: string; action: string; labels: string[]},
   sections: {title: string; blurb: string; labels: string[]}[],
 ): HomeCopy {
   return {
     ...copy,
+    feature: {
+      title: feature.title,
+      blurb: feature.blurb,
+      action: feature.action,
+      to: FEATURE.to,
+      links: feature.labels.map((label, position) => ({label, to: FEATURE.links[position]})),
+    },
     sections: sections.map((section, index) => ({
       title: section.title,
       blurb: section.blurb,
@@ -82,13 +111,26 @@ const en = build(
   {
     pageTitle: 'Help center',
     pageDescription:
-      'How to use Æven: your first task, folders, the sidebar, approvals, memory, skills, models, bots, connectors, and account settings.',
+      'How to use Æven: your first task, building websites and phone apps, folders, the sidebar, approvals, memory, skills, models, bots, connectors, and account settings.',
     heroTitle: 'What do you want to get done?',
     heroTagline:
       'Guides for using Æven, written for people who would rather not read about software.',
     searchLabel: 'Search the help center',
     closingLead: 'Can’t find what you were looking for? ',
     closingLink: 'Tell us what went wrong',
+  },
+  {
+    title: 'Build an app by describing it',
+    blurb:
+      'A booking site for your salon, or a calorie tracker that reads a photo of your meal. Put it on the web, on your phone, or in the app stores.',
+    action: 'Build an app',
+    labels: [
+      'Websites and web apps',
+      'iPhone and Android apps',
+      'AI that reads photos',
+      'Payments with Stripe',
+      'WhatsApp messages',
+    ],
   },
   [
     {
@@ -128,12 +170,18 @@ const cn = build(
   {
     pageTitle: '帮助中心',
     pageDescription:
-      '如何使用 Æven：第一个任务、文件夹、侧边栏、审批、记忆、技能、模型、机器人、连接和账户设置。',
+      '如何使用 Æven：第一个任务、制作网站和手机应用、文件夹、侧边栏、审批、记忆、技能、模型、机器人、连接和账户设置。',
     heroTitle: '你想完成什么？',
     heroTagline: '写给不想研究软件说明的人的 Æven 使用指南。',
     searchLabel: '搜索帮助中心',
     closingLead: '没有找到你要的内容？',
     closingLink: '告诉我们哪里出了问题',
+  },
+  {
+    title: '描述一下，就能做出应用',
+    blurb: '给美发店做一个预约网站，或者一个看照片就能算热量的饮食记录。放到网上、装到手机上，或上架应用商店。',
+    action: '做一个应用',
+    labels: ['网站与网页应用', 'iPhone 和 Android 应用', '能看懂照片的 AI', '用 Stripe 收款', 'WhatsApp 消息'],
   },
   [
     {
@@ -173,12 +221,25 @@ const es = build(
   {
     pageTitle: 'Centro de ayuda',
     pageDescription:
-      'Cómo usar Æven: tu primera tarea, carpetas, la barra lateral, aprobaciones, memoria, skills, modelos, bots, conectores y ajustes de cuenta.',
+      'Cómo usar Æven: tu primera tarea, crear sitios web y apps para el teléfono, carpetas, la barra lateral, aprobaciones, memoria, skills, modelos, bots, conectores y ajustes de cuenta.',
     heroTitle: '¿Qué quieres conseguir?',
     heroTagline: 'Guías para usar Æven, escritas para quien prefiere no leer sobre software.',
     searchLabel: 'Buscar en el centro de ayuda',
     closingLead: '¿No encuentras lo que buscabas? ',
     closingLink: 'Cuéntanos qué ha fallado',
+  },
+  {
+    title: 'Crea una aplicación con solo describirla',
+    blurb:
+      'Una web de reservas para tu salón, o un contador de calorías que lee la foto de tu comida. Ponla en la web, en tu teléfono o en las tiendas de aplicaciones.',
+    action: 'Crea una aplicación',
+    labels: [
+      'Sitios web y aplicaciones web',
+      'Apps para iPhone y Android',
+      'IA que lee fotos',
+      'Pagos con Stripe',
+      'Mensajes de WhatsApp',
+    ],
   },
   [
     {

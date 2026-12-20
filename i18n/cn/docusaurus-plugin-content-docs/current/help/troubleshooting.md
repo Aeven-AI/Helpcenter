@@ -44,6 +44,15 @@ description: Æven 起不来、不回答、断开连接，或者在一个任务�
 
 它的访问权被撤销或者过期了。打开 **设置 → 连接器**，重新关联那个账号，然后重试这个任务。[连接器](../connections/connected-apps.md)。
 
+## 你做的应用出了问题
+
+在你做这个应用的对话里告诉 Æven 你做了什么、看到了什么；它会找出原因并修好应用。如果是发布、安装或提醒的问题，先看这里：
+
+- [发布网站或网页应用](../using/web-apps.md#publish-it)
+- [安装或上架手机应用](../apps/phone-apps.md#when-something-stops-you)
+- [应用里的 AI 不再回答](../apps/ai-in-apps.md#who-pays)
+- [WhatsApp 提醒没有送达](../apps/whatsapp.md#when-reminders-do-not-arrive)
+
 ## 一个文件没出现在你等它的地方
 
 看看文件夹控件里的那个文件夹——任务会写进给它的那个文件夹。那段对话会列出它写下的每一个文件，所以在对话里搜那个名字。

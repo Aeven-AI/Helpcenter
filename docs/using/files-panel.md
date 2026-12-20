@@ -62,7 +62,7 @@ A file opens in place of the tree, or beside it when the sidebar is wide enough.
 | Web pages (HTML) | As the running page, or as its source |
 | Motion films | As the film's video, in the video player. [Motion films](/docs/using/motion-films) |
 
-A web page has a path field instead of the folder path: type another page of the same site and press Enter to go there, or follow the page's own links. **Show the source** and **Show the rendered page** switch between the code and the page. A site or app Æven built has **Publish** at the top, to put it live on an address of its own, and **Share** beside it, to create a link anyone can open to use a copy of the app. Above the page, **Page path** lists the site's pages, with **Reload page**; on Æven Web, **Open in browser** opens the page in a tab of its own. [Websites and web apps](/docs/using/web-apps#publish-it)
+A web page has a path field instead of the folder path: type another page of the same site and press Enter to go there, or follow the page's own links. **Show the source** and **Show the rendered page** switch between the code and the page. A site or app Æven built has **Publish** at the top, to put it live on an address of its own, and **Share** beside it, to create a link anyone can open to use a copy of the app. A phone app shows in a phone, with **Install** and **Launch your app** in place of **Publish**. [Phone apps](/docs/apps/phone-apps) Above the page, **Page path** lists the site's pages, with **Reload page**; on Æven Web, **Open in browser** opens the page in a tab of its own. [Websites and web apps](/docs/using/web-apps#publish-it)
 
 Every other file has **Share** in its bar too, before **Open with…**. **Share file** works like sharing a reply: **Create link** makes a link anyone can open to view and download a copy of the file, and copies it: a video plays in Æven's player, a picture opens full screen, a Markdown file reads like a reply, and a document such as a PDF or a Word file shows its picture with **Open** and **Download**; creating it again updates the same link with the file as it is now. Where the link is posted, its preview shows a picture of the file. **Manage** lists every link you created. [Share a response](/docs/using/share-a-response)
 
@@ -129,5 +129,6 @@ A file in your Æven folder, such as an app or page Æven made there, can be edi
 
 - [The right sidebar](/docs/using/right-sidebar)
 - [Websites and web apps](/docs/using/web-apps)
+- [Phone apps](/docs/apps/phone-apps)
 - [Where your work lands](/docs/using/where-your-work-lands)
 - [Choose a folder](/docs/using/choose-a-folder)

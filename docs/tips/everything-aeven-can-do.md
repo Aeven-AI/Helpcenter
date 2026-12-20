@@ -9,6 +9,19 @@ description: Every capability in one place — what it does, how to ask for it, 
 
 Where it matters, a row says where a capability works. **Desktop** is the app on your computer; **Web** is [chat.aeven.io](https://chat.aeven.io).
 
+## Build apps
+
+| Capability | Ask for it like this | Where |
+| --- | --- | --- |
+| [Websites and web apps](/docs/using/web-apps) | "A site for my salon with online booking and an agenda only I can see"; publish it on its own address | Desktop and Web |
+| [Phone apps](/docs/apps/phone-apps) | "An app for my phone to track my habits"; install it on your phone and launch it in the App Store and Google Play | Desktop and Web. iPhone and store builds need the desktop app |
+| [AI in your app](/docs/apps/ai-in-apps) | "Let me photograph my meal and estimate the calories", "show the client with another haircut" | Desktop and Web |
+| [Payments](/docs/apps/payments) | "Let clients pay when they book", "add a membership of €15 a month", through your own Stripe account | Desktop and Web |
+| [WhatsApp reminders](/docs/apps/whatsapp) | "Remind every client who has not been in for four weeks" | Desktop and Web |
+| [Work at set times](/docs/apps/build-an-app#set-times) | "Mail me today's bookings every morning at 8" | Desktop and Web |
+
+[Build an app](/docs/apps/build-an-app) is the place to start.
+
 ## Work on your computer
 
 | Capability | Ask for it like this | Where |
@@ -68,7 +81,6 @@ Where it matters, a row says where a capability works. **Desktop** is the app on
 | [Sketch to artwork](/docs/using/images-and-video#sketch) | Draw on a blank sheet in **Inspiration** and Æven turns the drawing into a finished picture | Desktop and Web |
 | [Video clips](/docs/using/images-and-video#video) | "A five-second clip of waves at sunset, slow pan to the right" | Desktop and Web |
 | [Motion films](/docs/using/motion-films) | "Make a 30-second animated explainer of these three numbers, with our logo"; download it as MP4, with earlier versions kept | Desktop and Web |
-| [Websites and web apps](/docs/using/web-apps) | "A site for my salon with online booking and an agenda only I can see"; publish it on its own address, or share it with people you invite | Desktop and Web |
 | [Maps](/docs/using/maps) | "Show the walk from the station to the museum" draws a Google map in the conversation | Desktop and Web |
 
 **Video clips and Motion films are different.** A clip is generated footage: a scene described in words. A **Motion film** is drawn, frame by frame, from what you give it — your text, your numbers, your logo, your photos — so every word is spelled right and every figure is exact. Use clips for atmosphere, Motion for anything that has to say something precisely: a product launch, a results summary, a social post, a short tutorial.

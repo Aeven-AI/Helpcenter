@@ -108,6 +108,8 @@ Shopify 店铺按地址列在 Shopify 页面上。
 | 电子邮件 | 读取、搜索、整理和发送你添加的账户里的邮件 |
 | 自定义 MCP | 该服务器的工具能做的任何事 |
 
+这些连接器让 Æven 在你的账户里工作。想让你做的应用收款或给客人发 WhatsApp 消息，请看[在应用里收款](../apps/payments.md)和[从应用发送 WhatsApp 消息](../apps/whatsapp.md)。
+
 已连接的账户也是 [机器人](../automation/automations.md) 使用的账户，其中一些还能唤醒机器人：邮箱账户里的新邮件、Google Calendar（仅限你的主日历）、Outlook Calendar 或 Microsoft 365 里的日历事件，或者 GitHub 上的动态。[什么会唤醒机器人](../automation/what-wakes-a-bot.md)
 
 ## 什么会先问你

@@ -44,6 +44,15 @@ When an answer cannot finish, a card says why — for example **This model isn't
 
 Its access was revoked or expired. Open **Settings → Connectors**, link the account again, and retry the task. [Connectors](/docs/connections/connected-apps).
 
+## An app you built does not work
+
+Tell Æven in the conversation where you built it what you did and what you saw; it finds the cause and fixes the app. For a problem with publishing, installing or reminders, look here first:
+
+- [Publishing a website or web app](/docs/using/web-apps#publish-it)
+- [Installing or launching a phone app](/docs/apps/phone-apps#when-something-stops-you)
+- [The AI in the app stopped answering](/docs/apps/ai-in-apps#who-pays)
+- [WhatsApp reminders do not arrive](/docs/apps/whatsapp#when-reminders-do-not-arrive)
+
 ## A file did not appear where you expected
 
 Check the folder in the folder control — a task writes into the folder it was given. The conversation names every file it writes, so search the conversation for the name.

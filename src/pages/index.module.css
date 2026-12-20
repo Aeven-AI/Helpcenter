@@ -106,6 +106,84 @@
   max-width: none !important;
 }
 
+/* Building apps, ahead of every other section: one surface across the full width, its words
+   and action on the left and its guides on the right. Hovers change ink only. */
+.feature {
+  max-width: 1080px;
+  margin: 0 auto 16px;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 48px;
+  align-items: center;
+  background: var(--aeven-surface);
+  border-radius: var(--aeven-radius-surface);
+  padding: 40px;
+}
+
+.featureTitle {
+  font: var(--aeven-font-h2);
+  letter-spacing: -0.02em;
+  color: var(--aeven-ink);
+  margin: 0 0 12px;
+}
+
+.featureBlurb {
+  font: var(--aeven-font-body);
+  color: var(--aeven-ink-muted);
+  margin: 0 0 24px;
+  max-width: 32rem;
+}
+
+.featureAction,
+.featureAction:hover {
+  display: inline-flex;
+  align-items: center;
+  height: var(--aeven-control-size);
+  padding: 0 20px;
+  border-radius: var(--aeven-radius-control);
+  background: var(--aeven-ink);
+  color: var(--aeven-surface);
+  font: var(--aeven-font-small-strong);
+  text-decoration: none;
+}
+
+.featureLinks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.featureLinks li {
+  margin: 0;
+}
+
+.featureLinks a {
+  display: block;
+  padding: 8px 0;
+  font: var(--aeven-font-body);
+  color: var(--aeven-ink-muted);
+  text-decoration: none;
+  transition: color var(--aeven-duration-fast) var(--aeven-ease);
+}
+
+.featureLinks a:hover {
+  color: var(--aeven-ink);
+}
+
+@media (max-width: 768px) {
+  .feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  .feature {
+    padding: 24px 16px;
+  }
+}
+
 .sections {
   max-width: 1080px;
   margin: 0 auto;

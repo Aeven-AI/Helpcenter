@@ -22,5 +22,9 @@
   "item.label.Tips and tricks": {
     "message": "Trucos y consejos",
     "description": "Navbar item with label Tips and tricks"
+  },
+  "item.label.Build apps": {
+    "message": "Crear aplicaciones",
+    "description": "Navbar item with label Build apps"
   }
 }

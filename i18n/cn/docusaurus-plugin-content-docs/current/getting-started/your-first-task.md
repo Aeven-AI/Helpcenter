@@ -15,6 +15,12 @@ description: 让 Æven 做一件真实的事，看它怎么做，并知道它什
 
 > 找出上一季度的每一张发票，把合计放进一张表格。
 
+或者做点新东西：
+
+> 给我的手机做一个卡路里记录应用，能从饭菜照片读出热量。
+
+[做一个应用](../apps/build-an-app.md) 介绍了都能做些什么。
+
 ## 看它在做什么
 
 Æven 一步一步地做，并把每一步显示在对话里，工作时上方会有一行 **深度求索中...**。每一步都会说明它读的文件、运行的命令，或者它打开的网页；点开一步就能看到细节。[跟上 Æven 在做什么](../using/follow-the-work.md)
@@ -33,6 +39,7 @@ description: 让 Æven 做一件真实的事，看它怎么做，并知道它什
 
 ## 接下来
 
+- [做一个应用](../apps/build-an-app.md)
 - [你的成果落在哪里](../using/where-your-work-lands.md)
 - [输入框与附件](../using/chat-and-attachments.md)
 - [Æven 会记住什么](../using/memory.md)
