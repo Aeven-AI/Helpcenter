@@ -108,6 +108,8 @@ Esta es también la vía para un servicio sin conector propio, siempre que ese s
 | Correo electrónico | Leer, buscar, organizar y enviar el correo de las cuentas que añades |
 | MCP personalizado | Lo que hagan las herramientas de ese servidor |
 
+Estos conectores permiten a Æven trabajar en tus cuentas. Para que una aplicación que creaste cobre o envíe mensajes de WhatsApp a tus clientes, consulta [Cobrar en tu aplicación](../apps/payments.md) y [Mensajes de WhatsApp desde tu aplicación](../apps/whatsapp.md).
+
 Las cuentas conectadas son también las que usan los [bots](../automation/automations.md), y algunas pueden activar uno: correo nuevo en una cuenta de correo, un evento en Google Calendar (solo tu calendario principal), Outlook Calendar o Microsoft 365, o actividad en GitHub. [Qué activa un bot](../automation/what-wakes-a-bot.md)
 
 ## Qué pregunta antes de actuar

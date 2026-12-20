@@ -67,6 +67,14 @@ Solo se activa cuando llega correo, así que un día tranquilo no cuesta nada.
 
 Este necesita tu navegador, así que se ejecuta en tu computadora mientras Æven está abierto allí.
 
+## Trabaja con una aplicación que creaste
+
+**Clientes que no han venido** — Æven Cloud
+
+> Cada lunes a las 10, busca en la aplicación de mi salón los clientes que no han venido en un mes y que aceptaron recibir mensajes. Redacta un mensaje personal para cada uno y envíame la lista.
+
+Pídelo en la conversación donde creaste la aplicación. [Mensajes de WhatsApp desde tu aplicación](../apps/whatsapp.md)
+
 ## Cuida tus archivos
 
 **Limpieza de Descargas** — tu computadora

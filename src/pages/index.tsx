@@ -76,6 +76,23 @@ export default function Home(): ReactNode {
           </div>
         </section>
 
+        <section className={styles.feature}>
+          <div className={styles.featureText}>
+            <h2 className={styles.featureTitle}>{copy.feature.title}</h2>
+            <p className={styles.featureBlurb}>{copy.feature.blurb}</p>
+            <Link className={styles.featureAction} to={`${prefix}${copy.feature.to}`}>
+              {copy.feature.action}
+            </Link>
+          </div>
+          <ul className={styles.featureLinks}>
+            {copy.feature.links.map((link) => (
+              <li key={link.to}>
+                <Link to={`${prefix}${link.to}`}>{link.label}</Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+
         <section className={styles.sections}>
           {copy.sections.map((section) => (
             <article key={section.title} className={styles.card}>

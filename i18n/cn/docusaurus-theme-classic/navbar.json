@@ -22,5 +22,9 @@
   "item.label.Tips and tricks": {
     "message": "技巧与窍门",
     "description": "Navbar item with label Tips and tricks"
+  },
+  "item.label.Build apps": {
+    "message": "做应用",
+    "description": "Navbar item with label Build apps"
   }
 }

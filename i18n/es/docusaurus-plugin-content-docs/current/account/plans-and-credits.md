@@ -66,6 +66,10 @@ El uso se mide: una solicitud gasta de tu asignación en proporción al modelo q
 
 Cuando se ha usado el 80 % de la asignación de un periodo, la página lo dice (*Has usado el 80 % de la asignación de este período*) y señala las dos salidas: **Cambia a un plan con más asignación mensual o añade créditos para seguir.**
 
+## Aplicaciones que creaste {#apps}
+
+Cuando la gente usa la IA de una aplicación que creaste, se paga con tu plan y tus créditos, dentro de unos límites diarios que puedes cambiar. [Quién paga la IA de tu aplicación](../apps/ai-in-apps.md#who-pays)
+
 ## Uso
 
 **Uso** cubre el periodo actual, con sus fechas:

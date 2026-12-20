@@ -62,5 +62,9 @@
   "sidebar.help.category.Working together": {
     "message": "协作",
     "description": "The label for category 'Working together' in sidebar 'help'"
+  },
+  "sidebar.help.category.Build apps": {
+    "message": "做应用",
+    "description": "The label for category 'Build apps' in sidebar 'help'"
   }
 }

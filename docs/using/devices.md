@@ -33,6 +33,8 @@ Choose **Done**. **Cancel** on the first step closes the setup without changing 
 
 After setup, **Device Emulator** shows **Choose a device** with two lists, **iOS Simulators** and **Android Emulators**, each device with the version it runs. While it looks, the panel reads **Finding devices…** (**Installing device support…** while Æven installs what the devices need). Devices already running come first, marked with a dot. Pick one: a device that is off starts (**Starting device…**), one already running opens (**Opening device…**), and its screen appears beside the conversation after **Connecting video…**. The tab takes the device's name.
 
+A [phone app](/docs/apps/phone-apps) you build with Æven opens here directly: choose **Open on a simulator** above its preview.
+
 ## Using it
 
 Click to tap, drag to swipe or scroll, and type with your keyboard while the screen has focus. On an Android Emulator, Escape works as Back.
@@ -67,6 +69,7 @@ Ask for a screenshot and it arrives in the conversation as an image, ready to at
 
 ## Related
 
+- [Phone apps](/docs/apps/phone-apps)
 - [Device tools](/docs/using/device-tools)
 - [What Æven asks first](/docs/using/approvals)
 - [The message box and attachments](/docs/using/chat-and-attachments)

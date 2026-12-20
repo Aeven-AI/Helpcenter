@@ -66,6 +66,10 @@ Usage is metered: a request spends from your allowance in proportion to the mode
 
 When 80% of a period's allowance is used, the page says so (*You’ve used 80% of this period’s allowance*) and points at both ways forward: **Upgrade for a bigger monthly allowance, or add credits to keep going.**
 
+## Apps you built {#apps}
+
+When people use the AI in an app you built, it is paid from your plan and credits, within daily limits you can change. [Who pays for AI in your app](/docs/apps/ai-in-apps#who-pays)
+
 ## Usage
 
 **Usage** covers the current period, with its dates:

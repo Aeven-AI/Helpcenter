@@ -62,5 +62,9 @@
   "sidebar.help.category.Working together": {
     "message": "Trabajar con otros",
     "description": "The label for category 'Working together' in sidebar 'help'"
+  },
+  "sidebar.help.category.Build apps": {
+    "message": "Crear aplicaciones",
+    "description": "The label for category 'Build apps' in sidebar 'help'"
   }
 }

@@ -9,6 +9,12 @@ Cada función por separado te ahorra unos minutos. Encadenadas, sustituyen una t
 
 Cada ejemplo es una petición que puedes pegar y adaptar. Las flechas indican qué funciones encadena.
 
+## Una aplicación que lleva parte de tu negocio
+
+> Crea una web de reservas para mi salón con la lista de precios adjunta. Los clientes inician sesión, dicen con sus palabras cuándo quieren venir y pagan al reservar. Envía un recordatorio por WhatsApp a quien no viene desde hace cuatro semanas, y mándame la agenda del día por correo cada mañana a las 8.
+
+**Lista de precios → sitio web → IA → Stripe → WhatsApp → correo.** Æven construye primero la aplicación y después te guía con las cuentas de Stripe y WhatsApp. [Crea una aplicación](../apps/build-an-app.md)
+
 ## Una película a partir del correo de un cliente, compartida con el equipo
 
 > Lee el último correo de Northwind sobre su campaña de primavera. Haz una película Motion de 30 segundos que presente los tres puntos clave, con su logo del adjunto. Luego publica el MP4 en #marketing en Slack y en nuestro grupo de equipo de Telegram con un resumen de dos líneas.

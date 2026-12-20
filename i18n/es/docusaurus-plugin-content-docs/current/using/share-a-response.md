@@ -30,7 +30,7 @@ La página tiene un botón hacia Æven: **Prueba Æven** para quien no tiene cue
 
 Cuando un turno tiene varios pasos, el enlace lleva la respuesta final, el mismo texto que toma **Copiar**.
 
-## Gestionar tus enlaces
+## Gestionar tus enlaces {#manage-your-links}
 
 Elige **Gestionar** en el diálogo de compartir. **Enlaces creados** muestra cada enlace que creó tu cuenta, del más reciente al más antiguo; desplázate para cargar los anteriores. Antes de tu primer enlace dice **Todavía no has creado ningún enlace.**
 

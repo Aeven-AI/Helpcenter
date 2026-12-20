@@ -28,6 +28,7 @@ const groups: Group[] = [
     links: [
       {label: 'Start here', to: '/docs/'},
       {label: 'Your first task', to: '/docs/getting-started/your-first-task'},
+      {label: 'Build an app', to: '/docs/apps/build-an-app'},
       {label: 'GitHub', href: 'https://github.com/Aeven-AI/Aeven'},
     ],
   },

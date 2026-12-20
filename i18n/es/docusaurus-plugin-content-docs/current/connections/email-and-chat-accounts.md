@@ -71,6 +71,8 @@ La tarjeta espera —**Esperando que escribas el código en WhatsApp…**— y t
 
 *Aeven se vincula como un dispositivo de tu cuenta de WhatsApp. Los mensajes y la sesión permanecen en esta computadora.* Si WhatsApp no puede funcionar en el dispositivo que usas, la página dice **WhatsApp no está disponible en este dispositivo.**
 
+Para enviar recordatorios a todos tus clientes desde el número de un negocio, deja que lo haga una aplicación. [Mensajes de WhatsApp desde tu aplicación](../apps/whatsapp.md)
+
 Cuando Æven lee mensajes de WhatsApp en una conversación, aparecen como una tarjeta de chat: fotos, stickers y documentos en su sitio, y notas de voz que puedes reproducir.
 
 ## Telegram {#telegram}
