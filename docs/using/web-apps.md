@@ -88,7 +88,7 @@ When publishing does not work, **That didn’t work** gives the reason:
 
 ### Share a copy {#share}
 
-**Share**, beside **Publish**, makes a link to a copy of the app as it is now, without giving the app its public address: handy for asking one person what they think. Anyone with the link can open it. **Create link** makes and copies it; creating it again updates the same link. **Manage** lists all your links, where you can delete one. [Share a response](/docs/using/share-a-response#manage-your-links)
+**Share**, first under **More options** beside **Publish**, makes a link to a copy of the app as it is now, without giving the app its public address: handy for asking one person what they think. Anyone with the link can open it. **Create link** makes and copies it; creating it again updates the same link. **Manage** lists all your links, where you can delete one. [Share a response](/docs/using/share-a-response#manage-your-links)
 
 ### Download the source
 
