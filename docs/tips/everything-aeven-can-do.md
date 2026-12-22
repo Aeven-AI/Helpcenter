@@ -166,9 +166,9 @@ Sign in on another computer or at [chat.aeven.io](https://chat.aeven.io) and the
 
 | Capability | What it gives you |
 | --- | --- |
-| [Settings map](/docs/account/settings) | Every Settings section and General setting, with the page that explains it |
+| [Settings map](/docs/account/settings) | Every Settings section and what each setting does, with the page that explains it |
 | [Theme and font size](/docs/account/appearance-and-language) | Light, Dark or System, and text from 12 to 24, with a size of its own on phones |
-| [Conversation display](/docs/account/appearance-and-language#conversation-display) | **Extended** keeps every step open and shows each answer's usage, run time and speed |
+| [Chat display](/docs/account/appearance-and-language#conversation-display) | **Extended** keeps every step open and shows each answer's usage, run time and speed |
 | [Language](/docs/account/appearance-and-language#language) | 中文, English or Español, set on each device |
 | [Plugin settings](/docs/account/plugins) | Content search, web search limits, the models helper agents use, limits on commands |
 | [Sign in your way](/docs/account/your-account#sign-in) | Email, passkey, X, Apple or Google, with password reset |

@@ -16,7 +16,7 @@ No tienes que esperar a que termine una respuesta. Escribe en el cuadro de mensa
 
 ## Elige qué hace Intro
 
-**Ajustes → General → Enter mientras trabaja** (**Encolar o enviar ahora.**) decide qué hace **Intro** mientras Æven trabaja: **Enviar ahora** (el valor predeterminado) o **Encolar**. **Cmd+Intro** (**Ctrl+Intro** en Windows) hace siempre lo otro, así que ambas opciones están a una tecla. La flecha de enviar se comporta como Intro.
+**Ajustes → Apariencia → Enter mientras trabaja** (**Encolar o enviar ahora.**) decide qué hace **Intro** mientras Æven trabaja: **Enviar ahora** (el valor predeterminado) o **Encolar**. **Cmd+Intro** (**Ctrl+Intro** en Windows) hace siempre lo otro, así que ambas opciones están a una tecla. La flecha de enviar se comporta como Intro.
 
 Cuando Æven no está trabajando, Intro simplemente envía.
 

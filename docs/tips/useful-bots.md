@@ -116,7 +116,7 @@ Each bot keeps its own connectors and permissions, hands work only to the bots y
 - **Wake it on the event, not the clock.** "When new mail arrives", "thirty minutes before each meeting" or "when a release is published" runs exactly when there is something to do, instead of checking every hour.
 - **Give it only the connectors and permissions it needs.** A bot acts on its own connectors without asking and never asks in the middle of the night, so read them, not only the task. "Never send", "drafts only" and "do not delete" are worth writing into the request. [What a bot may do](/docs/automation/bot-permissions)
 - **Try it once with Run now** before trusting the schedule, then type any change into **Change this bot…** on the bot's page.
-- **Check Runs on.** A bot that needs your files or browser runs only while Æven is open on your computer; keep **Run in the background** on. To move a bot, open it and choose **Choose where it runs**. [Where a bot runs](/docs/automation/where-bots-run)
+- **Check Runs on.** A bot that needs your files or browser runs only while Æven is open on your computer; keep **Run in background** on. To move a bot, open it and choose **Choose where it runs**. [Where a bot runs](/docs/automation/where-bots-run)
 - **Put everything it needs in the request.** Each run starts fresh with only the task, and a bot cannot ask you questions while it runs: name the inbox, the channel, the folder and what to leave alone.
 - **Start from Ideas.** The **Bots** page has ideas grouped as For your role, Start the day, Plan the week, Stay informed, Work and money and Everyday life, and **Ideas for you** suggests bots from what Æven already knows about you. [Start from an idea](/docs/automation/create-a-bot#ideas)
 

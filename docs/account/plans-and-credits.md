@@ -79,7 +79,7 @@ When people use the AI in an app you built, it is paid from your plan and credit
 
 That is the honest answer to "why did this month cost more": a long task on a big model is not the same as a short question on a small one. [Choose a model](/docs/using/models)
 
-To see what a single answer used, switch **Conversation display** to **Extended**. [Appearance and language](/docs/account/appearance-and-language#conversation-display)
+To see what a single answer used, switch **Chat display** to **Extended**. [Appearance and language](/docs/account/appearance-and-language#conversation-display)
 
 ## Payment history
 

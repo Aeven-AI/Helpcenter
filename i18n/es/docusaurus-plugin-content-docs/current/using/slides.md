@@ -39,7 +39,7 @@ Los archivos se guardan en una carpeta **presentations** de tu espacio de trabaj
 | Keynote | Creado por Keynote a partir del archivo de PowerPoint, en un Mac con la app de escritorio y Keynote instalados. Desde un chat web, lo crea uno de tus Mac que tenga Æven abierto |
 | HTML | La presentación para proyectar desde el navegador, con sus animaciones y vídeos |
 
-Æven te pide aprobación antes de crear el archivo de Keynote, porque instala las fuentes de la plantilla en tu Mac y abre Keynote para convertir la presentación. Cuando la presentación se hace en Æven Web, Æven pide a uno de tus Mac que tenga Æven abierto que cree el archivo de Keynote, y aparece junto a la presentación. Sin ningún Mac encendido, recibes los archivos PDF y PowerPoint, y Æven dice que el archivo de Keynote necesita tu Mac. Un Mac participa mientras **Ajustes → General → Crear archivos de Pages y Keynote para otros dispositivos** está activado, como lo está de forma predeterminada.
+Æven te pide aprobación antes de crear el archivo de Keynote, porque instala las fuentes de la plantilla en tu Mac y abre Keynote para convertir la presentación. Cuando la presentación se hace en Æven Web, Æven pide a uno de tus Mac que tenga Æven abierto que cree el archivo de Keynote, y aparece junto a la presentación. Sin ningún Mac encendido, recibes los archivos PDF y PowerPoint, y Æven dice que el archivo de Keynote necesita tu Mac. Un Mac participa mientras **Ajustes → Apariencia → Pages y Keynote** está activado, como lo está de forma predeterminada.
 
 Un archivo de Keynote no lleva sus fuentes: para abrirlo en otro Mac, instala allí las fuentes de la plantilla. Todas son gratuitas en Google Fonts.
 

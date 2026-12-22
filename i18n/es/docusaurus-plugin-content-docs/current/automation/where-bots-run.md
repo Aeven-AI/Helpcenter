@@ -56,7 +56,7 @@ Si eliges **Ejecutar ahora** en un sitio donde el bot no puede ejecutarse, Æven
 
 ## Mientras Æven está cerrado {#while-aeven-is-closed}
 
-Un bot que se ejecuta en tu computadora necesita Æven abierto allí. Con **Ajustes → General → Ejecutar en segundo plano** activado —lo predeterminado—, cerrar la ventana no lo detiene; salir de la app sí. [La aplicación de escritorio](../account/desktop-app.md#ejecución-en-segundo-plano)
+Un bot que se ejecuta en tu computadora necesita Æven abierto allí. Con **Ajustes → Apariencia → Segundo plano** activado —lo predeterminado—, cerrar la ventana no lo detiene; salir de la app sí. [La aplicación de escritorio](../account/desktop-app.md#ejecución-en-segundo-plano)
 
 Si a la hora programada la computadora estaba en reposo o Æven cerrado, el bot solo se recupera si vuelve **en los 15 minutos siguientes**. Pasado ese plazo, la ejecución queda como **Omitida** y el bot espera a su próxima hora; varias horas perdidas nunca se acumulan en varias ejecuciones. Un bot que no deba perder su hora debe ejecutarse en Æven Cloud.
 

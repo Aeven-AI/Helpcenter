@@ -24,7 +24,7 @@ Una conversación que escribes en la aplicación de escritorio se ejecuta en ese
 
 ## Dos dispositivos a la vez
 
-Nada se bloquea. Un mensaje enviado desde otro dispositivo mientras se escribe una respuesta se incorpora a ella o se pone en cola, según **Ajustes → General → Enter mientras trabaja**, igual que en el dispositivo que ejecuta la conversación. Un mensaje en cola aparece en cola en todos tus dispositivos. [Enviar mientras Æven trabaja](./queue-and-steer.md)
+Nada se bloquea. Un mensaje enviado desde otro dispositivo mientras se escribe una respuesta se incorpora a ella o se pone en cola, según **Ajustes → Apariencia → Enter mientras trabaja**, igual que en el dispositivo que ejecuta la conversación. Un mensaje en cola aparece en cola en todos tus dispositivos. [Enviar mientras Æven trabaja](./queue-and-steer.md)
 
 ## Cuando un mensaje no llega {#when-a-message-does-not-get-through}
 

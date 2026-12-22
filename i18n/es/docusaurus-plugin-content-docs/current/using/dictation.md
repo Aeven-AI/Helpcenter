@@ -7,7 +7,7 @@ description: Habla en lugar de escribir y haz que te lean los mensajes.
 
 ## Activar el dictado
 
-Abre **Ajustes → General → Voz** y activa el interruptor de la fila del modelo de voz. La aplicación de escritorio descarga una vez un modelo de voz y después reconoce lo que dices **en tu propio equipo**. En Æven Web, el audio se envía a nuestros servidores para convertirlo en texto.
+Abre **Ajustes → Apariencia → Voz** y activa el interruptor de la fila del modelo de voz. La aplicación de escritorio descarga una vez un modelo de voz y después reconoce lo que dices **en tu propio equipo**. En Æven Web, el audio se envía a nuestros servidores para convertirlo en texto.
 
 La fila dice cómo van las cosas:
 
@@ -34,7 +34,7 @@ Si el modelo aún no está listo, el micrófono lo indica, y al elegirlo empieza
 | --- | --- |
 | **El acceso al micrófono está desactivado. Actívalo en los ajustes del navegador y del sistema.** | Permite que Æven, o tu navegador, use el micrófono en los ajustes del sitio del navegador y en los ajustes de privacidad de tu equipo |
 | **Este navegador no puede grabar audio. Usa uno compatible con micrófono.** | Usa otro navegador o la aplicación de escritorio |
-| **Falló el reconocimiento de voz:** y un motivo | Vuelve a intentarlo; si sigue fallando, revisa **Ajustes → General → Voz** |
+| **Falló el reconocimiento de voz:** y un motivo | Vuelve a intentarlo; si sigue fallando, revisa **Ajustes → Apariencia → Voz** |
 
 ## Haz que lean las respuestas {#read-aloud}
 
@@ -44,7 +44,7 @@ También puedes pedir a Æven que lea en voz alta sus respuestas mientras las es
 
 ## Elegir la voz
 
-Cada idioma tiene su propia voz. Elígelas en **Ajustes → General → Voz → Voces de lectura**, o desde el cuadro de mensaje: el botón **Ajustes** (los controles deslizantes, junto a **+**) → **Voz del sistema**. Elige un idioma y luego una voz; **Predeterminada** vuelve a la estándar. En Ajustes, **Buscar idiomas** arriba de la lista encuentra un idioma por su nombre, y la fila muestra **Predeterminada** o cuántos idiomas has personalizado. Si la lista dice **No se pudo cargar la lista de voces**, ciérrala y vuelve a abrirla.
+Cada idioma tiene su propia voz. Elígelas en **Ajustes → Apariencia → Voz → Lectura**, o desde el cuadro de mensaje: el botón **Ajustes** (los controles deslizantes, junto a **+**) → **Voz del sistema**. Elige un idioma y luego una voz; **Predeterminada** vuelve a la estándar. En Ajustes, **Buscar idiomas** arriba de la lista encuentra un idioma por su nombre, y la fila muestra **Predeterminada** o cuántos idiomas has personalizado. Si la lista dice **No se pudo cargar la lista de voces**, ciérrala y vuelve a abrirla.
 
 Son las voces en línea de Microsoft Edge, así que el texto leído se envía a ese servicio.
 

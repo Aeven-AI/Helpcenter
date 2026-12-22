@@ -58,7 +58,7 @@ Open the **Settings** button (the sliders, beside **+** in the message box). Its
 
 ### Choose the mode new conversations start with
 
-In the desktop app, **Settings → General → Permission mode** (**Choose the default permission mode for new sessions**) sets the mode every new conversation starts in. Conversations that already exist keep theirs.
+In the desktop app, **Settings → Appearance → Permissions** (**Choose the default permission mode for new sessions**) sets the mode every new conversation starts in. Conversations that already exist keep theirs.
 
 ### Turning on Full access
 

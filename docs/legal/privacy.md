@@ -53,7 +53,7 @@ If you install the Æven browser extension, Æven can work in your own Chrome, B
 
 While Æven acts in a tab, your browser shows that Æven is debugging it. You can remove the extension at any time from your browser's extensions page.
 
-So that the extension can reach the desktop app, the app registers itself with Chrome, Brave and Edge: a small host file for each browser and, on Windows, a registry entry that points to it. Turning off **Settings → General → Browser extension** removes them. Uninstalling Æven with its Windows installer also removes the registry entries. Uninstalling the Microsoft Store version runs no Æven code, so those entries, Æven's data folder and the files Æven wrote stay on your computer: turn the extension off before you uninstall, or delete them afterwards.
+So that the extension can reach the desktop app, the app registers itself with Chrome, Brave and Edge: a small host file for each browser and, on Windows, a registry entry that points to it. Turning off **Settings → Appearance → Browser extension** removes them. Uninstalling Æven with its Windows installer also removes the registry entries. Uninstalling the Microsoft Store version runs no Æven code, so those entries, Æven's data folder and the files Æven wrote stay on your computer: turn the extension off before you uninstall, or delete them afterwards.
 
 ## 3. What we hold on our side
 

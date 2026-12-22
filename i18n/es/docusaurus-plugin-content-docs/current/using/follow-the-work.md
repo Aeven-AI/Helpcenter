@@ -18,7 +18,7 @@ Mientras Æven trabaja, una línea encima de sus pasos dice **Ævening...** y de
 | **Falló** | Algo salió mal; el motivo está debajo. Consulta [Cuando una respuesta se detiene](#when-an-answer-stops) |
 | **Interrumpido por un reinicio. Envía un mensaje para continuar** | Æven se cerró o se reinició a mitad de la tarea. Envía cualquier mensaje, como «sigue» |
 
-Cuando una respuesta termina, sus pasos se pliegan bajo esa línea y solo se ve la respuesta. Haz clic en la línea para volver a abrir los pasos, y otra vez para cerrarlos. Para dejar todos los pasos abiertos, con horas y consumo, cambia **Visualización de la conversación** a **Extendida**. [Apariencia e idioma](../account/appearance-and-language.md#conversation-display)
+Cuando una respuesta termina, sus pasos se pliegan bajo esa línea y solo se ve la respuesta. Haz clic en la línea para volver a abrir los pasos, y otra vez para cerrarlos. Para dejar todos los pasos abiertos, con horas y consumo, cambia **Vista del chat** a **Extendida**. [Apariencia e idioma](../account/appearance-and-language.md#conversation-display)
 
 ## Los pasos
 

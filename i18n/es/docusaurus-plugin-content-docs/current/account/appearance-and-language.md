@@ -5,11 +5,11 @@ description: Claro u oscuro, el tamaño del texto, cómo aparecen las respuestas
 
 # Apariencia e idioma
 
-El aspecto de Æven se elige en **Ajustes → General**: la fila **Idioma** arriba del todo y el grupo **Apariencia** más abajo. Cada cambio se aplica al momento; no hay nada que guardar. Estos ajustes pertenecen al dispositivo en el que los eliges, así que cada computadora, y Æven Web, puede tener su propio aspecto.
+El aspecto de Æven se elige en **Ajustes → Apariencia**, desde el principio de la página; la fila **Idioma** es la primera de **General**, más abajo. Cada cambio se aplica al momento; no hay nada que guardar. Estos ajustes pertenecen al dispositivo en el que los eliges, así que cada computadora, y Æven Web, puede tener su propio aspecto.
 
-![Los ajustes de Apariencia: los botones de tema Claro, Oscuro y Sistema, Tamaño de fuente, Animación de texto y Visualización de la conversación](/img/app/appearance.png)
+![Los ajustes de Apariencia: los botones de tema Claro, Oscuro y Sistema, Tamaño de fuente, Fuente en móvil, Animación de texto, Vista del chat y Selector de modelo](/img/app/appearance.png)
 
-*Ajustes → General → Apariencia.*
+*Ajustes → Apariencia.*
 
 ## Tema
 
@@ -23,7 +23,7 @@ El aspecto de Æven se elige en **Ajustes → General**: la fila **Idioma** arri
 
 **Tamaño de fuente** (*Afecta a toda la interfaz*) cambia el tamaño del texto en todo Æven, no solo en la conversación. El número es el tamaño del texto normal, de 12 a 24; 16 es el predeterminado. Pasa el puntero por el número y usa las flechas que aparecen a su lado para subir o bajar un paso.
 
-**Tamaño de fuente en móvil** (*Sustituye al tamaño de fuente anterior en teléfonos y tabletas*) hace lo mismo en una pantalla táctil, donde 17 es el predeterminado. Una tableta que se usa con un trackpad conserva **Tamaño de fuente**.
+**Fuente en móvil** (*Sustituye al tamaño de fuente anterior en teléfonos y tabletas*) hace lo mismo en una pantalla táctil, donde 17 es el predeterminado. Una tableta que se usa con un trackpad conserva **Tamaño de fuente**.
 
 En la aplicación de escritorio, **View → Zoom In** y **Zoom Out** escalan toda la ventana, imágenes incluidas. [La aplicación de escritorio](desktop-app.md#menús)
 
@@ -31,9 +31,9 @@ En la aplicación de escritorio, **View → Zoom In** y **Zoom Out** escalan tod
 
 Con **Animación de texto** activada, el valor predeterminado, una respuesta aparece palabra por palabra mientras Æven la escribe. Desactívala y cada trozo de texto aparece en cuanto llega.
 
-## Visualización de la conversación {#conversation-display}
+## Vista del chat {#conversation-display}
 
-**Visualización de la conversación** decide cuánto del trabajo de Æven sigue a la vista cuando termina una respuesta.
+**Vista del chat** decide cuánto del trabajo de Æven sigue a la vista cuando termina una respuesta.
 
 | Opción | Una respuesta terminada muestra |
 | --- | --- |
@@ -42,9 +42,9 @@ Con **Animación de texto** activada, el valor predeterminado, una respuesta apa
 
 El botón de uso de una respuesta abre **Uso del turno** —qué proveedor y qué modelo respondieron, y los tokens que leyó y escribió— y **Tiempo y velocidad del turno**: el tiempo total, los tokens por segundo y el tiempo hasta el primer token. Es donde mirar cuando quieres saber por qué una respuesta tardó más que otra.
 
-## Ubicación del selector de modelo
+## Selector de modelo
 
-**Ubicación del selector de modelo** (*Define dónde aparece el selector de modelo*) decide dónde eliges el modelo en el cuadro de mensaje:
+**Selector de modelo** (*Define dónde aparece el selector de modelo*) decide dónde eliges el modelo en el cuadro de mensaje:
 
 | Opción | El modelo se elige |
 | --- | --- |
@@ -57,7 +57,7 @@ El botón de uso de una respuesta abre **Uso del turno** —qué proveedor y qu�
 
 Æven habla **中文**, **English** y **Español**. Cámbialo en cualquiera de estos dos sitios:
 
-- **Ajustes → General → Idioma**
+- **Ajustes → Apariencia → Idioma**
 - Tu avatar en la esquina de la ventana → **Idioma**
 
 La primera vez que abres Æven usa el idioma de tu computadora o de tu navegador si es uno de los tres, y si no, inglés.

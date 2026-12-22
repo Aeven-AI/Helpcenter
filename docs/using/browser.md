@@ -30,7 +30,7 @@ Sites you sign in to in this browser stay signed in, in every conversation. The 
 | **Copy screenshot** | Copies the visible page to your clipboard as an image, ready to paste into a message or a document. **Screenshot copied** confirms it. If it cannot, **Screenshot failed** says *The page could not be copied as an image. Try again.* |
 | **More** | The menu below |
 
-The search engine for words typed in the address bar is set in **Settings → General → Search engine**: **Google** or **DuckDuckGo**.
+The search engine for words typed in the address bar is set in **Settings → Appearance → Search engine**: **Google** or **DuckDuckGo**.
 
 ## The More menu
 

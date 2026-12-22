@@ -48,7 +48,7 @@ Right-click anywhere for cut, copy, paste and select all. In a text field you al
 
 ## Running in the background {#running-in-the-background}
 
-**Settings → General → Run in the background** is on by default. Closing the window then leaves Æven running, so work in progress and [bots](/docs/automation/automations) keep going, and an Æven icon stays in the menu bar on a Mac or the system tray on Windows and Linux. On a Mac the Dock icon goes away until you open the window again. While the window is closed, Æven shows no [notifications](/docs/account/notifications); open it again to get them.
+**Settings → Appearance → Run in background** is on by default. Closing the window then leaves Æven running, so work in progress and [bots](/docs/automation/automations) keep going, and an Æven icon stays in the menu bar on a Mac or the system tray on Windows and Linux. On a Mac the Dock icon goes away until you open the window again. While the window is closed, Æven shows no [notifications](/docs/account/notifications); open it again to get them.
 
 | On the icon | What it does |
 | --- | --- |
@@ -57,7 +57,7 @@ Right-click anywhere for cut, copy, paste and select all. In a text field you al
 
 On Windows and Linux, clicking the icon also brings the window back.
 
-With **Run in the background** off there is no icon: closing the last window quits Æven on Windows and Linux, and on a Mac Æven stays in the Dock until you quit it, as Mac apps do. The setting belongs to each computer, so it can differ between your devices.
+With **Run in background** off there is no icon: closing the last window quits Æven on Windows and Linux, and on a Mac Æven stays in the Dock until you quit it, as Mac apps do. The setting belongs to each computer, so it can differ between your devices.
 
 ## Quitting
 

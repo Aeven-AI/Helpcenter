@@ -7,7 +7,7 @@ description: Give Æven access to your mail, calendar, files, repositories, chat
 
 A connector is access to an account you already have: a mailbox, a calendar, a drive, a repository, a team chat, a workspace, a store, a cloud account. Connected, it becomes something Æven can use inside a task — "summarise today's mail", "what is on my calendar tomorrow", "open a pull request for this", "add these notes to the Q3 page in Notion".
 
-**Settings → Connectors** is where they live, under the headings **Mail and messages**, **Calendar and meetings**, **Files and docs**, **Tasks and projects**, **Design and publishing**, **Sales and marketing**, **Payments and finance**, **Travel**, **Reference**, **Development tools**, **Data and analytics** and, last, **Custom connectors**. Each heading shows its first few connectors, the ones you connected first; **View all** opens the whole group. **All connectors** lists every connector from A to Z. **Search connectors** at the top narrows the list, or says **No connectors match your search.** The page beside it, [Skills](/docs/using/skills), holds the procedures that use them.
+**Settings → Connectors** is where they live, under the headings **Mail and messages**, **Calendar and meetings**, **Files and docs**, **Tasks and projects**, **Design and publishing**, **Sales and marketing**, **Payments and finance**, **Travel**, **Reference**, **Development**, **Data and analytics** and, last, **Custom**. Each heading shows its first few connectors, the ones you connected first; **View all** opens the whole group. **All connectors** lists every connector from A to Z. **Search connectors** at the top narrows the list, or says **No connectors match your search.** The page beside it, [Skills](/docs/using/skills), holds the procedures that use them.
 
 ## Connecting an account
 
@@ -62,7 +62,7 @@ Shopify stores are listed by address on the Shopify page.
 
 ## Your own MCP server
 
-**Custom MCP**, under **Custom connectors** at the bottom of the page, connects anything that speaks the Model Context Protocol over the web. Choose **Add server** and fill in **Connection name**, **MCP server URL** and, if the server needs one, **Access token** — a token is stored privately for your account and never shown again. Then choose **Connect**.
+**Custom MCP**, under **Custom** at the bottom of the page, connects anything that speaks the Model Context Protocol over the web. Choose **Add server** and fill in **Connection name**, **MCP server URL** and, if the server needs one, **Access token** — a token is stored privately for your account and never shown again. Then choose **Connect**.
 
 Each server is listed with its address and **Remove**. A server Æven cannot reach is marked **Not reachable. Remove it and add it again.**
 

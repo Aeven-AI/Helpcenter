@@ -36,7 +36,7 @@ No se envía nada mientras uno de tus dispositivos muestra ese chat. Una notific
 
 Después de iniciar sesión, Æven pregunta una vez con una ventana **Notificaciones**: activa **Avisarme en este dispositivo** y permítelo cuando tu navegador o tu sistema lo pregunte. Si tu dispositivo ya las permite, se activan sin preguntar.
 
-Para cambiarlo más tarde, ve a **Ajustes → General → Notificaciones**. El interruptor se aplica solo a este dispositivo. **Desactivadas en los ajustes de este dispositivo.** significa que tu sistema o tu navegador bloquea las notificaciones de Æven: permítelas primero allí.
+Para cambiarlo más tarde, ve a **Ajustes → Apariencia → Notificaciones**. El interruptor se aplica solo a este dispositivo. **Desactivadas en los ajustes de este dispositivo.** significa que tu sistema o tu navegador bloquea las notificaciones de Æven: permítelas primero allí.
 
 | Dónde | Las notificaciones funcionan |
 | --- | --- |
@@ -50,7 +50,7 @@ Brave bloquea las notificaciones de los sitios web hasta que lo permites. Cuando
 
 ## Vibración {#vibration}
 
-En un teléfono, **Ajustes → General → Vibrar mientras Æven responde** da toques suaves mientras aparece una respuesta en el chat que tienes abierto. Está activado de forma predeterminada, y solo se muestra en los teléfonos que pueden vibrar.
+En un teléfono, **Ajustes → Apariencia → Vibración** da toques suaves mientras aparece una respuesta en el chat que tienes abierto. Está activado de forma predeterminada, y solo se muestra en los teléfonos que pueden vibrar.
 
 ## Relacionado
 

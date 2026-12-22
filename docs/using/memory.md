@@ -84,7 +84,7 @@ Only the text is used; images, audio and other files in the export are left out.
 
 ## Filter memories {#filter-memories}
 
-**Settings → General → Filter memories** changes how Æven picks from what it found. Off, the default, it receives everything memory turned up and decides what matters while it answers. On, it makes one extra model call first to keep only the memories that fit your message: more selective, but each answer starts about a second later.
+**Settings → Appearance → Filter memories** changes how Æven picks from what it found. Off, the default, it receives everything memory turned up and decides what matters while it answers. On, it makes one extra model call first to keep only the memories that fit your message: more selective, but each answer starts about a second later.
 
 ## Keeping something out
 

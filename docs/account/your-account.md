@@ -35,7 +35,7 @@ Below them, **Don't have an account?** leads to **Sign up**. The line **By conti
 
 In the desktop app, a passkey or a provider sign-in opens in your web browser. When it is done the browser page says **You’re signed in** (*Æven continues in the window you started from. You can close this window.*); close it and Æven carries on in its own window. If the page says **Oops!** instead, go back to Æven and sign in again.
 
-A passkey works for signing in once you have added one to your account, which happens when you turn on **Protect with a passkey**. Until then, Æven says **This email has no passkey yet. Sign in with email, then add one under Account security.** [End-to-end encryption](/docs/account/encryption)
+A passkey works for signing in once you have added one to your account, which happens when you turn on **Protect with a passkey**. Until then, Æven says **This email has no passkey yet. Sign in with email, then add one under Account › Security.** [End-to-end encryption](/docs/account/encryption)
 
 If two-factor authentication is on, Æven then asks you to **Verify it’s you**: type the **Authenticator code** from your app and choose **Continue**. Lost the app? **Use a recovery code** switches the field to **Recovery code**; **Use an authenticator code** switches back.
 
@@ -78,7 +78,7 @@ The top of **Settings → Account** shows your photo, your name (**Aeven user** 
 
 With two-factor authentication on, signing in with a password or a provider also asks for a code from an authenticator app such as Google Authenticator or 1Password. Someone who learns your password still cannot get in.
 
-1. Open **Settings → Account** and find **Account security**.
+1. Open **Settings → Account** and find **Security**.
 2. Turn on **Two-factor authentication** (*A code from your app at sign-in.*). Æven shows **Preparing your authenticator…** for a moment.
 3. **Scan this QR code with your authenticator app, then enter the six-digit code.** If you cannot scan it, open **Can’t scan? Enter a setup key instead** and type the key into the app. Type the six-digit code under **Authenticator code** and choose **Continue**.
 4. **Save your recovery codes**: choose **Copy recovery codes**, keep them somewhere safe, tick **I have saved my recovery codes** and choose **Continue**.
@@ -94,7 +94,7 @@ Each recovery code works once, in place of a code from the app. To turn two-fact
 | **We couldn’t complete this request. Please try again.** | Something went wrong on the way. Try again |
 | **We couldn’t check your two-factor authentication status. Please try again.** | Shown in place of the switch. Choose **Retry** |
 
-**Account security** also holds your passkeys and the recovery key that protect your synced data. [End-to-end encryption](/docs/account/encryption)
+**Security** also holds your passkeys and the recovery key that protect your synced data. [End-to-end encryption](/docs/account/encryption)
 
 ## Sign out
 

@@ -58,7 +58,7 @@ Abre el botón **Ajustes** (los controles deslizantes, junto a **+** en el cuadr
 
 ### Elegir el modo con el que empiezan las conversaciones nuevas
 
-En la aplicación de escritorio, **Ajustes → General → Modo de permisos** (**Elige el modo de permisos predeterminado para las sesiones nuevas**) fija el modo con el que empieza cada conversación nueva. Las conversaciones que ya existen conservan el suyo.
+En la aplicación de escritorio, **Ajustes → Apariencia → Permisos** (**Elige el modo de permisos predeterminado para las sesiones nuevas**) fija el modo con el que empieza cada conversación nueva. Las conversaciones que ya existen conservan el suyo.
 
 ### Activar el acceso completo
 

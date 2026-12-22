@@ -20,7 +20,7 @@ Una **llave de acceso** es lo que tu dispositivo o tu gestor de contraseñas usa
 
 ## Actívalo
 
-1. Abre **Ajustes → Cuenta** y busca **Seguridad de la cuenta**. Las filas de la llave de acceso están ahí mientras este dispositivo se sincroniza. [Sincronización](sync.md)
+1. Abre **Ajustes → Cuenta** y busca **Seguridad**. Las filas de la llave de acceso están ahí mientras este dispositivo se sincroniza. [Sincronización](sync.md)
 2. Activa **Proteger con una llave de acceso** (mientras está desactivada dice **Que solo tus dispositivos lean tus datos.**). Marca **Entiendo que si pierdo a la vez todos mis dispositivos y la llave de acceso, mis datos sincronizados no se pueden recuperar, ni siquiera Æven puede.** y elige **Usar una llave de acceso**.
 3. Se abre tu navegador y Æven dice **Termina en tu navegador. Esto se actualiza cuando acabes.** Crea allí la llave de acceso y vuelve a Æven. **Cancelar** detiene el paso.
 4. Después aparece **Guarda una clave de recuperación**. Elige **Crear clave de recuperación** y **Tu clave de recuperación** te la muestra, un código de 28 caracteres (*Guárdala ahora. Æven no puede volver a mostrarla.*): **Copiar** o **Descargar** como archivo; luego elige **Continuar**, escríbela en **Confirma tu clave de recuperación** y elige **Listo**. **Omitir** te deja sin ella por ahora.
@@ -45,7 +45,7 @@ La misma llave de acceso también inicia sesión: elige **Iniciar sesión con ll
 
 Al iniciar sesión, Æven te pide **Desbloquea tus datos sincronizados** y dice qué llave de acceso usar, por ejemplo *Usa tu llave de acceso de iCloud Keychain en tu Mac.*, o *Usa la llave de acceso con la que protegiste tus datos.* cuando no puede saberlo. Elige **Desbloquear con llave de acceso** y confirma. Tus conversaciones, memoria y ajustes se copian entonces en ese dispositivo.
 
-**Ahora no** aparta la pregunta; **Seguridad de la cuenta** muestra entonces **Desbloquear este dispositivo** con el mismo botón **Desbloquear con llave de acceso**, y este dispositivo no se sincroniza hasta que lo desbloquees.
+**Ahora no** aparta la pregunta; **Seguridad** muestra entonces **Desbloquear este dispositivo** con el mismo botón **Desbloquear con llave de acceso**, y este dispositivo no se sincroniza hasta que lo desbloquees.
 
 Si no tienes a mano una llave de acceso, mira bajo **¿No puedes usar tu llave de acceso?**:
 
@@ -54,7 +54,7 @@ Si no tienes a mano una llave de acceso, mira bajo **¿No puedes usar tu llave d
 
 ## Cuida tu acceso
 
-Con la protección activada, **Seguridad de la cuenta** tiene estas filas. Sus botones funcionan mientras este dispositivo está en línea.
+Con la protección activada, **Seguridad** tiene estas filas. Sus botones funcionan mientras este dispositivo está en línea.
 
 | Fila | Qué hace |
 | --- | --- |

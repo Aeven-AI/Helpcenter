@@ -166,9 +166,9 @@ Inicia sesión en otra computadora o en [chat.aeven.io](https://chat.aeven.io) y
 
 | Capacidad | Qué te da |
 | --- | --- |
-| [Mapa de los Ajustes](../account/settings.md) | Cada sección de los Ajustes y cada ajuste de General, con la página que lo explica |
+| [Mapa de los Ajustes](../account/settings.md) | Cada sección de los Ajustes y qué hace cada ajuste, con la página que lo explica |
 | [Tema y tamaño de fuente](../account/appearance-and-language.md) | Claro, Oscuro o Sistema, y texto de 12 a 24, con un tamaño propio en los teléfonos |
-| [Visualización de la conversación](../account/appearance-and-language.md#conversation-display) | **Extendida** mantiene abiertos todos los pasos y muestra el uso, el tiempo de ejecución y la velocidad de cada respuesta |
+| [Vista del chat](../account/appearance-and-language.md#conversation-display) | **Extendida** mantiene abiertos todos los pasos y muestra el uso, el tiempo de ejecución y la velocidad de cada respuesta |
 | [Idioma](../account/appearance-and-language.md#idioma) | 中文, English o Español, elegido en cada dispositivo |
 | [Ajustes de complementos](../account/plugins.md) | La búsqueda de contenido, los límites de la búsqueda web, los modelos que usan los agentes auxiliares, los límites de los comandos |
 | [Inicia sesión a tu manera](../account/your-account.md#iniciar-sesión) | Correo electrónico, llave de acceso, X, Apple o Google, con restablecimiento de contraseña |

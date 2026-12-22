@@ -38,7 +38,7 @@ Chats that were in the workspace before you shared it stay yours alone.
 
 ## Memory
 
-A shared chat has one memory for the whole project. Your own [memory](/docs/using/memory) stays out of it unless you switch on **My memory in shared projects** in **Settings → General**. Then it joins the answers you start, and other members can see what it brings back. Nothing from a shared chat is saved into your own memory.
+A shared chat has one memory for the whole project. Your own [memory](/docs/using/memory) stays out of it unless you switch on **Shared memory** in **Settings → Appearance**. Then it joins the answers you start, and other members can see what it brings back. Nothing from a shared chat is saved into your own memory.
 
 ## What only the owner and admins can do
 

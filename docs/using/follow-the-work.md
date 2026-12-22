@@ -18,7 +18,7 @@ While Æven works, a line above its steps reads **Ævening...**, then **Ævening
 | **Failed** | Something went wrong; the reason is below. See [When an answer stops](#when-an-answer-stops) |
 | **Interrupted by a restart. Send a message to continue** | Æven was closed or restarted mid-task. Send any message, such as "carry on" |
 
-Once an answer is finished, its steps fold away under that line and only the answer shows. Click the line to open the steps again, and again to close them. To keep every step open, with times and usage, switch **Conversation display** to **Extended**. [Appearance and language](/docs/account/appearance-and-language#conversation-display)
+Once an answer is finished, its steps fold away under that line and only the answer shows. Click the line to open the steps again, and again to close them. To keep every step open, with times and usage, switch **Chat display** to **Extended**. [Appearance and language](/docs/account/appearance-and-language#conversation-display)
 
 ## The steps
 

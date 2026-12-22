@@ -84,7 +84,7 @@ A deleted conversation waits 14 days in **Deleted conversations**: tick **View o
 
 ## No notifications arrive
 
-Check **Settings → General → Notifications** on that device. **Turned off in this device's settings.** means your system or browser blocks them. On iPhone, add Æven to your Home Screen first; in Brave, turn on push messaging. [Notifications](/docs/account/notifications)
+Check **Settings → Appearance → Notifications** on that device. **Turned off in this device's settings.** means your system or browser blocks them. On iPhone, add Æven to your Home Screen first; in Brave, turn on push messaging. [Notifications](/docs/account/notifications)
 
 ## A bot will not run
 
@@ -100,7 +100,7 @@ Some of these messages are in English whatever your language.
 
 ## Dictation does not work
 
-**Microphone access is disabled. Allow it in browser and system settings.**, **Could not download the voice model. Please try again.** and the other messages of the microphone and of **Settings → General → Voice** are explained in [Dictation and read-aloud](/docs/using/dictation).
+**Microphone access is disabled. Allow it in browser and system settings.**, **Could not download the voice model. Please try again.** and the other messages of the microphone and of **Settings → Appearance → Voice** are explained in [Dictation and read-aloud](/docs/using/dictation).
 
 ## Æven cannot get your location
 

@@ -84,7 +84,7 @@ Una conversación eliminada espera 14 días en **Conversaciones eliminadas**: ma
 
 ## No llegan notificaciones
 
-Comprueba **Ajustes → General → Notificaciones** en ese dispositivo. **Desactivadas en los ajustes de este dispositivo.** significa que tu sistema o tu navegador las bloquea. En un iPhone, añade primero Æven a tu pantalla de inicio; en Brave, activa la mensajería push. [Notificaciones](../account/notifications.md)
+Comprueba **Ajustes → Apariencia → Notificaciones** en ese dispositivo. **Desactivadas en los ajustes de este dispositivo.** significa que tu sistema o tu navegador las bloquea. En un iPhone, añade primero Æven a tu pantalla de inicio; en Brave, activa la mensajería push. [Notificaciones](../account/notifications.md)
 
 ## Un bot no se ejecuta
 
@@ -100,7 +100,7 @@ Algunos de estos mensajes aparecen en inglés sea cual sea tu idioma.
 
 ## El dictado no funciona
 
-**El acceso al micrófono está desactivado. Actívalo en los ajustes del navegador y del sistema.**, **No se pudo descargar el modelo de voz. Inténtalo de nuevo.** y los demás mensajes del micrófono y de **Ajustes → General → Voz** se explican en [Dictado y lectura en voz alta](../using/dictation.md).
+**El acceso al micrófono está desactivado. Actívalo en los ajustes del navegador y del sistema.**, **No se pudo descargar el modelo de voz. Inténtalo de nuevo.** y los demás mensajes del micrófono y de **Ajustes → Apariencia → Voz** se explican en [Dictado y lectura en voz alta](../using/dictation.md).
 
 ## Æven no puede obtener tu ubicación
 

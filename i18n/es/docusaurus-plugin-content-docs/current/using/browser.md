@@ -30,7 +30,7 @@ Los sitios en los que inicias sesión en este navegador siguen con la sesión in
 | **Copiar captura** | Copia la parte visible de la página al portapapeles como imagen, lista para pegarla en un mensaje o un documento. **Captura copiada** lo confirma. Si no puede, **Falló la captura** dice *No se pudo copiar la página como imagen. Inténtalo de nuevo.* |
 | **Más** | El menú de abajo |
 
-El motor de búsqueda para las palabras escritas en la barra de direcciones se elige en **Ajustes → General → Motor de búsqueda**: **Google** o **DuckDuckGo**.
+El motor de búsqueda para las palabras escritas en la barra de direcciones se elige en **Ajustes → Apariencia → Motor de búsqueda**: **Google** o **DuckDuckGo**.
 
 ## El menú Más
 

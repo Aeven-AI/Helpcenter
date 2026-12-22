@@ -63,7 +63,7 @@ También puede cambiar el nombre de una grabación: «llama *Revisión del presu
 
 ## Transcripción
 
-La grabadora transcribe con el mismo modelo de voz que el [dictado](dictation.md). Elígelo en **Ajustes → General → Voz**: en tu propia computadora, para que el audio nunca salga de ella, o a través de Æven. Si la grabadora dice **La entrada de voz está desactivada.** o **La entrada de voz aún no está lista.**, **Abrir ajustes de voz** te lleva allí.
+La grabadora transcribe con el mismo modelo de voz que el [dictado](dictation.md). Elígelo en **Ajustes → Apariencia → Voz**: en tu propia computadora, para que el audio nunca salga de ella, o a través de Æven. Si la grabadora dice **La entrada de voz está desactivada.** o **La entrada de voz aún no está lista.**, **Abrir ajustes de voz** te lleva allí.
 
 ## Antes de grabar
 
