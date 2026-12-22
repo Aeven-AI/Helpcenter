@@ -50,7 +50,7 @@ After changing the app, choose **Build again** for Android or **Send a new build
 
 ## Launch it in the stores {#launch}
 
-Press **Launch your app**, the round button beside **Install**. At the top is your store page: the icon, the name, the description and the screenshots. Change any of them where they stand.
+Open **More options**, beside **Install**, and choose **Launch app**. At the top is your store page: the icon, the name, the description and the screenshots. Change any of them where they stand.
 
 **Still needed** lists what is missing: an icon, a name of up to 30 characters, a description, or 2 screenshots. **Let Æven prepare it** writes the request in the message box for you; send it, and Æven makes them from the app's real screens.
 
@@ -65,7 +65,7 @@ Selling something used inside the app, such as a premium version, must go throug
 
 ## Show it to someone {#share}
 
-**Share** puts the browser version online, drawn in a phone, at a link that opens anywhere. It is the quick way to get an opinion before anyone installs anything.
+**Share**, first under **More options**, puts the browser version online, drawn in a phone, at a link that opens anywhere. It is the quick way to get an opinion before anyone installs anything.
 
 ## On Æven Web or on your computer
 

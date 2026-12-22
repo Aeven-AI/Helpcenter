@@ -88,7 +88,7 @@ Cuando publicar no funciona, **No funcionó** da el motivo:
 
 ### Comparte una copia {#share}
 
-**Compartir**, junto a **Publicar**, crea un enlace a una copia de la aplicación tal como está ahora, sin darle su dirección pública: práctico para preguntar a una persona qué le parece. Cualquiera con el enlace puede abrirla. **Crear enlace** lo crea y lo copia; crearlo de nuevo actualiza el mismo enlace. **Gestionar** enumera todos tus enlaces, donde puedes eliminar uno. [Compartir una respuesta](./share-a-response.md#manage-your-links)
+**Compartir**, lo primero en **Más opciones**, junto a **Publicar**, crea un enlace a una copia de la aplicación tal como está ahora, sin darle su dirección pública: práctico para preguntar a una persona qué le parece. Cualquiera con el enlace puede abrirla. **Crear enlace** lo crea y lo copia; crearlo de nuevo actualiza el mismo enlace. **Gestionar** enumera todos tus enlaces, donde puedes eliminar uno. [Compartir una respuesta](./share-a-response.md#manage-your-links)
 
 ### Descargar el código fuente
 

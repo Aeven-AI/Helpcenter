@@ -50,7 +50,7 @@ Después de cambiar la app, elige **Compilar de nuevo** para Android o **Enviar 
 
 ## Lánzala en las tiendas {#launch}
 
-Pulsa **Lanza tu aplicación**, el botón redondo junto a **Instalar**. Arriba está tu ficha para las tiendas: el icono, el nombre, la descripción y las capturas. Cambia cualquiera ahí mismo.
+Abre **Más opciones**, junto a **Instalar**, y elige **Lanzar aplicación**. Arriba está tu ficha para las tiendas: el icono, el nombre, la descripción y las capturas. Cambia cualquiera ahí mismo.
 
 **Falta** enumera lo que queda: un icono, un nombre de hasta 30 caracteres, una descripción o 2 capturas. **Que Æven la prepare** escribe la petición en el cuadro de mensaje; envíala, y Æven lo hace a partir de las pantallas reales de la app.
 
@@ -65,7 +65,7 @@ Vender algo que se usa dentro de la app, como una versión premium, tiene que pa
 
 ## Enséñasela a alguien {#share}
 
-**Compartir** pone en línea la versión para el navegador, dibujada en un teléfono, en un enlace que se abre en cualquier sitio. Es la forma rápida de pedir opinión antes de que nadie instale nada.
+**Compartir**, lo primero en **Más opciones**, pone en línea la versión para el navegador, dibujada en un teléfono, en un enlace que se abre en cualquier sitio. Es la forma rápida de pedir opinión antes de que nadie instale nada.
 
 ## En Æven Web o en tu ordenador
 
