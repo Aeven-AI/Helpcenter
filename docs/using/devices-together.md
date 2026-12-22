@@ -24,7 +24,7 @@ A conversation you type in the desktop app runs on that computer; one you type o
 
 ## Two devices at once
 
-Nothing is locked. A message sent from another device while an answer is being written is steered into it or queued, as **Settings → General → Enter while busy** decides, just as on the device running the conversation. A queued message shows as queued on all your devices. [Send while Æven is working](/docs/using/queue-and-steer)
+Nothing is locked. A message sent from another device while an answer is being written is steered into it or queued, as **Settings → Appearance → Enter while busy** decides, just as on the device running the conversation. A queued message shows as queued on all your devices. [Send while Æven is working](/docs/using/queue-and-steer)
 
 ## When a message does not get through {#when-a-message-does-not-get-through}
 

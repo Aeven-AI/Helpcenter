@@ -12,7 +12,7 @@ La **extensión de Æven** permite que Æven trabaje en el navegador que ya usas
 1. Instala **Æven** desde la [Chrome Web Store](https://chromewebstore.google.com/detail/cpgmlafibkmklfnpjpjbdgoegpljfofa).
 2. Mantén ese navegador abierto mientras usas Æven.
 
-**Ajustes → General → Extensión del navegador** indica cómo está: **Conectada en** seguido de los navegadores, **Sin conectar.** o, en la aplicación de escritorio, **Desactivada.** En Æven Web, en un navegador que admite la extensión, la fila muestra **Añadir extensión** mientras falta.
+**Ajustes → Apariencia → Extensión del navegador** indica cómo está: **Conectada en** seguido de los navegadores, **Sin conectar.** o, en la aplicación de escritorio, **Desactivada.** En Æven Web, en un navegador que admite la extensión, la fila muestra **Añadir extensión** mientras falta.
 
 En la aplicación de escritorio la fila es un interruptor. Al desactivarlo, la extensión se desconecta de la aplicación en esta computadora; actívalo de nuevo para volver a conectarla.
 
@@ -53,7 +53,7 @@ Safari, Firefox y los navegadores de teléfono no pueden ejecutar la extensión 
 
 ## Tu Chrome de siempre, sin la extensión {#your-everyday-chrome-without-the-extension}
 
-En la aplicación de escritorio, **Ajustes → General → Usar tu Chrome** permite que Æven abra y use pestañas en tu Chrome de siempre, con tus sesiones. Necesita Chrome 144 o posterior con la depuración remota de Chrome activada (el botón de información junto al ajuste dice dónde), y Chrome te pide permitir cada conexión. Está desactivado hasta que lo activas.
+En la aplicación de escritorio, **Ajustes → Apariencia → Tu Chrome** permite que Æven abra y use pestañas en tu Chrome de siempre, con tus sesiones. Necesita Chrome 144 o posterior con la depuración remota de Chrome activada (el botón de información junto al ajuste dice dónde), y Chrome te pide permitir cada conexión. Está desactivado hasta que lo activas.
 
 ## Privacidad
 

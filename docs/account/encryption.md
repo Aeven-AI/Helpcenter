@@ -20,7 +20,7 @@ A **passkey** is what your device or password manager uses instead of a password
 
 ## Turn it on
 
-1. Open **Settings → Account** and find **Account security**. The passkey rows are there while this device syncs. [Sync](/docs/account/sync)
+1. Open **Settings → Account** and find **Security**. The passkey rows are there while this device syncs. [Sync](/docs/account/sync)
 2. Turn on **Protect with a passkey** (it reads **Lock your data to your devices.** while it is off). Tick **I understand that if I lose every device and the passkey together, my synced data cannot be recovered, not even by Æven.** and choose **Use a passkey**.
 3. Your browser opens, and Æven says **Finish in your browser. This updates when you are done.** Create the passkey there, then come back to Æven. **Cancel** stops the step.
 4. **Save a recovery key** follows. Choose **Create recovery key**, and **Your recovery key** shows it, a 28-character code (*Save it now. Æven can’t show it again.*): **Copy** it or **Download** it as a file, then choose **Continue**, type it under **Confirm your recovery key** and choose **Done**. **Skip** leaves you without one for now.
@@ -45,7 +45,7 @@ The same passkey also signs you in: choose **Sign in with passkey** on the sign-
 
 After you sign in, Æven asks you to **Unlock your synced data** and says which passkey to use, for example *Use your passkey from iCloud Keychain on your Mac.*, or *Use the passkey you protected your data with.* when it cannot tell. Choose **Unlock with passkey** and confirm. Your conversations, memory and settings are then copied onto that device.
 
-**Not now** puts the question away; **Account security** then shows **Unlock this device** with the same **Unlock with passkey** button, and this device does not sync until you unlock it.
+**Not now** puts the question away; **Security** then shows **Unlock this device** with the same **Unlock with passkey** button, and this device does not sync until you unlock it.
 
 Without a passkey at hand, look under **Can’t use your passkey?**:
 
@@ -54,7 +54,7 @@ Without a passkey at hand, look under **Can’t use your passkey?**:
 
 ## Look after your access
 
-With protection on, **Account security** holds these rows. Their buttons work while this device is online.
+With protection on, **Security** holds these rows. Their buttons work while this device is online.
 
 | Row | What it does |
 | --- | --- |

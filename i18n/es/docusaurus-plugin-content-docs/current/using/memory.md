@@ -84,7 +84,7 @@ Solo se usa el texto; las imágenes, el audio y otros archivos de la exportació
 
 ## Filtrar recuerdos {#filter-memories}
 
-**Ajustes → General → Filtrar recuerdos** cambia cómo elige Æven entre lo que encontró. Desactivado, que es lo predeterminado, recibe todo lo que la memoria encontró y decide qué importa mientras responde. Activado, hace antes una llamada extra al modelo para quedarse solo con las memorias que encajan con tu mensaje: más selectivo, pero cada respuesta empieza aproximadamente un segundo más tarde.
+**Ajustes → Apariencia → Filtrar recuerdos** cambia cómo elige Æven entre lo que encontró. Desactivado, que es lo predeterminado, recibe todo lo que la memoria encontró y decide qué importa mientras responde. Activado, hace antes una llamada extra al modelo para quedarse solo con las memorias que encajan con tu mensaje: más selectivo, pero cada respuesta empieza aproximadamente un segundo más tarde.
 
 ## Dejar algo fuera
 

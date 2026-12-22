@@ -48,7 +48,7 @@ description: 桌面应用的菜单和快捷键、让它在后台继续工作的�
 
 ## 后台运行 {#后台运行}
 
-**设置 → 通用设置 → 后台运行** 默认开启。这样关掉窗口后 Æven 仍在运行，进行中的工作和 [bots](../automation/automations.md) 会继续，Mac 的菜单栏或 Windows、Linux 的系统托盘里会留一个 Æven 图标。在 Mac 上，窗口关着的时候程序坞里的图标会隐藏。窗口关着时，Æven 不会显示[通知](notifications.md)；重新打开窗口才能收到。
+**设置 → 外观 → 后台运行** 默认开启。这样关掉窗口后 Æven 仍在运行，进行中的工作和 [bots](../automation/automations.md) 会继续，Mac 的菜单栏或 Windows、Linux 的系统托盘里会留一个 Æven 图标。在 Mac 上，窗口关着的时候程序坞里的图标会隐藏。窗口关着时，Æven 不会显示[通知](notifications.md)；重新打开窗口才能收到。
 
 | 图标上的 | 作用 |
 | --- | --- |

@@ -63,7 +63,7 @@ It can also rename a recording — "call yesterday's recording *Budget review*".
 
 ## Transcription
 
-The Recorder transcribes with the same voice model as [dictation](/docs/using/dictation). Choose it in **Settings → General → Voice**: on your own computer, so the audio never leaves it, or through Æven. If the Recorder says **Voice input is turned off.** or **Voice input is not ready yet.**, **Open voice settings** takes you there.
+The Recorder transcribes with the same voice model as [dictation](/docs/using/dictation). Choose it in **Settings → Appearance → Voice**: on your own computer, so the audio never leaves it, or through Æven. If the Recorder says **Voice input is turned off.** or **Voice input is not ready yet.**, **Open voice settings** takes you there.
 
 ## Before you record
 

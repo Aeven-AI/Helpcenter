@@ -16,7 +16,7 @@ You do not have to wait for an answer to finish. Type in the message box while �
 
 ## Choose what Enter does
 
-**Settings → General → Enter while busy** (**Queue or steer.**) decides what plain **Enter** does while Æven is working: **Steer** (the default) or **Queue**. **Cmd+Enter** (**Ctrl+Enter** on Windows) always does the other one, so both are a keystroke away. The send arrow behaves like plain Enter.
+**Settings → Appearance → Enter while busy** (**Queue or steer.**) decides what plain **Enter** does while Æven is working: **Steer** (the default) or **Queue**. **Cmd+Enter** (**Ctrl+Enter** on Windows) always does the other one, so both are a keystroke away. The send arrow behaves like plain Enter.
 
 When Æven is not working, Enter simply sends.
 

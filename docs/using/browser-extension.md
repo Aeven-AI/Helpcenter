@@ -12,7 +12,7 @@ The **Æven extension** lets Æven work in the browser you already use, with the
 1. Install **Æven** from the [Chrome Web Store](https://chromewebstore.google.com/detail/cpgmlafibkmklfnpjpjbdgoegpljfofa).
 2. Keep that browser open while you use Æven.
 
-**Settings → General → Browser extension** says where it stands: **Connected in** followed by the browsers, **Not connected.**, or, in the desktop app, **Turned off.** On Æven Web in a browser that can take the extension, the row has **Add extension** while it is missing.
+**Settings → Appearance → Browser extension** says where it stands: **Connected in** followed by the browsers, **Not connected.**, or, in the desktop app, **Turned off.** On Æven Web in a browser that can take the extension, the row has **Add extension** while it is missing.
 
 In the desktop app the row is a switch. Turning it off disconnects the extension from the app on this computer; turn it on again to reconnect.
 
@@ -53,7 +53,7 @@ Safari, Firefox and phone browsers cannot run the extension and show **This brow
 
 ## Your everyday Chrome, without the extension
 
-In the desktop app, **Settings → General → Use your Chrome** lets Æven open and use tabs in your everyday Chrome, with your sign-ins. It needs Chrome 144 or later with Chrome's remote debugging turned on (the information button next to the setting says where), and Chrome asks you to allow each connection. It is off until you turn it on.
+In the desktop app, **Settings → Appearance → Your Chrome** lets Æven open and use tabs in your everyday Chrome, with your sign-ins. It needs Chrome 144 or later with Chrome's remote debugging turned on (the information button next to the setting says where), and Chrome asks you to allow each connection. It is off until you turn it on.
 
 ## Privacy
 

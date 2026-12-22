@@ -38,7 +38,7 @@ Los chats que ya estaban en el espacio de trabajo antes de compartirlo siguen si
 
 ## Memoria {#memory}
 
-Un chat compartido tiene una sola memoria para todo el proyecto. Tu propia [memoria](./memory.md) queda fuera salvo que actives **Mi memoria en proyectos compartidos** en **Ajustes → General**. Entonces participa en las respuestas que inicias, y los demás miembros pueden ver lo que recupera. Nada de un chat compartido se guarda en tu propia memoria.
+Un chat compartido tiene una sola memoria para todo el proyecto. Tu propia [memoria](./memory.md) queda fuera salvo que actives **Memoria compartida** en **Ajustes → Apariencia**. Entonces participa en las respuestas que inicias, y los demás miembros pueden ver lo que recupera. Nada de un chat compartido se guarda en tu propia memoria.
 
 ## Lo que solo pueden hacer el propietario y los administradores
 

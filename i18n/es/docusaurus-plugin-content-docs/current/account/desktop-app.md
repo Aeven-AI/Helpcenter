@@ -48,7 +48,7 @@ Haz clic derecho en cualquier sitio para cortar, copiar, pegar y seleccionar tod
 
 ## Ejecución en segundo plano {#ejecución-en-segundo-plano}
 
-**Ajustes → General → Ejecutar en segundo plano** está activado de forma predeterminada. Cerrar la ventana deja entonces Æven en marcha, así que el trabajo en curso y los [bots](../automation/automations.md) siguen adelante, y queda un icono de Æven en la barra de menús de un Mac o en la bandeja del sistema de Windows y Linux. En un Mac, el icono del Dock desaparece mientras la ventana está cerrada. Con la ventana cerrada, Æven no muestra [notificaciones](notifications.md); vuelve a abrirla para recibirlas.
+**Ajustes → Apariencia → Segundo plano** está activado de forma predeterminada. Cerrar la ventana deja entonces Æven en marcha, así que el trabajo en curso y los [bots](../automation/automations.md) siguen adelante, y queda un icono de Æven en la barra de menús de un Mac o en la bandeja del sistema de Windows y Linux. En un Mac, el icono del Dock desaparece mientras la ventana está cerrada. Con la ventana cerrada, Æven no muestra [notificaciones](notifications.md); vuelve a abrirla para recibirlas.
 
 | En el icono | Qué hace |
 | --- | --- |
@@ -57,7 +57,7 @@ Haz clic derecho en cualquier sitio para cortar, copiar, pegar y seleccionar tod
 
 En Windows y Linux, hacer clic en el icono también vuelve a mostrar la ventana.
 
-Con **Ejecutar en segundo plano** desactivado no hay icono: cerrar la última ventana sale de Æven en Windows y Linux, y en un Mac Æven sigue en el Dock hasta que salgas, como las demás aplicaciones de Mac. El ajuste pertenece a cada computadora, así que puede ser distinto en cada uno de tus dispositivos.
+Con **Segundo plano** desactivado no hay icono: cerrar la última ventana sale de Æven en Windows y Linux, y en un Mac Æven sigue en el Dock hasta que salgas, como las demás aplicaciones de Mac. El ajuste pertenece a cada computadora, así que puede ser distinto en cada uno de tus dispositivos.
 
 ## Salir
 

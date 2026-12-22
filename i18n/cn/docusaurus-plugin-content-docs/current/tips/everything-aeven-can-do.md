@@ -166,7 +166,7 @@ description: 所有能力集中在一页——每项能做什么、怎么开口�
 
 | 能力 | 带给你什么 |
 | --- | --- |
-| [设置总览](../account/settings.md) | 每个设置分区和每一项通用设置，以及讲解它的页面 |
+| [设置总览](../account/settings.md) | 每个设置分区和每一项设置的作用，以及讲解它的页面 |
 | [主题和字号](../account/appearance-and-language.md) | 浅色、深色或跟随系统，文字大小从 12 到 24，手机上可以单独设置字号 |
 | [对话显示](../account/appearance-and-language.md#conversation-display) | **Extended** 让每个步骤都保持展开，并显示每个回答的用量、运行时间和速度 |
 | [语言](../account/appearance-and-language.md#语言) | 中文、English 或 Español，每台设备分别设置 |

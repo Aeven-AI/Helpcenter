@@ -7,7 +7,7 @@ description: Da a Æven acceso a tu correo, calendario, archivos, repositorios, 
 
 Un conector es el acceso a una cuenta que ya tienes: un buzón, un calendario, un disco, un repositorio, un chat de equipo, un espacio de trabajo, una tienda, una cuenta en la nube. Una vez conectado, se convierte en algo que Æven puede usar dentro de una tarea — «resume el correo de hoy», «qué tengo mañana en el calendario», «abre un pull request para esto», «añade estas notas a la página del T3 en Notion».
 
-Los conectores están en **Ajustes → Conectores**, bajo los encabezados **Correo y mensajes**, **Calendario y reuniones**, **Archivos y documentos**, **Tareas y proyectos**, **Diseño y publicación**, **Ventas y marketing**, **Pagos y finanzas**, **Viajes**, **Referencia**, **Herramientas de desarrollo**, **Datos y análisis** y, al final, **Conectores personalizados**. Cada encabezado muestra sus primeros conectores, los que conectaste primero; **Ver todos** abre el grupo entero. **Todos los conectores** enumera todos los conectores de la A a la Z. **Buscar conectores**, arriba, acota la lista, o dice **Ningún conector coincide con tu búsqueda.** La página que está a su lado, [Habilidades](../using/skills.md), reúne los procedimientos que los usan.
+Los conectores están en **Ajustes → Conectores**, bajo los encabezados **Correo y mensajes**, **Calendario y reuniones**, **Archivos y documentos**, **Tareas y proyectos**, **Diseño y publicación**, **Ventas y marketing**, **Pagos y finanzas**, **Viajes**, **Referencia**, **Desarrollo**, **Datos y análisis** y, al final, **Personalizados**. Cada encabezado muestra sus primeros conectores, los que conectaste primero; **Ver todos** abre el grupo entero. **Todos los conectores** enumera todos los conectores de la A a la Z. **Buscar conectores**, arriba, acota la lista, o dice **Ningún conector coincide con tu búsqueda.** La página que está a su lado, [Habilidades](../using/skills.md), reúne los procedimientos que los usan.
 
 ## Conectar una cuenta
 
@@ -62,7 +62,7 @@ Las tiendas de Shopify aparecen por su dirección en la página de Shopify.
 
 ## Tu propio servidor MCP
 
-**MCP personalizado**, en **Conectores personalizados** al final de la página, conecta cualquier cosa que hable el Model Context Protocol por la web. Elige **Agregar servidor** y rellena **Nombre de la conexión**, **URL del servidor MCP** y, si el servidor lo necesita, **Token de acceso**: el token se guarda de forma privada para tu cuenta y no se vuelve a mostrar. Después elige **Conectar**.
+**MCP personalizado**, en **Personalizados** al final de la página, conecta cualquier cosa que hable el Model Context Protocol por la web. Elige **Agregar servidor** y rellena **Nombre de la conexión**, **URL del servidor MCP** y, si el servidor lo necesita, **Token de acceso**: el token se guarda de forma privada para tu cuenta y no se vuelve a mostrar. Después elige **Conectar**.
 
 Cada servidor aparece con su dirección y **Eliminar**. Un servidor al que Æven no puede llegar queda marcado **No se puede acceder. Elimínalo y agrégalo otra vez.**
 

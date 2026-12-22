@@ -36,7 +36,7 @@ Nothing is sent while one of your devices is showing that chat. A notification n
 
 After you sign in, Æven asks once with a **Notifications** window: switch on **Notify me on this device**, and allow it when your browser or system asks. If your device already allows them, they switch on without asking.
 
-To change it later, go to **Settings → General → Notifications**. The switch applies to this device only. **Turned off in this device's settings.** means your system or browser blocks notifications from Æven: allow them there first.
+To change it later, go to **Settings → Appearance → Notifications**. The switch applies to this device only. **Turned off in this device's settings.** means your system or browser blocks notifications from Æven: allow them there first.
 
 | Where | Notifications work |
 | --- | --- |
@@ -50,7 +50,7 @@ Brave blocks notifications from websites until you allow it. When it does, **Tur
 
 ## Vibration
 
-On a phone, **Settings → General → Vibrate while Æven replies** gives light taps as an answer appears in the chat you have open. It is on by default, and only shown on phones that can vibrate.
+On a phone, **Settings → Appearance → Vibration** gives light taps as an answer appears in the chat you have open. It is on by default, and only shown on phones that can vibrate.
 
 ## Related
 

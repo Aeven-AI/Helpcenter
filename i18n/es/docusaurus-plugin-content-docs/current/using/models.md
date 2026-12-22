@@ -24,7 +24,7 @@ El modelo se elige en el cuadro de mensaje, no en una pantalla de ajustes: perte
 - **Modelo** muestra el modelo que responde ahora: **Elegir modelo** si aún no hay ninguno elegido, **Cargando modelos…** mientras carga la lista. Elígelo para abrir la lista de todos los modelos que puedes usar, con el proveedor bajo cada nombre y un campo de búsqueda arriba. Un proveedor cuya lista no se pudo leer aparece como una fila que dice **No se pudo cargar el catálogo:** y el motivo, para que sepas que falta y no que está vacío.
 - **Esfuerzo** es cuánto razonamiento dedica el modelo antes de responder. Los niveles son los que ofrece ese modelo, más **Predeterminado**, que lo deja en manos del proveedor. Más alto es más lento y mejor en preguntas difíciles; más bajo es más rápido en las pequeñas. Un modelo que no ofrece niveles no muestra la fila Esfuerzo.
 
-¿Prefieres un botón propio? Pon **Ajustes → General → Ubicación del selector de modelo** en **En el cuadro de texto**, y un botón redondo **Modelo y esfuerzo** queda junto al cuadro de mensaje. **En el menú**, el predeterminado, lo mantiene en el menú de controles deslizantes. [Apariencia e idioma](../account/appearance-and-language.md)
+¿Prefieres un botón propio? Pon **Ajustes → Apariencia → Selector de modelo** en **En el cuadro de texto**, y un botón redondo **Modelo y esfuerzo** queda junto al cuadro de mensaje. **En el menú**, el predeterminado, lo mantiene en el menú de controles deslizantes. [Apariencia e idioma](../account/appearance-and-language.md)
 
 Escribir **/model** en el cuadro de mensaje —que aparece como *Elige el modelo de esta conversación*— abre la misma lista.
 

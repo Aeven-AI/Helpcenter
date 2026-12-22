@@ -35,7 +35,7 @@ Debajo, **¿No tienes cuenta?** lleva a **Crear cuenta**. La línea **Al continu
 
 En la aplicación de escritorio, el inicio de sesión con llave de acceso o con un proveedor se abre en tu navegador web. Cuando termina, la página del navegador dice **Sesión iniciada** (*Æven continúa en la ventana desde la que empezaste. Puedes cerrar esta ventana.*); ciérrala y Æven sigue en su propia ventana. Si la página dice **¡Vaya!**, vuelve a Æven e inicia sesión otra vez.
 
-Una llave de acceso sirve para iniciar sesión cuando ya has añadido una a tu cuenta, lo que ocurre al activar **Proteger con una llave de acceso**. Hasta entonces, Æven dice **Este correo aún no tiene una llave de acceso. Inicia sesión con tu correo y añade una en Seguridad de la cuenta.** [Cifrado de extremo a extremo](encryption.md)
+Una llave de acceso sirve para iniciar sesión cuando ya has añadido una a tu cuenta, lo que ocurre al activar **Proteger con una llave de acceso**. Hasta entonces, Æven dice **Este correo aún no tiene una llave de acceso. Inicia sesión con tu correo y añade una en Cuenta › Seguridad.** [Cifrado de extremo a extremo](encryption.md)
 
 Si la verificación en dos pasos está activada, Æven te pide después **Confirma que eres tú**: escribe el **Código de autenticación** de tu aplicación y elige **Continuar**. ¿Perdiste la aplicación? **Usar un código de recuperación** cambia el campo a **Código de recuperación**; **Usar un código de autenticación** vuelve atrás.
 
@@ -78,7 +78,7 @@ La parte superior de **Ajustes → Cuenta** muestra tu foto, tu nombre (**Usuari
 
 Con la verificación en dos pasos activada, iniciar sesión con contraseña o con un proveedor también pide un código de una aplicación de autenticación como Google Authenticator o 1Password. Quien conozca tu contraseña sigue sin poder entrar.
 
-1. Abre **Ajustes → Cuenta** y busca **Seguridad de la cuenta**.
+1. Abre **Ajustes → Cuenta** y busca **Seguridad**.
 2. Activa **Verificación en dos pasos** (*Un código de tu app al iniciar sesión.*). Æven muestra **Preparando tu aplicación de autenticación…** un momento.
 3. **Escanea este código QR con tu aplicación de autenticación y luego introduce el código de seis dígitos.** Si no puedes escanearlo, abre **¿No puedes escanear? Introduce una clave de configuración** y escribe la clave en la aplicación. Escribe el código de seis dígitos en **Código de autenticación** y elige **Continuar**.
 4. **Guarda tus códigos de recuperación**: elige **Copiar los códigos de recuperación**, guárdalos en un lugar seguro, marca **He guardado mis códigos de recuperación** y elige **Continuar**.
@@ -94,7 +94,7 @@ Cada código de recuperación sirve una vez, en lugar de un código de la aplica
 | **No pudimos completar esta solicitud. Inténtalo de nuevo.** | Algo falló por el camino. Vuelve a intentarlo |
 | **No pudimos comprobar el estado de tu verificación en dos pasos. Inténtalo de nuevo.** | Aparece en lugar del interruptor. Elige **Reintentar** |
 
-**Seguridad de la cuenta** también contiene tus llaves de acceso y la clave de recuperación que protegen tus datos sincronizados. [Cifrado de extremo a extremo](encryption.md)
+**Seguridad** también contiene tus llaves de acceso y la clave de recuperación que protegen tus datos sincronizados. [Cifrado de extremo a extremo](encryption.md)
 
 ## Cerrar sesión
 

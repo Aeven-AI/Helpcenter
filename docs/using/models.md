@@ -24,7 +24,7 @@ The model is set in the message box, not in a settings screen — it belongs to 
 - **Model** shows the model answering now — **Select model** if none is chosen yet, **Loading models…** while the list loads. Choose it to open the list of every model you can use, with the provider under each name and a search field at the top. A provider whose list could not be read appears as a row saying **Catalog failed to load:** and the reason, so you can tell it is missing rather than empty.
 - **Effort** is how much reasoning the model spends before it answers. The levels are the ones that model offers, plus **Default**, which leaves it to the provider. Higher is slower and better on hard questions; lower is faster for small ones. A model that offers no levels shows no Effort row.
 
-Prefer a button of its own? Set **Settings → General → Model selector location** to **In composer**, and a round **Model & effort** button sits beside the message box instead. **In menu**, the default, keeps it in the sliders menu. [Appearance and language](/docs/account/appearance-and-language)
+Prefer a button of its own? Set **Settings → Appearance → Model selector** to **In composer**, and a round **Model & effort** button sits beside the message box instead. **In menu**, the default, keeps it in the sliders menu. [Appearance and language](/docs/account/appearance-and-language)
 
 Typing **/model** in the message box — listed as *Select the model for this conversation* — opens the same list.
 

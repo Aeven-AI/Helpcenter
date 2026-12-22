@@ -79,7 +79,7 @@ Cuando la gente usa la IA de una aplicación que creaste, se paga con tu plan y 
 
 Esa es la respuesta honesta a «por qué este mes costó más»: una tarea larga con un modelo grande no es lo mismo que una pregunta corta con uno pequeño. [Elige un modelo](../using/models.md)
 
-Para ver lo que usó una sola respuesta, cambia **Visualización de la conversación** a **Extendida**. [Apariencia e idioma](appearance-and-language.md#conversation-display)
+Para ver lo que usó una sola respuesta, cambia **Vista del chat** a **Extendida**. [Apariencia e idioma](appearance-and-language.md#conversation-display)
 
 ## Historial de pagos
 

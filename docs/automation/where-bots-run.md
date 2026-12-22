@@ -56,7 +56,7 @@ If you choose **Run now** somewhere the bot cannot run, Æven says so — for ex
 
 ## While Æven is closed {#while-aeven-is-closed}
 
-A bot that runs on your computer needs Æven running there. With **Settings → General → Run in the background** on — the default — closing the window does not stop it; quitting does. [The desktop app](/docs/account/desktop-app#running-in-the-background)
+A bot that runs on your computer needs Æven running there. With **Settings → Appearance → Run in background** on — the default — closing the window does not stop it; quitting does. [The desktop app](/docs/account/desktop-app#running-in-the-background)
 
 If the computer was asleep or Æven was closed at the scheduled time, the bot catches up only when it is back **within 15 minutes**. Later than that, the run is marked **Skipped** and the bot waits for its next time; several missed times never pile up into several runs. A bot that must not miss its time should run in Æven Cloud.
 

@@ -7,7 +7,7 @@ description: Speak instead of typing, and have messages read to you.
 
 ## Turn dictation on
 
-Open **Settings → General → Voice** and turn on the switch in the voice model's row. The desktop app downloads a voice model once, then recognises your speech **on your own computer**. On Æven Web, the audio is sent to our servers to be turned into text.
+Open **Settings → Appearance → Voice** and turn on the switch in the voice model's row. The desktop app downloads a voice model once, then recognises your speech **on your own computer**. On Æven Web, the audio is sent to our servers to be turned into text.
 
 The row says where things stand:
 
@@ -34,7 +34,7 @@ If the model is not ready yet, the microphone says so, and choosing it starts th
 | --- | --- |
 | **Microphone access is disabled. Allow it in browser and system settings.** | Allow Æven, or your browser, to use the microphone in your browser's site settings and your computer's privacy settings |
 | **This browser cannot record audio. Use a browser with microphone support.** | Use another browser, or the desktop app |
-| **Speech recognition failed:** and a reason | Try again; if it keeps failing, check **Settings → General → Voice** |
+| **Speech recognition failed:** and a reason | Try again; if it keeps failing, check **Settings → Appearance → Voice** |
 
 ## Have answers read aloud {#read-aloud}
 
@@ -44,7 +44,7 @@ You can also ask Æven to read its answers aloud as it writes them — "read you
 
 ## Choose the voice
 
-Each language has its own voice. Choose them in **Settings → General → Voice → Read-aloud voices**, or from the message box: the **Settings** button (the sliders, beside **+**) → **System voice**. Pick a language, then a voice; **Default** goes back to the standard one. In Settings, **Search languages** at the top of the list finds a language by name, and the row shows **Default** or how many languages you have customised. If the list says **Could not load the voice list**, close it and open it again.
+Each language has its own voice. Choose them in **Settings → Appearance → Voice → Read aloud**, or from the message box: the **Settings** button (the sliders, beside **+**) → **System voice**. Pick a language, then a voice; **Default** goes back to the standard one. In Settings, **Search languages** at the top of the list finds a language by name, and the row shows **Default** or how many languages you have customised. If the list says **Could not load the voice list**, close it and open it again.
 
 The voices are Microsoft Edge's online voices, so the text being read is sent to that service.
 
