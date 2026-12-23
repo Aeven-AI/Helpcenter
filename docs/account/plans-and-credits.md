@@ -1,6 +1,6 @@
 ---
 title: Plans and credits
-description: What each plan includes, changing or cancelling a plan, adding credits, reading your usage and payment history, and where billing lives.
+description: What each plan costs and includes, changing or cancelling a plan, adding credits, reading your usage and payment history, and where billing lives.
 ---
 
 # Plans and credits
@@ -13,13 +13,16 @@ The plan line says which plan you are on, such as **Pro plan**, and whether it *
 
 ## Plans
 
-| Plan | What it is for |
-| --- | --- |
-| Free | **Aeven Flash and Pro** with a **Preview allowance**, enough to use Æven properly before paying for it |
-| Pro | **Aeven Flash and Pro**, a monthly allowance, and **Add credits any time**: the plan most people want |
-| Heavy | **Everything in Pro**, with several times Pro's allowance (its card shows how many times Pro’s allowance), for work that runs all day |
+| Plan | Price | What it is for |
+| --- | --- | --- |
+| Free | $0 | **Aeven Flash and Pro** with a **Preview allowance**, enough to use Æven properly before paying for it |
+| Pro | $9.99 a month | **Aeven Flash and Pro**, a monthly allowance, and **Add credits any time**: the plan most people want |
+| Heavy | $19.99 a month | **Everything in Pro**, with twice Pro's allowance, for work that runs all day |
+| Super Heavy | $99.99 a month | **Everything in Heavy**, with ten times Pro's allowance, for the largest workloads |
 
-Each plan's card shows its price **/ month** and what it includes; a larger plan above Heavy, where one is offered, includes **Everything in Heavy**. The card of your plan says **Current plan**, and one larger plan may be marked **Recommended**, with **Upgrade to** and its name on the button.
+Prices are in US dollars. In countries that use the euro, checkout normally charges the price converted to euros. Checkout shows the total, with any VAT, before you pay.
+
+Each plan's card shows its price **/ month** and what it includes. The card of your plan says **Current plan**, and one larger plan may be marked **Recommended**, with **Upgrade to** and its name on the button.
 
 A plan that is not open for subscription yet says so when you choose it (*subscriptions open soon. Until then, add credits to keep going.*), with **Got it**; until it opens, credits carry you.
 

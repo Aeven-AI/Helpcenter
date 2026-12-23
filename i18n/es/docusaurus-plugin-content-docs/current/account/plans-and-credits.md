@@ -1,6 +1,6 @@
 ---
 title: Planes y créditos
-description: Qué incluye cada plan, cómo cambiar o cancelar un plan, añadir créditos, leer tu uso y tu historial de pagos, y dónde está la facturación.
+description: Qué cuesta y qué incluye cada plan, cómo cambiar o cancelar un plan, añadir créditos, leer tu uso y tu historial de pagos, y dónde está la facturación.
 ---
 
 # Planes y créditos
@@ -13,13 +13,16 @@ La línea del plan dice en qué plan estás, como **Plan Pro**, y si **Se renuev
 
 ## Planes
 
-| Plan | Para qué sirve |
-| --- | --- |
-| Gratis | **Aeven Flash y Pro** con una **Asignación de vista previa**, suficiente para usar Æven de verdad antes de pagar por él |
-| Pro | **Aeven Flash y Pro**, una asignación mensual y **Añade créditos cuando quieras**: el plan que quiere la mayoría de la gente |
-| Heavy | **Todo lo de Pro**, con varias veces la asignación de Pro (su tarjeta muestra cuántas), para trabajo que se pasa el día funcionando |
+| Plan | Precio | Para qué sirve |
+| --- | --- | --- |
+| Gratis | 0 USD | **Aeven Flash y Pro** con una **Asignación de vista previa**, suficiente para usar Æven de verdad antes de pagar por él |
+| Pro | 9,99 USD al mes | **Aeven Flash y Pro**, una asignación mensual y **Añade créditos cuando quieras**: el plan que quiere la mayoría de la gente |
+| Heavy | 19,99 USD al mes | **Todo lo de Pro**, con el doble de la asignación de Pro, para trabajo que se pasa el día funcionando |
+| Super Heavy | 99,99 USD al mes | **Todo lo de Heavy**, con diez veces la asignación de Pro, para las cargas de trabajo más grandes |
 
-La tarjeta de cada plan muestra su precio **/ mes** y lo que incluye; un plan mayor que Heavy, donde se ofrezca, incluye **Todo lo de Heavy**. La tarjeta de tu plan dice **Plan actual**, y un plan mayor puede llevar la marca **Recomendado**, con **Cambiar al plan** y su nombre en el botón.
+Los precios están en dólares estadounidenses. En los países que usan el euro, normalmente se cobra el precio convertido a euros. La página de pago muestra el total, con el IVA si corresponde, antes de que pagues.
+
+La tarjeta de cada plan muestra su precio **/ mes** y lo que incluye. La tarjeta de tu plan dice **Plan actual**, y un plan mayor puede llevar la marca **Recomendado**, con **Cambiar al plan** y su nombre en el botón.
 
 Un plan que todavía no está abierto a suscripción lo dice al elegirlo (*abren pronto. Mientras tanto, añade créditos para seguir.*), con **Entendido**; hasta que se abra, los créditos te mantienen.
 
