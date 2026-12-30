@@ -6,7 +6,7 @@ slug: /privacy
 
 # Política de privacidad
 
-**Última actualización: 29 de noviembre de 2026**
+**Última actualización: 30 de diciembre de 2026**
 
 Æven es una aplicación de escritorio y está construida para que buena parte de lo que haces con ella se quede en tu computadora. Esta página dice qué sale de él, por qué y qué puedes hacer al respecto. Æven Web, en [chat.aeven.io](https://chat.aeven.io), ejecuta el mismo asistente en nuestros servidores en lugar de en tu computadora; [En Æven Web](#en-aeven-web) explica qué cambia con ello.
 
@@ -41,6 +41,15 @@ Cuando usas Æven Web, nada se ejecuta en tu computadora, así que lo que la apl
 Para responderte, nuestros servidores leen este contenido y pasan al modelo las partes que la tarea necesita, como describe la sección 5. Por eso **no está cifrado de extremo a extremo**: a diferencia de la copia sincronizada de la sección 10, los sistemas de Æven pueden abrirlo. Nadie en Æven lee tu contenido, y el acceso a los sistemas que lo guardan está limitado a las personas que operan el servicio y queda registrado. Si necesitas que tus conversaciones y archivos nunca residan en nuestros servidores, usa la aplicación de escritorio.
 
 Los comandos que el asistente ejecuta por ti, por ejemplo para analizar datos o hacer un gráfico, se ejecutan en un entorno aislado que solo ve la carpeta de tu propia cuenta y no tiene acceso a internet. La carpeta de tu cuenta no tiene copia de seguridad; guarda tu propia copia de todo lo que no puedas perder.
+
+### La app de Æven para el teléfono {#la-app-de-aeven-para-el-teléfono}
+
+La app de Æven para iPhone y Android funciona con la misma cuenta y los mismos servidores que Æven Web, así que todo lo que dice [En Æven Web](#en-aeven-web) vale también para ella. El teléfono añade esto:
+
+- **Micrófono, cámara y fotos.** La app solo los usa después de que lo permitas, para el mensaje que dictas, la grabación que haces o la imagen que adjuntas. El dictado y las grabaciones van a nuestros servidores para convertirse en texto.
+- **Lo que se guarda en el teléfono.** La app guarda tu lista de chats, los últimos chats que abriste y una copia de la carpeta del chat abierto, para abrirse al momento. Al eliminar la app se eliminan.
+- **Notificaciones.** Si las permites, Apple o Google las entregan en tu teléfono. Para ello guardamos la dirección de envío que tu teléfono da a la app, y las notificaciones llevan el título y el principio de una respuesta.
+- **Compras.** Si compras un plan o créditos en la app, el pago lo cobra Apple o Google. Nosotros recibimos qué compraste y el número de la transacción, nunca tu tarjeta.
 
 ### La extensión de Æven para el navegador {#la-extensión-de-aeven-para-el-navegador}
 

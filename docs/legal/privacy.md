@@ -6,7 +6,7 @@ slug: /privacy
 
 # Privacy Policy
 
-**Last updated: 29 November 2026**
+**Last updated: 30 December 2026**
 
 Æven is a desktop application, and it is built so that much of what you do with it stays on your computer. This page says what leaves it, why, and what you can do about that. Æven Web, at [chat.aeven.io](https://chat.aeven.io), runs the same assistant on our servers instead of your computer; [On Æven Web](#on-aeven-web) says what that changes.
 
@@ -41,6 +41,15 @@ When you use Æven Web, nothing runs on your computer, so what the desktop keeps
 To answer you, our servers read this content and pass the parts a task needs to the model, as section 5 describes. It is therefore **not end-to-end encrypted**: unlike the synced copy in section 10, Æven's systems can open it. No one at Æven reads your content, and access to the systems that hold it is limited to the people who run the service and is logged. If you need your conversations and files never to reside on our servers, use the desktop application.
 
 Commands the assistant runs for you, for example to analyse data or make a chart, run in an isolated sandbox that sees only your own account folder and has no internet access. Your account folder is not backed up; keep your own copy of anything you cannot lose.
+
+### The Æven phone app {#the-aeven-phone-app}
+
+The Æven app for iPhone and Android works with the same account and the same servers as Æven Web, so everything under [On Æven Web](#on-aeven-web) applies to it. The phone adds this:
+
+- **Microphone, camera and photos.** The app uses them only after you allow it, for the message you dictate, the recording you make, or the picture you attach. Dictation and recordings go to our servers to be turned into text.
+- **Kept on the phone.** The app keeps your chat list, the chats you opened last and a copy of the open chat's folder, so it opens at once. Removing the app removes them.
+- **Notifications.** If you allow them, Apple or Google delivers them to your phone. We store the address your phone gives the app for this, and they carry the title and the start of a reply.
+- **Purchases.** If you buy a plan or credits in the app, Apple or Google takes the payment. We receive what you bought and the transaction number, never your card.
 
 ### The Æven browser extension {#the-aeven-browser-extension}
 
